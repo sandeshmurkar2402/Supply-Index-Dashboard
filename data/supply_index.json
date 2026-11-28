@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T09:59:05Z",
+  "lastUpdated": "2026-11-28T18:08:14Z",
   "sheetName": "Supply_Index_Dashboard",
   "days": [
     {
@@ -17332,10 +17332,6 @@
         {
           "name": "Nishi Shah",
           "value": 1
-        },
-        {
-          "name": "Ambika Ganesh",
-          "value": 1
         }
       ],
       "groupLeaderTargets": [
@@ -17622,10 +17618,6 @@
         {
           "name": "Nishi Shah",
           "value": 1
-        },
-        {
-          "name": "Ambika Ganesh",
-          "value": 1
         }
       ],
       "groupLeaderTargets": [
@@ -17899,10 +17891,6 @@
         },
         {
           "name": "Nishi Shah",
-          "value": 1
-        },
-        {
-          "name": "Ambika Ganesh",
           "value": 1
         },
         {
@@ -18188,10 +18176,6 @@
           "value": 1
         },
         {
-          "name": "Ambika Ganesh",
-          "value": 1
-        },
-        {
           "name": "Dr. Nehaa Jain",
           "value": 1
         },
@@ -18325,14 +18309,14 @@
       "groupOnline": {
         "sessions": 9,
         "sessionTarget": 155,
-        "sessionAchieved": 303,
+        "sessionAchieved": 310,
         "phasingTarget": 153,
         "phasingAchieved": null
       },
       "offline": {
         "sessions": 3,
         "sessionTarget": 875,
-        "sessionAchieved": 258,
+        "sessionAchieved": 262,
         "phasingTarget": 0,
         "phasingAchieved": null
       },
@@ -18447,10 +18431,6 @@
         },
         {
           "name": "Nishi Shah",
-          "value": 1
-        },
-        {
-          "name": "Ambika Ganesh",
           "value": 1
         },
         {
@@ -18609,8 +18589,8 @@
       "dayName": "Sunday",
       "month": "Nov-26",
       "groupOnline": {
-        "sessions": 6,
-        "sessionTarget": 94,
+        "sessions": 5,
+        "sessionTarget": 93,
         "sessionAchieved": 16,
         "phasingTarget": 167,
         "phasingAchieved": null
@@ -18728,10 +18708,6 @@
           "value": 1
         },
         {
-          "name": "Ambika Ganesh",
-          "value": 1
-        },
-        {
           "name": "Mystic Grace",
           "value": 1
         },
@@ -18778,10 +18754,6 @@
           "value": 1
         },
         {
-          "name": "Ambika Ganesh",
-          "value": 1
-        },
-        {
           "name": "Sanaya Chaturvedi",
           "value": 7
         },
@@ -18820,7 +18792,7 @@
       "groupOnline": {
         "sessions": 6,
         "sessionTarget": 141,
-        "sessionAchieved": 34,
+        "sessionAchieved": 35,
         "phasingTarget": 165,
         "phasingAchieved": null
       },
@@ -20539,7 +20511,7 @@
       "groupOnline": {
         "sessions": 6,
         "sessionTarget": 832,
-        "sessionAchieved": 138,
+        "sessionAchieved": 140,
         "phasingTarget": 337,
         "phasingAchieved": null
       },
@@ -21025,7 +20997,7 @@
       "groupOnline": {
         "sessions": 9,
         "sessionTarget": 250,
-        "sessionAchieved": 22,
+        "sessionAchieved": 24,
         "phasingTarget": 181,
         "phasingAchieved": null
       },
@@ -21728,14 +21700,14 @@
       "groupOnline": {
         "sessions": 8,
         "sessionTarget": 257,
-        "sessionAchieved": 17,
+        "sessionAchieved": 19,
         "phasingTarget": 148,
         "phasingAchieved": null
       },
       "offline": {
         "sessions": 1,
         "sessionTarget": 70,
-        "sessionAchieved": 17,
+        "sessionAchieved": 19,
         "phasingTarget": 0,
         "phasingAchieved": null
       },
@@ -35600,11 +35572,11 @@
         "d1": 13,
         "d0": 13
       },
-      "totalRegistrations": 17,
+      "totalRegistrations": 18,
       "phasingDays": 10,
-      "pctVsTarget": 23.0,
-      "revenueAchieved": 20287,
-      "pctRevenueVsTarget": 27.0
+      "pctVsTarget": 24.0,
+      "revenueAchieved": 21491,
+      "pctRevenueVsTarget": 28.0
     },
     {
       "leader": "Amairaah Kishnani",
@@ -35631,11 +35603,11 @@
         "d1": 0,
         "d0": 0
       },
-      "totalRegistrations": 25,
+      "totalRegistrations": 26,
       "phasingDays": 6,
-      "pctVsTarget": 50.0,
-      "revenueAchieved": 90222,
-      "pctRevenueVsTarget": 106.0
+      "pctVsTarget": 52.0,
+      "revenueAchieved": 92227,
+      "pctRevenueVsTarget": 109.0
     },
     {
       "leader": "Mariko Hiyama",
@@ -35786,11 +35758,11 @@
         "d1": 2,
         "d0": 2
       },
-      "totalRegistrations": 3,
+      "totalRegistrations": 5,
       "phasingDays": 5,
-      "pctVsTarget": 38.0,
-      "revenueAchieved": 2741,
-      "pctRevenueVsTarget": 42.0
+      "pctVsTarget": 63.0,
+      "revenueAchieved": 4665,
+      "pctRevenueVsTarget": 72.0
     },
     {
       "leader": "Harpreet B Sharma",
@@ -36010,37 +35982,6 @@
       "pctRevenueVsTarget": 0.0
     },
     {
-      "leader": "Ambika Ganesh",
-      "target": 1,
-      "price": 799,
-      "revenueTarget": 799,
-      "courseInstanceId": "9417",
-      "courseId": "1858",
-      "date": "2026-11-29",
-      "time": "12:00",
-      "campaign": "Do Not Market",
-      "leaderTagging": "",
-      "language": "English",
-      "topic": "Somatic Shakti Release",
-      "timeBucket": "B4 12PM",
-      "phasing": {
-        "before7": 0,
-        "d7": 0,
-        "d6": 0,
-        "d5": 0,
-        "d4": 0,
-        "d3": 0,
-        "d2": 0,
-        "d1": 0,
-        "d0": 0
-      },
-      "totalRegistrations": 0,
-      "phasingDays": null,
-      "pctVsTarget": 0.0,
-      "revenueAchieved": 0,
-      "pctRevenueVsTarget": 0.0
-    },
-    {
       "leader": "Sanaya Chaturvedi",
       "target": 7,
       "price": 1020,
@@ -36130,7 +36071,7 @@
       "totalRegistrations": 20,
       "phasingDays": 10,
       "pctVsTarget": 27.0,
-      "revenueAchieved": 18482,
+      "revenueAchieved": 18516,
       "pctRevenueVsTarget": 31.0
     },
     {
@@ -37491,11 +37432,11 @@
         "d1": 133,
         "d0": 133
       },
-      "totalRegistrations": 138,
+      "totalRegistrations": 140,
       "phasingDays": 10,
-      "pctVsTarget": 17.0,
-      "revenueAchieved": 185278,
-      "pctRevenueVsTarget": 20.0
+      "pctVsTarget": 18.0,
+      "revenueAchieved": 187969,
+      "pctRevenueVsTarget": 21.0
     },
     {
       "leader": "Punita Kadam",
@@ -38142,11 +38083,11 @@
         "d1": 25,
         "d0": 25
       },
-      "totalRegistrations": 22,
+      "totalRegistrations": 24,
       "phasingDays": 10,
-      "pctVsTarget": 15.0,
-      "revenueAchieved": 36322,
-      "pctRevenueVsTarget": 17.0
+      "pctVsTarget": 16.0,
+      "revenueAchieved": 39624,
+      "pctRevenueVsTarget": 19.0
     },
     {
       "leader": "Amrita Shah",
@@ -38700,11 +38641,11 @@
         "d1": 0,
         "d0": 0
       },
-      "totalRegistrations": 17,
+      "totalRegistrations": 19,
       "phasingDays": 6,
-      "pctVsTarget": 24.0,
-      "revenueAchieved": 214758,
-      "pctRevenueVsTarget": 30.0
+      "pctVsTarget": 27.0,
+      "revenueAchieved": 238620,
+      "pctRevenueVsTarget": 34.0
     },
     {
       "leader": "Seemaa Dhingra",
