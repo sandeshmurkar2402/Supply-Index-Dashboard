@@ -1,3444 +1,7 @@
 {
-  "lastUpdated": "2026-11-30T07:17:14Z",
+  "lastUpdated": "2026-11-30T20:59:29Z",
   "sheetName": "Supply_Index_Dashboard",
   "days": [
-    {
-      "date": "2026-09-01",
-      "dayName": "Tuesday",
-      "month": "Sep-26",
-      "groupOnline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 186,
-        "phasingTarget": null,
-        "phasingAchieved": 143
-      },
-      "offline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 0,
-        "phasingTarget": 0,
-        "phasingAchieved": 36
-      },
-      "oneOnOne": {
-        "phasingTarget": null,
-        "phasingAchieved": 42
-      },
-      "groupLeaderPhasingTargets": [],
-      "groupLeaderTargets": [],
-      "groupMissedTargets": [
-        {
-          "name": "Dr. Tamanna C",
-          "missed": 172
-        },
-        {
-          "name": "Sayelee J",
-          "missed": 2
-        },
-        {
-          "name": "Divyaa",
-          "missed": 2
-        },
-        {
-          "name": "Simran Jadhwani",
-          "missed": 10
-        }
-      ],
-      "oneOnOneSlots": {
-        "leadersWithSlots": 116,
-        "leadersAvailableToday": 109,
-        "today": 2227,
-        "t1": 780,
-        "t2": 736,
-        "t3": 739,
-        "t4": 628,
-        "t5": 584,
-        "t6": 77,
-        "t7": 49
-      },
-      "categoryBreakdown": [],
-      "topLeaderSlots": [
-        {
-          "name": "Disha Sharma",
-          "slots": 26
-        },
-        {
-          "name": "Manisha Sajnani",
-          "slots": 29
-        },
-        {
-          "name": "Moneka Ingley",
-          "slots": 28
-        },
-        {
-          "name": "Nattasha Kapoor",
-          "slots": 4
-        },
-        {
-          "name": "Poonam Dhandania",
-          "slots": 22
-        },
-        {
-          "name": "Priyanka Agarwal",
-          "slots": 50
-        },
-        {
-          "name": "Rooppreet Caur",
-          "slots": 52
-        },
-        {
-          "name": "Shwetha Gururaj",
-          "slots": 38
-        },
-        {
-          "name": "Sumaa Mahesh Gowda",
-          "slots": 9
-        }
-      ],
-      "slotsFilledToday": 17,
-      "pctSlotsFilledToday": 0.76,
-      "pageViews": {
-        "total1on1": 1816,
-        "slotsAvailable": 575,
-        "pctSlotsAvailable": 32.0
-      }
-    },
-    {
-      "date": "2026-09-02",
-      "dayName": "Wednesday",
-      "month": "Sep-26",
-      "groupOnline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 19,
-        "phasingTarget": null,
-        "phasingAchieved": 65
-      },
-      "offline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 0,
-        "phasingTarget": 0,
-        "phasingAchieved": 32
-      },
-      "oneOnOne": {
-        "phasingTarget": null,
-        "phasingAchieved": 31
-      },
-      "groupLeaderPhasingTargets": [],
-      "groupLeaderTargets": [],
-      "groupMissedTargets": [
-        {
-          "name": "Abhirammi",
-          "missed": 5
-        },
-        {
-          "name": "Dr. Ddevika",
-          "missed": 13
-        },
-        {
-          "name": "Loveena Bahl",
-          "missed": 6
-        },
-        {
-          "name": "Lovina Gidwani",
-          "missed": 10
-        },
-        {
-          "name": "Poonam Dhandania",
-          "missed": 7
-        },
-        {
-          "name": "Violet Tara",
-          "missed": 7
-        },
-        {
-          "name": "Debanjan Medhi",
-          "missed": 4
-        }
-      ],
-      "oneOnOneSlots": {
-        "leadersWithSlots": 117,
-        "leadersAvailableToday": 110,
-        "today": 2186,
-        "t1": 747,
-        "t2": 753,
-        "t3": 647,
-        "t4": 599,
-        "t5": 84,
-        "t6": 66,
-        "t7": 65
-      },
-      "categoryBreakdown": [],
-      "topLeaderSlots": [
-        {
-          "name": "Disha Sharma",
-          "slots": 25
-        },
-        {
-          "name": "Manisha Sajnani",
-          "slots": 29
-        },
-        {
-          "name": "Moneka Ingley",
-          "slots": 12
-        },
-        {
-          "name": "Nattasha Kapoor",
-          "slots": 14
-        },
-        {
-          "name": "Poonam Dhandania",
-          "slots": 14
-        },
-        {
-          "name": "Priyanka Agarwal",
-          "slots": 50
-        },
-        {
-          "name": "Rooppreet Caur",
-          "slots": 53
-        },
-        {
-          "name": "Shwetha Gururaj",
-          "slots": 38
-        },
-        {
-          "name": "Sumaa Mahesh Gowda",
-          "slots": 9
-        },
-        {
-          "name": "Tamanna Gulati",
-          "slots": 10
-        }
-      ],
-      "slotsFilledToday": 19,
-      "pctSlotsFilledToday": 0.87,
-      "pageViews": {
-        "total1on1": 1159,
-        "slotsAvailable": 526,
-        "pctSlotsAvailable": 45.0
-      }
-    },
-    {
-      "date": "2026-09-03",
-      "dayName": "Thursday",
-      "month": "Sep-26",
-      "groupOnline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 13,
-        "phasingTarget": null,
-        "phasingAchieved": 72
-      },
-      "offline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 0,
-        "phasingTarget": 0,
-        "phasingAchieved": 55
-      },
-      "oneOnOne": {
-        "phasingTarget": null,
-        "phasingAchieved": 24
-      },
-      "groupLeaderPhasingTargets": [],
-      "groupLeaderTargets": [],
-      "groupMissedTargets": [
-        {
-          "name": "Akanksha Walia",
-          "missed": 8
-        },
-        {
-          "name": "Devi Nidhi Saraswat",
-          "missed": 20
-        },
-        {
-          "name": "Seemaa Dhingra",
-          "missed": 5
-        },
-        {
-          "name": "Divyaa",
-          "missed": 4
-        },
-        {
-          "name": "Meher Gehi",
-          "missed": 1
-        },
-        {
-          "name": "Sujata Dutta",
-          "missed": 1
-        }
-      ],
-      "oneOnOneSlots": {
-        "leadersWithSlots": 118,
-        "leadersAvailableToday": 111,
-        "today": 2260,
-        "t1": 784,
-        "t2": 682,
-        "t3": 605,
-        "t4": 121,
-        "t5": 105,
-        "t6": 104,
-        "t7": 67
-      },
-      "categoryBreakdown": [],
-      "topLeaderSlots": [
-        {
-          "name": "Disha Sharma",
-          "slots": 25
-        },
-        {
-          "name": "Kajal Lunkad",
-          "slots": 34
-        },
-        {
-          "name": "Maana H Tamhankar",
-          "slots": 12
-        },
-        {
-          "name": "Manisha Sajnani",
-          "slots": 35
-        },
-        {
-          "name": "Moneka Ingley",
-          "slots": 10
-        },
-        {
-          "name": "Nattasha Kapoor",
-          "slots": 25
-        },
-        {
-          "name": "Poonam Dhandania",
-          "slots": 12
-        },
-        {
-          "name": "Priyanka Agarwal",
-          "slots": 50
-        },
-        {
-          "name": "Rooppreet Caur",
-          "slots": 53
-        },
-        {
-          "name": "Shwetha Gururaj",
-          "slots": 38
-        },
-        {
-          "name": "Sumaa Mahesh Gowda",
-          "slots": 9
-        },
-        {
-          "name": "Tamanna Gulati",
-          "slots": 20
-        }
-      ],
-      "slotsFilledToday": 7,
-      "pctSlotsFilledToday": 0.31,
-      "pageViews": {
-        "total1on1": 1315,
-        "slotsAvailable": 585,
-        "pctSlotsAvailable": 44.0
-      }
-    },
-    {
-      "date": "2026-09-04",
-      "dayName": "Friday",
-      "month": "Sep-26",
-      "groupOnline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 29,
-        "phasingTarget": null,
-        "phasingAchieved": 92
-      },
-      "offline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 0,
-        "phasingTarget": 0,
-        "phasingAchieved": 41
-      },
-      "oneOnOne": {
-        "phasingTarget": null,
-        "phasingAchieved": 31
-      },
-      "groupLeaderPhasingTargets": [],
-      "groupLeaderTargets": [],
-      "groupMissedTargets": [
-        {
-          "name": "Dr. Kinnari I. Gupta",
-          "missed": 7
-        },
-        {
-          "name": "Nattasha Kapoor",
-          "missed": 6
-        },
-        {
-          "name": "Pranjal Katoch",
-          "missed": 6
-        },
-        {
-          "name": "Sidanta Goggate",
-          "missed": 4
-        },
-        {
-          "name": "Barkha Mahesh",
-          "missed": 1
-        },
-        {
-          "name": "Rhea Mathew",
-          "missed": 3
-        }
-      ],
-      "oneOnOneSlots": {
-        "leadersWithSlots": 121,
-        "leadersAvailableToday": 118,
-        "today": 2193,
-        "t1": 725,
-        "t2": 633,
-        "t3": 168,
-        "t4": 149,
-        "t5": 145,
-        "t6": 114,
-        "t7": 76
-      },
-      "categoryBreakdown": [],
-      "topLeaderSlots": [
-        {
-          "name": "Abhaya Balaji",
-          "slots": 14
-        },
-        {
-          "name": "Disha Sharma",
-          "slots": 26
-        },
-        {
-          "name": "Geetika G Mahajan",
-          "slots": 2
-        },
-        {
-          "name": "Kajal Lunkad",
-          "slots": 31
-        },
-        {
-          "name": "Maana H Tamhankar",
-          "slots": 12
-        },
-        {
-          "name": "Moneka Ingley",
-          "slots": 13
-        },
-        {
-          "name": "Nattasha Kapoor",
-          "slots": 25
-        },
-        {
-          "name": "Poonam Dhandania",
-          "slots": 15
-        },
-        {
-          "name": "Priyanka Agarwal",
-          "slots": 50
-        },
-        {
-          "name": "Rooppreet Caur",
-          "slots": 26
-        },
-        {
-          "name": "Shwetha Gururaj",
-          "slots": 38
-        },
-        {
-          "name": "Sumaa Mahesh Gowda",
-          "slots": 9
-        },
-        {
-          "name": "Tamanna Gulati",
-          "slots": 18
-        }
-      ],
-      "slotsFilledToday": 14,
-      "pctSlotsFilledToday": 0.64,
-      "pageViews": {
-        "total1on1": 1036,
-        "slotsAvailable": 611,
-        "pctSlotsAvailable": 59.0
-      }
-    },
-    {
-      "date": "2026-09-05",
-      "dayName": "Saturday",
-      "month": "Sep-26",
-      "groupOnline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 58,
-        "phasingTarget": null,
-        "phasingAchieved": 157
-      },
-      "offline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 48,
-        "phasingTarget": 0,
-        "phasingAchieved": 48
-      },
-      "oneOnOne": {
-        "phasingTarget": null,
-        "phasingAchieved": 30
-      },
-      "groupLeaderPhasingTargets": [],
-      "groupLeaderTargets": [],
-      "groupMissedTargets": [
-        {
-          "name": "Immersive Sound Experience",
-          "missed": 27
-        },
-        {
-          "name": "Gunjan Adya",
-          "missed": 7
-        },
-        {
-          "name": "Parul Khanna",
-          "missed": 14
-        },
-        {
-          "name": "Prateek Bajaj",
-          "missed": 10
-        },
-        {
-          "name": "Tamanna Gulati",
-          "missed": 9
-        },
-        {
-          "name": "Disha Sharma",
-          "missed": 1
-        }
-      ],
-      "oneOnOneSlots": {
-        "leadersWithSlots": 123,
-        "leadersAvailableToday": 110,
-        "today": 1980,
-        "t1": 625,
-        "t2": 624,
-        "t3": 613,
-        "t4": 600,
-        "t5": 573,
-        "t6": 535,
-        "t7": 508
-      },
-      "categoryBreakdown": [],
-      "topLeaderSlots": [
-        {
-          "name": "Abhaya Balaji",
-          "slots": 7
-        },
-        {
-          "name": "Disha Sharma",
-          "slots": 26
-        },
-        {
-          "name": "Kajal Lunkad",
-          "slots": 25
-        },
-        {
-          "name": "Manisha Sajnani",
-          "slots": 13
-        },
-        {
-          "name": "Moneka Ingley",
-          "slots": 10
-        },
-        {
-          "name": "Nattasha Kapoor",
-          "slots": 15
-        },
-        {
-          "name": "Poonam Dhandania",
-          "slots": 5
-        },
-        {
-          "name": "Priyanka Agarwal",
-          "slots": 26
-        },
-        {
-          "name": "Rooppreet Caur",
-          "slots": 15
-        },
-        {
-          "name": "Shwetha Gururaj",
-          "slots": 38
-        },
-        {
-          "name": "Sumaa Mahesh Gowda",
-          "slots": 9
-        },
-        {
-          "name": "Tamanna Gulati",
-          "slots": 19
-        }
-      ],
-      "slotsFilledToday": 15,
-      "pctSlotsFilledToday": 0.76,
-      "pageViews": {
-        "total1on1": 1937,
-        "slotsAvailable": 1200,
-        "pctSlotsAvailable": 62.0
-      }
-    },
-    {
-      "date": "2026-09-06",
-      "dayName": "Sunday",
-      "month": "Sep-26",
-      "groupOnline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 433,
-        "phasingTarget": null,
-        "phasingAchieved": 106
-      },
-      "offline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 146,
-        "phasingTarget": 0,
-        "phasingAchieved": 42
-      },
-      "oneOnOne": {
-        "phasingTarget": null,
-        "phasingAchieved": 33
-      },
-      "groupLeaderPhasingTargets": [],
-      "groupLeaderTargets": [],
-      "groupMissedTargets": [
-        {
-          "name": "Megh and Govind",
-          "missed": 116
-        },
-        {
-          "name": "Nithya Ji",
-          "missed": 38
-        },
-        {
-          "name": "Kavyal Sedanni",
-          "missed": 423
-        },
-        {
-          "name": "Sharmila Awasthi",
-          "missed": 4
-        },
-        {
-          "name": "Supriya Chhabra",
-          "missed": 1
-        }
-      ],
-      "oneOnOneSlots": {
-        "leadersWithSlots": 123,
-        "leadersAvailableToday": 107,
-        "today": 1785,
-        "t1": 657,
-        "t2": 647,
-        "t3": 636,
-        "t4": 598,
-        "t5": 562,
-        "t6": 545,
-        "t7": 498
-      },
-      "categoryBreakdown": [],
-      "topLeaderSlots": [
-        {
-          "name": "Abhaya Balaji",
-          "slots": 6
-        },
-        {
-          "name": "Disha Sharma",
-          "slots": 19
-        },
-        {
-          "name": "Kajal Lunkad",
-          "slots": 10
-        },
-        {
-          "name": "Manisha Sajnani",
-          "slots": 13
-        },
-        {
-          "name": "Moneka Ingley",
-          "slots": 13
-        },
-        {
-          "name": "Nattasha Kapoor",
-          "slots": 12
-        },
-        {
-          "name": "Priyanka Agarwal",
-          "slots": 26
-        },
-        {
-          "name": "Rooppreet Caur",
-          "slots": 15
-        },
-        {
-          "name": "Shwetha Gururaj",
-          "slots": 38
-        },
-        {
-          "name": "Sumaa Mahesh Gowda",
-          "slots": 9
-        },
-        {
-          "name": "Tamanna Gulati",
-          "slots": 16
-        }
-      ],
-      "slotsFilledToday": 17,
-      "pctSlotsFilledToday": 0.95,
-      "pageViews": {
-        "total1on1": 1543,
-        "slotsAvailable": 1211,
-        "pctSlotsAvailable": 78.0
-      }
-    },
-    {
-      "date": "2026-09-07",
-      "dayName": "Monday",
-      "month": "Sep-26",
-      "groupOnline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 23,
-        "phasingTarget": null,
-        "phasingAchieved": 128
-      },
-      "offline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 0,
-        "phasingTarget": 0,
-        "phasingAchieved": 18
-      },
-      "oneOnOne": {
-        "phasingTarget": null,
-        "phasingAchieved": 40
-      },
-      "groupLeaderPhasingTargets": [],
-      "groupLeaderTargets": [],
-      "groupMissedTargets": [
-        {
-          "name": "Ashwini Kamath",
-          "missed": 9
-        },
-        {
-          "name": "Rhea Mathew",
-          "missed": 14
-        },
-        {
-          "name": "Rooppreet Caur",
-          "missed": 8
-        },
-        {
-          "name": "Susitha Pappiah",
-          "missed": 15
-        },
-        {
-          "name": "Meenakshi Mishra",
-          "missed": 4
-        },
-        {
-          "name": "Navneeth Vallabh",
-          "missed": 1
-        }
-      ],
-      "oneOnOneSlots": {
-        "leadersWithSlots": 121,
-        "leadersAvailableToday": 115,
-        "today": 1898,
-        "t1": 646,
-        "t2": 634,
-        "t3": 598,
-        "t4": 562,
-        "t5": 544,
-        "t6": 498,
-        "t7": 19
-      },
-      "categoryBreakdown": [],
-      "topLeaderSlots": [
-        {
-          "name": "Abhaya Balaji",
-          "slots": 7
-        },
-        {
-          "name": "Disha Sharma",
-          "slots": 25
-        },
-        {
-          "name": "Geetika G Mahajan",
-          "slots": 4
-        },
-        {
-          "name": "Kajal Lunkad",
-          "slots": 32
-        },
-        {
-          "name": "Manisha Sajnani",
-          "slots": 13
-        },
-        {
-          "name": "Moneka Ingley",
-          "slots": 13
-        },
-        {
-          "name": "Naina Goyal",
-          "slots": 12
-        },
-        {
-          "name": "Nattasha Kapoor",
-          "slots": 10
-        },
-        {
-          "name": "Poonam Dhandania",
-          "slots": 4
-        },
-        {
-          "name": "Priyanka Agarwal",
-          "slots": 26
-        },
-        {
-          "name": "Shwetha Gururaj",
-          "slots": 5
-        },
-        {
-          "name": "Sumaa Mahesh Gowda",
-          "slots": 9
-        },
-        {
-          "name": "Tamanna Gulati",
-          "slots": 31
-        }
-      ],
-      "slotsFilledToday": 21,
-      "pctSlotsFilledToday": 1.11,
-      "pageViews": {
-        "total1on1": 1850,
-        "slotsAvailable": 888,
-        "pctSlotsAvailable": 48.0
-      }
-    },
-    {
-      "date": "2026-09-08",
-      "dayName": "Tuesday",
-      "month": "Sep-26",
-      "groupOnline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 10,
-        "phasingTarget": null,
-        "phasingAchieved": 148
-      },
-      "offline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 0,
-        "phasingTarget": 0,
-        "phasingAchieved": 11
-      },
-      "oneOnOne": {
-        "phasingTarget": null,
-        "phasingAchieved": 34
-      },
-      "groupLeaderPhasingTargets": [],
-      "groupLeaderTargets": [],
-      "groupMissedTargets": [
-        {
-          "name": "Amrita Shah",
-          "missed": 6
-        },
-        {
-          "name": "Bhupali Deore",
-          "missed": 8
-        },
-        {
-          "name": "Harpreet B Sharma",
-          "missed": 7
-        },
-        {
-          "name": "Nishi Shah",
-          "missed": 1
-        },
-        {
-          "name": "Priyanka Agarwal",
-          "missed": 8
-        },
-        {
-          "name": "Jyoti Soni",
-          "missed": 1
-        },
-        {
-          "name": "Divyaa",
-          "missed": 5
-        },
-        {
-          "name": "Vanita Keswani",
-          "missed": 1
-        }
-      ],
-      "oneOnOneSlots": {
-        "leadersWithSlots": 121,
-        "leadersAvailableToday": 118,
-        "today": 1900,
-        "t1": 656,
-        "t2": 621,
-        "t3": 575,
-        "t4": 555,
-        "t5": 503,
-        "t6": 31,
-        "t7": 22
-      },
-      "categoryBreakdown": [],
-      "topLeaderSlots": [
-        {
-          "name": "Abhaya Balaji",
-          "slots": 7
-        },
-        {
-          "name": "Disha Sharma",
-          "slots": 26
-        },
-        {
-          "name": "Geetika G Mahajan",
-          "slots": 4
-        },
-        {
-          "name": "Kajal Lunkad",
-          "slots": 31
-        },
-        {
-          "name": "Manisha Sajnani",
-          "slots": 23
-        },
-        {
-          "name": "Moneka Ingley",
-          "slots": 12
-        },
-        {
-          "name": "Naina Goyal",
-          "slots": 2
-        },
-        {
-          "name": "Poonam Dhandania",
-          "slots": 15
-        },
-        {
-          "name": "Priyanka Agarwal",
-          "slots": 26
-        },
-        {
-          "name": "Shwetha Gururaj",
-          "slots": 4
-        },
-        {
-          "name": "Sumaa Mahesh Gowda",
-          "slots": 9
-        },
-        {
-          "name": "Tamanna Gulati",
-          "slots": 32
-        }
-      ],
-      "slotsFilledToday": 19,
-      "pctSlotsFilledToday": 1.0,
-      "pageViews": {
-        "total1on1": 1198,
-        "slotsAvailable": 575,
-        "pctSlotsAvailable": 48.0
-      }
-    },
-    {
-      "date": "2026-09-09",
-      "dayName": "Wednesday",
-      "month": "Sep-26",
-      "groupOnline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 45,
-        "phasingTarget": null,
-        "phasingAchieved": 171
-      },
-      "offline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 0,
-        "phasingTarget": 0,
-        "phasingAchieved": 11
-      },
-      "oneOnOne": {
-        "phasingTarget": null,
-        "phasingAchieved": 28
-      },
-      "groupLeaderPhasingTargets": [],
-      "groupLeaderTargets": [],
-      "groupMissedTargets": [
-        {
-          "name": "Anupama Chatterjee",
-          "missed": 7
-        },
-        {
-          "name": "Jyotismita Das",
-          "missed": 9
-        },
-        {
-          "name": "Smita Venkatesh",
-          "missed": 19
-        },
-        {
-          "name": "Sonika Vickraman",
-          "missed": 10
-        },
-        {
-          "name": "Ved Prakash",
-          "missed": 12
-        },
-        {
-          "name": "Debanjan Medhi",
-          "missed": 5
-        },
-        {
-          "name": "Shilpa Goel",
-          "missed": 1
-        },
-        {
-          "name": "Vaidehi Surotia",
-          "missed": 1
-        }
-      ],
-      "oneOnOneSlots": {
-        "leadersWithSlots": 121,
-        "leadersAvailableToday": 117,
-        "today": 1860,
-        "t1": 615,
-        "t2": 583,
-        "t3": 560,
-        "t4": 503,
-        "t5": 41,
-        "t6": 33,
-        "t7": 18
-      },
-      "categoryBreakdown": [],
-      "topLeaderSlots": [
-        {
-          "name": "Abhaya Balaji",
-          "slots": 7
-        },
-        {
-          "name": "Disha Sharma",
-          "slots": 18
-        },
-        {
-          "name": "Geetika G Mahajan",
-          "slots": 3
-        },
-        {
-          "name": "Kajal Lunkad",
-          "slots": 32
-        },
-        {
-          "name": "Manisha Sajnani",
-          "slots": 13
-        },
-        {
-          "name": "Moneka Ingley",
-          "slots": 13
-        },
-        {
-          "name": "Naina Goyal",
-          "slots": 6
-        },
-        {
-          "name": "Poonam Dhandania",
-          "slots": 9
-        },
-        {
-          "name": "Roshni Malek",
-          "slots": 4
-        },
-        {
-          "name": "Shwetha Gururaj",
-          "slots": 5
-        },
-        {
-          "name": "Sumaa Mahesh Gowda",
-          "slots": 9
-        },
-        {
-          "name": "Tamanna Gulati",
-          "slots": 32
-        }
-      ],
-      "slotsFilledToday": 13,
-      "pctSlotsFilledToday": 0.7,
-      "pageViews": {
-        "total1on1": 1458,
-        "slotsAvailable": 910,
-        "pctSlotsAvailable": 62.0
-      }
-    },
-    {
-      "date": "2026-09-10",
-      "dayName": "Thursday",
-      "month": "Sep-26",
-      "groupOnline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 337,
-        "phasingTarget": null,
-        "phasingAchieved": 237
-      },
-      "offline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 0,
-        "phasingTarget": 0,
-        "phasingAchieved": 29
-      },
-      "oneOnOne": {
-        "phasingTarget": null,
-        "phasingAchieved": 32
-      },
-      "groupLeaderPhasingTargets": [],
-      "groupLeaderTargets": [],
-      "groupMissedTargets": [
-        {
-          "name": "Dr. Tamanna C",
-          "missed": 238
-        },
-        {
-          "name": "Vidhi Agarwal",
-          "missed": 32
-        },
-        {
-          "name": "Arpita Thakkar",
-          "missed": 6
-        },
-        {
-          "name": "Dr. Neha Racca",
-          "missed": 8
-        },
-        {
-          "name": "Ashima Sood Patil",
-          "missed": 1
-        },
-        {
-          "name": "Divyaa",
-          "missed": 3
-        },
-        {
-          "name": "Renu Kaushik",
-          "missed": 1
-        },
-        {
-          "name": "Sanyaas In The City",
-          "missed": 1
-        },
-        {
-          "name": "Shaan",
-          "missed": 1
-        }
-      ],
-      "oneOnOneSlots": {
-        "leadersWithSlots": 119,
-        "leadersAvailableToday": 113,
-        "today": 1740,
-        "t1": 568,
-        "t2": 581,
-        "t3": 511,
-        "t4": 70,
-        "t5": 69,
-        "t6": 45,
-        "t7": 36
-      },
-      "categoryBreakdown": [],
-      "topLeaderSlots": [
-        {
-          "name": "Abhaya Balaji",
-          "slots": 7
-        },
-        {
-          "name": "Disha Sharma",
-          "slots": 26
-        },
-        {
-          "name": "Geetika G Mahajan",
-          "slots": 4
-        },
-        {
-          "name": "Kajal Lunkad",
-          "slots": 12
-        },
-        {
-          "name": "Manisha Sajnani",
-          "slots": 26
-        },
-        {
-          "name": "Moneka Ingley",
-          "slots": 12
-        },
-        {
-          "name": "Naina Goyal",
-          "slots": 6
-        },
-        {
-          "name": "Poonam Dhandania",
-          "slots": 9
-        },
-        {
-          "name": "Roshni Malek",
-          "slots": 19
-        },
-        {
-          "name": "Shwetha Gururaj",
-          "slots": 2
-        },
-        {
-          "name": "Sumaa Mahesh Gowda",
-          "slots": 9
-        },
-        {
-          "name": "Tamanna Gulati",
-          "slots": 21
-        }
-      ],
-      "slotsFilledToday": 14,
-      "pctSlotsFilledToday": 0.8,
-      "pageViews": {
-        "total1on1": 864,
-        "slotsAvailable": 751,
-        "pctSlotsAvailable": 87.0
-      }
-    },
-    {
-      "date": "2026-09-11",
-      "dayName": "Friday",
-      "month": "Sep-26",
-      "groupOnline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 454,
-        "phasingTarget": null,
-        "phasingAchieved": 207
-      },
-      "offline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 0,
-        "phasingTarget": 0,
-        "phasingAchieved": 28
-      },
-      "oneOnOne": {
-        "phasingTarget": null,
-        "phasingAchieved": 38
-      },
-      "groupLeaderPhasingTargets": [],
-      "groupLeaderTargets": [],
-      "groupMissedTargets": [
-        {
-          "name": "Dr. Rashmi N Muthalkar",
-          "missed": 370
-        },
-        {
-          "name": "Aditi Grover",
-          "missed": 8
-        },
-        {
-          "name": "Rhea Mathew",
-          "missed": 4
-        },
-        {
-          "name": "Amritaa Shankar",
-          "missed": 1
-        }
-      ],
-      "oneOnOneSlots": {
-        "leadersWithSlots": 119,
-        "leadersAvailableToday": 113,
-        "today": 1676,
-        "t1": 615,
-        "t2": 535,
-        "t3": 120,
-        "t4": 122,
-        "t5": 98,
-        "t6": 95,
-        "t7": 75
-      },
-      "categoryBreakdown": [],
-      "topLeaderSlots": [
-        {
-          "name": "Disha Sharma",
-          "slots": 26
-        },
-        {
-          "name": "Manisha Sajnani",
-          "slots": 26
-        },
-        {
-          "name": "Moneka Ingley",
-          "slots": 13
-        },
-        {
-          "name": "Naina Goyal",
-          "slots": 5
-        },
-        {
-          "name": "Parul Khanna",
-          "slots": 6
-        },
-        {
-          "name": "Poonam Dhandania",
-          "slots": 14
-        },
-        {
-          "name": "Priyanka Agarwal",
-          "slots": 7
-        },
-        {
-          "name": "Rooppreet Caur",
-          "slots": 10
-        },
-        {
-          "name": "Roshni Malek",
-          "slots": 19
-        },
-        {
-          "name": "Shwetha Gururaj",
-          "slots": 5
-        },
-        {
-          "name": "Sumaa Mahesh Gowda",
-          "slots": 9
-        },
-        {
-          "name": "Tamanna Gulati",
-          "slots": 9
-        }
-      ],
-      "slotsFilledToday": 22,
-      "pctSlotsFilledToday": 1.31,
-      "pageViews": {
-        "total1on1": 1421,
-        "slotsAvailable": 1299,
-        "pctSlotsAvailable": 91.0
-      }
-    },
-    {
-      "date": "2026-09-12",
-      "dayName": "Saturday",
-      "month": "Sep-26",
-      "groupOnline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 70,
-        "phasingTarget": null,
-        "phasingAchieved": 88
-      },
-      "offline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 0,
-        "phasingTarget": 0,
-        "phasingAchieved": 27
-      },
-      "oneOnOne": {
-        "phasingTarget": null,
-        "phasingAchieved": 34
-      },
-      "groupLeaderPhasingTargets": [],
-      "groupLeaderTargets": [],
-      "groupMissedTargets": [
-        {
-          "name": "Ellaeenah Niloufer",
-          "missed": 7
-        },
-        {
-          "name": "Mohini Srishati",
-          "missed": 10
-        },
-        {
-          "name": "Rashi Gaur",
-          "missed": 9
-        },
-        {
-          "name": "Disha Sharma",
-          "missed": 2
-        },
-        {
-          "name": "Krishnna",
-          "missed": 1
-        }
-      ],
-      "oneOnOneSlots": {
-        "leadersWithSlots": 116,
-        "leadersAvailableToday": 110,
-        "today": 1746,
-        "t1": 549,
-        "t2": 513,
-        "t3": 519,
-        "t4": 489,
-        "t5": 483,
-        "t6": 486,
-        "t7": 392
-      },
-      "categoryBreakdown": [],
-      "topLeaderSlots": [
-        {
-          "name": "Abhaya Balaji",
-          "slots": 9
-        },
-        {
-          "name": "Disha Sharma",
-          "slots": 26
-        },
-        {
-          "name": "Geetika G Mahajan",
-          "slots": 8
-        },
-        {
-          "name": "Kajal Lunkad",
-          "slots": 30
-        },
-        {
-          "name": "Manisha Sajnani",
-          "slots": 26
-        },
-        {
-          "name": "Moneka Ingley",
-          "slots": 13
-        },
-        {
-          "name": "Naina Goyal",
-          "slots": 3
-        },
-        {
-          "name": "Parul Khanna",
-          "slots": 11
-        },
-        {
-          "name": "Poonam Dhandania",
-          "slots": 4
-        },
-        {
-          "name": "Priyanka Agarwal",
-          "slots": 13
-        },
-        {
-          "name": "Rooppreet Caur",
-          "slots": 19
-        },
-        {
-          "name": "Roshni Malek",
-          "slots": 19
-        },
-        {
-          "name": "Shwetha Gururaj",
-          "slots": 5
-        },
-        {
-          "name": "Sumaa Mahesh Gowda",
-          "slots": 9
-        },
-        {
-          "name": "Tamanna Gulati",
-          "slots": 23
-        }
-      ],
-      "slotsFilledToday": 19,
-      "pctSlotsFilledToday": 1.09,
-      "pageViews": {
-        "total1on1": 1110,
-        "slotsAvailable": 983,
-        "pctSlotsAvailable": 89.0
-      }
-    },
-    {
-      "date": "2026-09-13",
-      "dayName": "Sunday",
-      "month": "Sep-26",
-      "groupOnline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 49,
-        "phasingTarget": null,
-        "phasingAchieved": 71
-      },
-      "offline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 0,
-        "phasingTarget": 0,
-        "phasingAchieved": 19
-      },
-      "oneOnOne": {
-        "phasingTarget": null,
-        "phasingAchieved": 37
-      },
-      "groupLeaderPhasingTargets": [],
-      "groupLeaderTargets": [],
-      "groupMissedTargets": [
-        {
-          "name": "Swapnil Gawde",
-          "missed": 41
-        },
-        {
-          "name": "Alipta Sabharwal",
-          "missed": 8
-        },
-        {
-          "name": "Dr. Neelam Parwani",
-          "missed": 9
-        },
-        {
-          "name": "Ivy Roy",
-          "missed": 9
-        },
-        {
-          "name": "Sweta Gusain",
-          "missed": 1
-        },
-        {
-          "name": "Sharmila Awasthi",
-          "missed": 3
-        }
-      ],
-      "oneOnOneSlots": {
-        "leadersWithSlots": 119,
-        "leadersAvailableToday": 107,
-        "today": 1622,
-        "t1": 547,
-        "t2": 566,
-        "t3": 540,
-        "t4": 533,
-        "t5": 522,
-        "t6": 424,
-        "t7": 395
-      },
-      "categoryBreakdown": [],
-      "topLeaderSlots": [
-        {
-          "name": "Disha Sharma",
-          "slots": 26
-        },
-        {
-          "name": "Kajal Lunkad",
-          "slots": 14
-        },
-        {
-          "name": "Manisha Sajnani",
-          "slots": 13
-        },
-        {
-          "name": "Moneka Ingley",
-          "slots": 13
-        },
-        {
-          "name": "Poonam Dhandania",
-          "slots": 5
-        },
-        {
-          "name": "Priyanka Agarwal",
-          "slots": 13
-        },
-        {
-          "name": "Rooppreet Caur",
-          "slots": 19
-        },
-        {
-          "name": "Roshni Malek",
-          "slots": 19
-        },
-        {
-          "name": "Shwetha Gururaj",
-          "slots": 9
-        },
-        {
-          "name": "Sumaa Mahesh Gowda",
-          "slots": 9
-        },
-        {
-          "name": "Tamanna Gulati",
-          "slots": 17
-        }
-      ],
-      "slotsFilledToday": 13,
-      "pctSlotsFilledToday": 0.8,
-      "pageViews": {
-        "total1on1": 858,
-        "slotsAvailable": 697,
-        "pctSlotsAvailable": 81.0
-      }
-    },
-    {
-      "date": "2026-09-14",
-      "dayName": "Monday",
-      "month": "Sep-26",
-      "groupOnline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 10,
-        "phasingTarget": null,
-        "phasingAchieved": 71
-      },
-      "offline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 0,
-        "phasingTarget": 0,
-        "phasingAchieved": 16
-      },
-      "oneOnOne": {
-        "phasingTarget": null,
-        "phasingAchieved": 27
-      },
-      "groupLeaderPhasingTargets": [],
-      "groupLeaderTargets": [],
-      "groupMissedTargets": [
-        {
-          "name": "Pallavi Kambo",
-          "missed": 9
-        },
-        {
-          "name": "Shalini Chugh",
-          "missed": 9
-        },
-        {
-          "name": "Shreya Singh",
-          "missed": 5
-        },
-        {
-          "name": "Shweta Chatterjee",
-          "missed": 9
-        },
-        {
-          "name": "Siddhi Shah",
-          "missed": 10
-        },
-        {
-          "name": "Ashwini Bhave",
-          "missed": 1
-        },
-        {
-          "name": "Meenakshi Mishra",
-          "missed": 4
-        }
-      ],
-      "oneOnOneSlots": {
-        "leadersWithSlots": 111,
-        "leadersAvailableToday": 103,
-        "today": 1516,
-        "t1": 594,
-        "t2": 581,
-        "t3": 575,
-        "t4": 549,
-        "t5": 466,
-        "t6": 436,
-        "t7": 70
-      },
-      "categoryBreakdown": [],
-      "topLeaderSlots": [
-        {
-          "name": "Abhaya Balaji",
-          "slots": 33
-        },
-        {
-          "name": "Disha Sharma",
-          "slots": 25
-        },
-        {
-          "name": "Geetika G Mahajan",
-          "slots": 14
-        },
-        {
-          "name": "Kajal Lunkad",
-          "slots": 29
-        },
-        {
-          "name": "Manisha Sajnani",
-          "slots": 13
-        },
-        {
-          "name": "Moneka Ingley",
-          "slots": 13
-        },
-        {
-          "name": "Naina Goyal",
-          "slots": 3
-        },
-        {
-          "name": "Poonam Dhandania",
-          "slots": 15
-        },
-        {
-          "name": "Priyanka Agarwal",
-          "slots": 13
-        },
-        {
-          "name": "Rooppreet Caur",
-          "slots": 19
-        },
-        {
-          "name": "Roshni Malek",
-          "slots": 19
-        },
-        {
-          "name": "Shaili Netarwala",
-          "slots": 1
-        },
-        {
-          "name": "Shwetha Gururaj",
-          "slots": 20
-        },
-        {
-          "name": "Sumaa Mahesh Gowda",
-          "slots": 9
-        },
-        {
-          "name": "Tamanna Gulati",
-          "slots": 26
-        }
-      ],
-      "slotsFilledToday": 12,
-      "pctSlotsFilledToday": 0.79,
-      "pageViews": {
-        "total1on1": 716,
-        "slotsAvailable": 453,
-        "pctSlotsAvailable": 63.0
-      }
-    },
-    {
-      "date": "2026-09-15",
-      "dayName": "Tuesday",
-      "month": "Sep-26",
-      "groupOnline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 67,
-        "phasingTarget": null,
-        "phasingAchieved": 143
-      },
-      "offline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 0,
-        "phasingTarget": 0,
-        "phasingAchieved": 29
-      },
-      "oneOnOne": {
-        "phasingTarget": null,
-        "phasingAchieved": 24
-      },
-      "groupLeaderPhasingTargets": [],
-      "groupLeaderTargets": [],
-      "groupMissedTargets": [
-        {
-          "name": "Janhvi V Singh",
-          "missed": 39
-        },
-        {
-          "name": "Rashika Kaul",
-          "missed": 4
-        },
-        {
-          "name": "Divyaa",
-          "missed": 4
-        },
-        {
-          "name": "Setu Gokani",
-          "missed": 1
-        },
-        {
-          "name": "Taniyaa Gupta",
-          "missed": 1
-        }
-      ],
-      "oneOnOneSlots": {
-        "leadersWithSlots": 110,
-        "leadersAvailableToday": 105,
-        "today": 1656,
-        "t1": 594,
-        "t2": 588,
-        "t3": 563,
-        "t4": 481,
-        "t5": 448,
-        "t6": 83,
-        "t7": 67
-      },
-      "categoryBreakdown": [],
-      "topLeaderSlots": [
-        {
-          "name": "Abhaya Balaji",
-          "slots": 33
-        },
-        {
-          "name": "Disha Sharma",
-          "slots": 26
-        },
-        {
-          "name": "Geetika G Mahajan",
-          "slots": 14
-        },
-        {
-          "name": "Kajal Lunkad",
-          "slots": 40
-        },
-        {
-          "name": "Manisha Sajnani",
-          "slots": 13
-        },
-        {
-          "name": "Moneka Ingley",
-          "slots": 13
-        },
-        {
-          "name": "Naina Goyal",
-          "slots": 1
-        },
-        {
-          "name": "Poonam Dhandania",
-          "slots": 15
-        },
-        {
-          "name": "Priyanka Agarwal",
-          "slots": 13
-        },
-        {
-          "name": "Rooppreet Caur",
-          "slots": 19
-        },
-        {
-          "name": "Roshni Malek",
-          "slots": 15
-        },
-        {
-          "name": "Shaili Netarwala",
-          "slots": 12
-        },
-        {
-          "name": "Shwetha Gururaj",
-          "slots": 20
-        },
-        {
-          "name": "Sumaa Mahesh Gowda",
-          "slots": 9
-        },
-        {
-          "name": "Tamanna Gulati",
-          "slots": 34
-        }
-      ],
-      "slotsFilledToday": 16,
-      "pctSlotsFilledToday": 0.97,
-      "pageViews": {
-        "total1on1": 1243,
-        "slotsAvailable": 517,
-        "pctSlotsAvailable": 42.0
-      }
-    },
-    {
-      "date": "2026-09-16",
-      "dayName": "Wednesday",
-      "month": "Sep-26",
-      "groupOnline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 282,
-        "phasingTarget": null,
-        "phasingAchieved": 165
-      },
-      "offline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 0,
-        "phasingTarget": 0,
-        "phasingAchieved": 16
-      },
-      "oneOnOne": {
-        "phasingTarget": null,
-        "phasingAchieved": 34
-      },
-      "groupLeaderPhasingTargets": [],
-      "groupLeaderTargets": [],
-      "groupMissedTargets": [
-        {
-          "name": "Kavyal Sedanni",
-          "missed": 424
-        },
-        {
-          "name": "Chaittali",
-          "missed": 5
-        },
-        {
-          "name": "Pranjal Katoch",
-          "missed": 6
-        },
-        {
-          "name": "Debanjan Medhi",
-          "missed": 3
-        }
-      ],
-      "oneOnOneSlots": {
-        "leadersWithSlots": 110,
-        "leadersAvailableToday": 107,
-        "today": 1658,
-        "t1": 591,
-        "t2": 580,
-        "t3": 485,
-        "t4": 452,
-        "t5": 83,
-        "t6": 67,
-        "t7": 66
-      },
-      "categoryBreakdown": [],
-      "topLeaderSlots": [
-        {
-          "name": "Abhaya Balaji",
-          "slots": 9
-        },
-        {
-          "name": "Disha Sharma",
-          "slots": 26
-        },
-        {
-          "name": "Geetika G Mahajan",
-          "slots": 14
-        },
-        {
-          "name": "Kajal Lunkad",
-          "slots": 32
-        },
-        {
-          "name": "Maana H Tamhankar",
-          "slots": 5
-        },
-        {
-          "name": "Manisha Sajnani",
-          "slots": 13
-        },
-        {
-          "name": "Moneka Ingley",
-          "slots": 13
-        },
-        {
-          "name": "Naina Goyal",
-          "slots": 8
-        },
-        {
-          "name": "Poonam Dhandania",
-          "slots": 16
-        },
-        {
-          "name": "Priyanka Agarwal",
-          "slots": 13
-        },
-        {
-          "name": "Rooppreet Caur",
-          "slots": 18
-        },
-        {
-          "name": "Roshni Malek",
-          "slots": 25
-        },
-        {
-          "name": "Shaili Netarwala",
-          "slots": 4
-        },
-        {
-          "name": "Shwetha Gururaj",
-          "slots": 21
-        },
-        {
-          "name": "Sumaa Mahesh Gowda",
-          "slots": 9
-        },
-        {
-          "name": "Tamanna Gulati",
-          "slots": 32
-        }
-      ],
-      "slotsFilledToday": 19,
-      "pctSlotsFilledToday": 1.15,
-      "pageViews": {
-        "total1on1": 1671,
-        "slotsAvailable": 1195,
-        "pctSlotsAvailable": 72.0
-      }
-    },
-    {
-      "date": "2026-09-17",
-      "dayName": "Thursday",
-      "month": "Sep-26",
-      "groupOnline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 36,
-        "phasingTarget": null,
-        "phasingAchieved": 90
-      },
-      "offline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 0,
-        "phasingTarget": 0,
-        "phasingAchieved": 25
-      },
-      "oneOnOne": {
-        "phasingTarget": null,
-        "phasingAchieved": 39
-      },
-      "groupLeaderPhasingTargets": [],
-      "groupLeaderTargets": [],
-      "groupMissedTargets": [
-        {
-          "name": "Nattasha Kapoor",
-          "missed": 11
-        },
-        {
-          "name": "Neha Ranglani",
-          "missed": 12
-        },
-        {
-          "name": "Ridhhimaa Tandon",
-          "missed": 3
-        },
-        {
-          "name": "Manka Malik",
-          "missed": 9
-        },
-        {
-          "name": "Divyaa",
-          "missed": 3
-        },
-        {
-          "name": "Rishita Makhija",
-          "missed": 1
-        }
-      ],
-      "oneOnOneSlots": {
-        "leadersWithSlots": 113,
-        "leadersAvailableToday": 112,
-        "today": 1716,
-        "t1": 657,
-        "t2": 553,
-        "t3": 509,
-        "t4": 159,
-        "t5": 145,
-        "t6": 137,
-        "t7": 130
-      },
-      "categoryBreakdown": [],
-      "topLeaderSlots": [
-        {
-          "name": "Abhaya Balaji",
-          "slots": 5
-        },
-        {
-          "name": "Disha Sharma",
-          "slots": 25
-        },
-        {
-          "name": "Geetika G Mahajan",
-          "slots": 14
-        },
-        {
-          "name": "Kajal Lunkad",
-          "slots": 32
-        },
-        {
-          "name": "Maana H Tamhankar",
-          "slots": 15
-        },
-        {
-          "name": "Manisha Sajnani",
-          "slots": 13
-        },
-        {
-          "name": "Moneka Ingley",
-          "slots": 13
-        },
-        {
-          "name": "Naina Goyal",
-          "slots": 1
-        },
-        {
-          "name": "Nattasha Kapoor",
-          "slots": 5
-        },
-        {
-          "name": "Parul Khanna",
-          "slots": 11
-        },
-        {
-          "name": "Poonam Dhandania",
-          "slots": 14
-        },
-        {
-          "name": "Priyanka Agarwal",
-          "slots": 13
-        },
-        {
-          "name": "Rooppreet Caur",
-          "slots": 19
-        },
-        {
-          "name": "Roshni Malek",
-          "slots": 24
-        },
-        {
-          "name": "Shaili Netarwala",
-          "slots": 5
-        },
-        {
-          "name": "Shwetha Gururaj",
-          "slots": 21
-        },
-        {
-          "name": "Sumaa Mahesh Gowda",
-          "slots": 9
-        },
-        {
-          "name": "Tamanna Gulati",
-          "slots": 34
-        }
-      ],
-      "slotsFilledToday": 18,
-      "pctSlotsFilledToday": 1.05,
-      "pageViews": {
-        "total1on1": 2065,
-        "slotsAvailable": 1140,
-        "pctSlotsAvailable": 55.0
-      }
-    },
-    {
-      "date": "2026-09-18",
-      "dayName": "Friday",
-      "month": "Sep-26",
-      "groupOnline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 207,
-        "phasingTarget": null,
-        "phasingAchieved": 88
-      },
-      "offline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 0,
-        "phasingTarget": 0,
-        "phasingAchieved": 14
-      },
-      "oneOnOne": {
-        "phasingTarget": null,
-        "phasingAchieved": 46
-      },
-      "groupLeaderPhasingTargets": [],
-      "groupLeaderTargets": [],
-      "groupMissedTargets": [
-        {
-          "name": "Peyush Bhatia",
-          "missed": 9
-        },
-        {
-          "name": "Vanita Keswani",
-          "missed": 7
-        },
-        {
-          "name": "Nayana Cariappa",
-          "missed": 6
-        },
-        {
-          "name": "Binita Aamol Rege",
-          "missed": 9
-        },
-        {
-          "name": "Rhea Mathew",
-          "missed": 1
-        },
-        {
-          "name": "Siddhi Shah",
-          "missed": 6
-        },
-        {
-          "name": "Neha Kumra",
-          "missed": 10
-        }
-      ],
-      "oneOnOneSlots": {
-        "leadersWithSlots": 111,
-        "leadersAvailableToday": 108,
-        "today": 1723,
-        "t1": 565,
-        "t2": 541,
-        "t3": 166,
-        "t4": 154,
-        "t5": 150,
-        "t6": 143,
-        "t7": 103
-      },
-      "categoryBreakdown": [],
-      "topLeaderSlots": [
-        {
-          "name": "Abhaya Balaji",
-          "slots": 5
-        },
-        {
-          "name": "Disha Sharma",
-          "slots": 26
-        },
-        {
-          "name": "Geetika G Mahajan",
-          "slots": 19
-        },
-        {
-          "name": "Maana H Tamhankar",
-          "slots": 23
-        },
-        {
-          "name": "Manisha Sajnani",
-          "slots": 13
-        },
-        {
-          "name": "Moneka Ingley",
-          "slots": 13
-        },
-        {
-          "name": "Naina Goyal",
-          "slots": 7
-        },
-        {
-          "name": "Nattasha Kapoor",
-          "slots": 13
-        },
-        {
-          "name": "Poonam Dhandania",
-          "slots": 10
-        },
-        {
-          "name": "Priyanka Agarwal",
-          "slots": 13
-        },
-        {
-          "name": "Rooppreet Caur",
-          "slots": 19
-        },
-        {
-          "name": "Roshni Malek",
-          "slots": 25
-        },
-        {
-          "name": "Shwetha Gururaj",
-          "slots": 21
-        },
-        {
-          "name": "Sumaa Mahesh Gowda",
-          "slots": 9
-        },
-        {
-          "name": "Tamanna Gulati",
-          "slots": 30
-        }
-      ],
-      "slotsFilledToday": 14,
-      "pctSlotsFilledToday": 0.81,
-      "pageViews": {
-        "total1on1": 1392,
-        "slotsAvailable": 650,
-        "pctSlotsAvailable": 47.0
-      }
-    },
-    {
-      "date": "2026-09-19",
-      "dayName": "Saturday",
-      "month": "Sep-26",
-      "groupOnline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 25,
-        "phasingTarget": null,
-        "phasingAchieved": 72
-      },
-      "offline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 0,
-        "phasingTarget": 0,
-        "phasingAchieved": 11
-      },
-      "oneOnOne": {
-        "phasingTarget": null,
-        "phasingAchieved": 37
-      },
-      "groupLeaderPhasingTargets": [],
-      "groupLeaderTargets": [],
-      "groupMissedTargets": [
-        {
-          "name": "Denzil Oconnell",
-          "missed": 10
-        },
-        {
-          "name": "Swapnil Gawde",
-          "missed": 17
-        },
-        {
-          "name": "Mahima Mor",
-          "missed": 14
-        },
-        {
-          "name": "Disha Sharma",
-          "missed": 4
-        }
-      ],
-      "oneOnOneSlots": {
-        "leadersWithSlots": 114,
-        "leadersAvailableToday": 96,
-        "today": 1504,
-        "t1": 564,
-        "t2": 636,
-        "t3": 635,
-        "t4": 620,
-        "t5": 623,
-        "t6": 554,
-        "t7": 499
-      },
-      "categoryBreakdown": [],
-      "topLeaderSlots": [
-        {
-          "name": "Disha Sharma",
-          "slots": 30
-        },
-        {
-          "name": "Moneka Ingley",
-          "slots": 13
-        },
-        {
-          "name": "Nattasha Kapoor",
-          "slots": 13
-        },
-        {
-          "name": "Poonam Dhandania",
-          "slots": 10
-        },
-        {
-          "name": "Priyanka Agarwal",
-          "slots": 13
-        },
-        {
-          "name": "Roshni Malek",
-          "slots": 25
-        },
-        {
-          "name": "Shwetha Gururaj",
-          "slots": 21
-        },
-        {
-          "name": "Sumaa Mahesh Gowda",
-          "slots": 9
-        },
-        {
-          "name": "Tamanna Gulati",
-          "slots": 15
-        }
-      ],
-      "slotsFilledToday": 18,
-      "pctSlotsFilledToday": 1.2,
-      "pageViews": {
-        "total1on1": 980,
-        "slotsAvailable": 508,
-        "pctSlotsAvailable": 52.0
-      }
-    },
-    {
-      "date": "2026-09-20",
-      "dayName": "Sunday",
-      "month": "Sep-26",
-      "groupOnline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 6,
-        "phasingTarget": null,
-        "phasingAchieved": 75
-      },
-      "offline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 0,
-        "phasingTarget": 0,
-        "phasingAchieved": 31
-      },
-      "oneOnOne": {
-        "phasingTarget": null,
-        "phasingAchieved": 37
-      },
-      "groupLeaderPhasingTargets": [],
-      "groupLeaderTargets": [],
-      "groupMissedTargets": [
-        {
-          "name": "Preety",
-          "missed": 1
-        },
-        {
-          "name": "Mystic Grace",
-          "missed": 10
-        },
-        {
-          "name": "Sharmila Awasthi",
-          "missed": 4
-        },
-        {
-          "name": "Krishna Jangid",
-          "missed": 18
-        },
-        {
-          "name": "Rishi Nanda",
-          "missed": 1
-        }
-      ],
-      "oneOnOneSlots": {
-        "leadersWithSlots": 112,
-        "leadersAvailableToday": 98,
-        "today": 1483,
-        "t1": 649,
-        "t2": 654,
-        "t3": 639,
-        "t4": 642,
-        "t5": 567,
-        "t6": 516,
-        "t7": 483
-      },
-      "categoryBreakdown": [],
-      "topLeaderSlots": [
-        {
-          "name": "Disha Sharma",
-          "slots": 26
-        },
-        {
-          "name": "Moneka Ingley",
-          "slots": 13
-        },
-        {
-          "name": "Naina Goyal",
-          "slots": 2
-        },
-        {
-          "name": "Nattasha Kapoor",
-          "slots": 13
-        },
-        {
-          "name": "Poonam Dhandania",
-          "slots": 1
-        },
-        {
-          "name": "Priyanka Agarwal",
-          "slots": 13
-        },
-        {
-          "name": "Rooppreet Caur",
-          "slots": 29
-        },
-        {
-          "name": "Roshni Malek",
-          "slots": 21
-        },
-        {
-          "name": "Sumaa Mahesh Gowda",
-          "slots": 9
-        },
-        {
-          "name": "Tamanna Gulati",
-          "slots": 33
-        }
-      ],
-      "slotsFilledToday": 13,
-      "pctSlotsFilledToday": 0.88,
-      "pageViews": {
-        "total1on1": 1239,
-        "slotsAvailable": 698,
-        "pctSlotsAvailable": 56.0
-      }
-    },
-    {
-      "date": "2026-09-21",
-      "dayName": "Monday",
-      "month": "Sep-26",
-      "groupOnline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 43,
-        "phasingTarget": null,
-        "phasingAchieved": 106
-      },
-      "offline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 0,
-        "phasingTarget": 0,
-        "phasingAchieved": 25
-      },
-      "oneOnOne": {
-        "phasingTarget": null,
-        "phasingAchieved": 38
-      },
-      "groupLeaderPhasingTargets": [],
-      "groupLeaderTargets": [],
-      "groupMissedTargets": [
-        {
-          "name": "Arpana Khanna",
-          "missed": 7
-        },
-        {
-          "name": "Dushyant Dharma",
-          "missed": 8
-        },
-        {
-          "name": "Rhea Mathew",
-          "missed": 14
-        },
-        {
-          "name": "Akanksha Walia",
-          "missed": 6
-        },
-        {
-          "name": "Meenakshi Mishra",
-          "missed": 2
-        }
-      ],
-      "oneOnOneSlots": {
-        "leadersWithSlots": 112,
-        "leadersAvailableToday": 107,
-        "today": 1689,
-        "t1": 663,
-        "t2": 648,
-        "t3": 677,
-        "t4": 603,
-        "t5": 553,
-        "t6": 483,
-        "t7": 97
-      },
-      "categoryBreakdown": [],
-      "topLeaderSlots": [
-        {
-          "name": "Disha Sharma",
-          "slots": 33
-        },
-        {
-          "name": "Maana H Tamhankar",
-          "slots": 1
-        },
-        {
-          "name": "Manisha Sajnani",
-          "slots": 9
-        },
-        {
-          "name": "Moneka Ingley",
-          "slots": 13
-        },
-        {
-          "name": "Munisha Khatwani",
-          "slots": 5
-        },
-        {
-          "name": "Nattasha Kapoor",
-          "slots": 13
-        },
-        {
-          "name": "Poonam Dhandania",
-          "slots": 9
-        },
-        {
-          "name": "Priyanka Agarwal",
-          "slots": 13
-        },
-        {
-          "name": "Rooppreet Caur",
-          "slots": 31
-        },
-        {
-          "name": "Roshni Malek",
-          "slots": 25
-        },
-        {
-          "name": "Shwetha Gururaj",
-          "slots": 5
-        },
-        {
-          "name": "Sumaa Mahesh Gowda",
-          "slots": 9
-        },
-        {
-          "name": "Tamanna Gulati",
-          "slots": 38
-        }
-      ],
-      "slotsFilledToday": 9,
-      "pctSlotsFilledToday": 0.53,
-      "pageViews": {
-        "total1on1": 1474,
-        "slotsAvailable": 638,
-        "pctSlotsAvailable": 43.0
-      }
-    },
-    {
-      "date": "2026-09-22",
-      "dayName": "Tuesday",
-      "month": "Sep-26",
-      "groupOnline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 137,
-        "phasingTarget": null,
-        "phasingAchieved": 125
-      },
-      "offline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 0,
-        "phasingTarget": 0,
-        "phasingAchieved": 32
-      },
-      "oneOnOne": {
-        "phasingTarget": null,
-        "phasingAchieved": 42
-      },
-      "groupLeaderPhasingTargets": [],
-      "groupLeaderTargets": [],
-      "groupMissedTargets": [],
-      "oneOnOneSlots": {
-        "leadersWithSlots": 113,
-        "leadersAvailableToday": 108,
-        "today": 1738,
-        "t1": 679,
-        "t2": 696,
-        "t3": 626,
-        "t4": 587,
-        "t5": 517,
-        "t6": 116,
-        "t7": 119
-      },
-      "categoryBreakdown": [],
-      "topLeaderSlots": [
-        {
-          "name": "Disha Sharma",
-          "slots": 33
-        },
-        {
-          "name": "Moneka Ingley",
-          "slots": 13
-        },
-        {
-          "name": "Naina Goyal",
-          "slots": 12
-        },
-        {
-          "name": "Nattasha Kapoor",
-          "slots": 13
-        },
-        {
-          "name": "Poonam Dhandania",
-          "slots": 13
-        },
-        {
-          "name": "Priyanka Agarwal",
-          "slots": 13
-        },
-        {
-          "name": "Rooppreet Caur",
-          "slots": 15
-        },
-        {
-          "name": "Roshni Malek",
-          "slots": 25
-        },
-        {
-          "name": "Shwetha Gururaj",
-          "slots": 12
-        },
-        {
-          "name": "Sumaa Mahesh Gowda",
-          "slots": 9
-        },
-        {
-          "name": "Tamanna Gulati",
-          "slots": 38
-        }
-      ],
-      "slotsFilledToday": 24,
-      "pctSlotsFilledToday": 1.38,
-      "pageViews": {
-        "total1on1": 975,
-        "slotsAvailable": 683,
-        "pctSlotsAvailable": 70.0
-      }
-    },
-    {
-      "date": "2026-09-23",
-      "dayName": "Wednesday",
-      "month": "Sep-26",
-      "groupOnline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 8,
-        "phasingTarget": null,
-        "phasingAchieved": 117
-      },
-      "offline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 0,
-        "phasingTarget": 0,
-        "phasingAchieved": 34
-      },
-      "oneOnOne": {
-        "phasingTarget": null,
-        "phasingAchieved": 27
-      },
-      "groupLeaderPhasingTargets": [],
-      "groupLeaderTargets": [],
-      "groupMissedTargets": [],
-      "oneOnOneSlots": {
-        "leadersWithSlots": 113,
-        "leadersAvailableToday": 109,
-        "today": 1779,
-        "t1": 694,
-        "t2": 628,
-        "t3": 590,
-        "t4": 517,
-        "t5": 117,
-        "t6": 120,
-        "t7": 91
-      },
-      "categoryBreakdown": [],
-      "topLeaderSlots": [
-        {
-          "name": "Binita Aamol Rege",
-          "slots": 1
-        },
-        {
-          "name": "Disha Sharma",
-          "slots": 26
-        },
-        {
-          "name": "Maana H Tamhankar",
-          "slots": 1
-        },
-        {
-          "name": "Manisha Sajnani",
-          "slots": 13
-        },
-        {
-          "name": "Moneka Ingley",
-          "slots": 13
-        },
-        {
-          "name": "Naina Goyal",
-          "slots": 6
-        },
-        {
-          "name": "Nattasha Kapoor",
-          "slots": 13
-        },
-        {
-          "name": "Poonam Dhandania",
-          "slots": 12
-        },
-        {
-          "name": "Priyanka Agarwal",
-          "slots": 13
-        },
-        {
-          "name": "Rooppreet Caur",
-          "slots": 31
-        },
-        {
-          "name": "Roshni Malek",
-          "slots": 25
-        },
-        {
-          "name": "Shwetha Gururaj",
-          "slots": 29
-        },
-        {
-          "name": "Sumaa Mahesh Gowda",
-          "slots": 9
-        },
-        {
-          "name": "Tamanna Gulati",
-          "slots": 37
-        }
-      ],
-      "slotsFilledToday": 12,
-      "pctSlotsFilledToday": 0.67,
-      "pageViews": {
-        "total1on1": 736,
-        "slotsAvailable": 634,
-        "pctSlotsAvailable": 86.0
-      }
-    },
-    {
-      "date": "2026-09-24",
-      "dayName": "Thursday",
-      "month": "Sep-26",
-      "groupOnline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 17,
-        "phasingTarget": null,
-        "phasingAchieved": 145
-      },
-      "offline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 0,
-        "phasingTarget": 0,
-        "phasingAchieved": 18
-      },
-      "oneOnOne": {
-        "phasingTarget": null,
-        "phasingAchieved": 29
-      },
-      "groupLeaderPhasingTargets": [],
-      "groupLeaderTargets": [],
-      "groupMissedTargets": [],
-      "oneOnOneSlots": {
-        "leadersWithSlots": 112,
-        "leadersAvailableToday": 108,
-        "today": 1808,
-        "t1": 626,
-        "t2": 587,
-        "t3": 517,
-        "t4": 117,
-        "t5": 120,
-        "t6": 91,
-        "t7": 9
-      },
-      "categoryBreakdown": [],
-      "topLeaderSlots": [
-        {
-          "name": "Disha Sharma",
-          "slots": 33
-        },
-        {
-          "name": "Manisha Sajnani",
-          "slots": 13
-        },
-        {
-          "name": "Moneka Ingley",
-          "slots": 13
-        },
-        {
-          "name": "Naina Goyal",
-          "slots": 3
-        },
-        {
-          "name": "Poonam Dhandania",
-          "slots": 15
-        },
-        {
-          "name": "Priyanka Agarwal",
-          "slots": 13
-        },
-        {
-          "name": "Rooppreet Caur",
-          "slots": 31
-        },
-        {
-          "name": "Roshni Malek",
-          "slots": 25
-        },
-        {
-          "name": "Shaili Netarwala",
-          "slots": 2
-        },
-        {
-          "name": "Shwetha Gururaj",
-          "slots": 29
-        },
-        {
-          "name": "Sumaa Mahesh Gowda",
-          "slots": 9
-        },
-        {
-          "name": "Tamanna Gulati",
-          "slots": 37
-        }
-      ],
-      "slotsFilledToday": 6,
-      "pctSlotsFilledToday": 0.33,
-      "pageViews": {
-        "total1on1": 965,
-        "slotsAvailable": 652,
-        "pctSlotsAvailable": 68.0
-      }
-    },
-    {
-      "date": "2026-09-25",
-      "dayName": "Friday",
-      "month": "Sep-26",
-      "groupOnline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 306,
-        "phasingTarget": null,
-        "phasingAchieved": 169
-      },
-      "offline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 0,
-        "phasingTarget": 0,
-        "phasingAchieved": 29
-      },
-      "oneOnOne": {
-        "phasingTarget": null,
-        "phasingAchieved": 29
-      },
-      "groupLeaderPhasingTargets": [],
-      "groupLeaderTargets": [],
-      "groupMissedTargets": [],
-      "oneOnOneSlots": {
-        "leadersWithSlots": 112,
-        "leadersAvailableToday": 109,
-        "today": 1735,
-        "t1": 634,
-        "t2": 564,
-        "t3": 200,
-        "t4": 205,
-        "t5": 176,
-        "t6": 97,
-        "t7": 90
-      },
-      "categoryBreakdown": [],
-      "topLeaderSlots": [
-        {
-          "name": "Abhaya Balaji",
-          "slots": 8
-        },
-        {
-          "name": "Disha Sharma",
-          "slots": 33
-        },
-        {
-          "name": "Maana H Tamhankar",
-          "slots": 11
-        },
-        {
-          "name": "Manisha Sajnani",
-          "slots": 13
-        },
-        {
-          "name": "Moneka Ingley",
-          "slots": 13
-        },
-        {
-          "name": "Naina Goyal",
-          "slots": 7
-        },
-        {
-          "name": "Priyanka Agarwal",
-          "slots": 13
-        },
-        {
-          "name": "Rooppreet Caur",
-          "slots": 18
-        },
-        {
-          "name": "Roshni Malek",
-          "slots": 25
-        },
-        {
-          "name": "Shaili Netarwala",
-          "slots": 1
-        },
-        {
-          "name": "Shwetha Gururaj",
-          "slots": 29
-        },
-        {
-          "name": "Sumaa Mahesh Gowda",
-          "slots": 9
-        }
-      ],
-      "slotsFilledToday": 12,
-      "pctSlotsFilledToday": 0.69,
-      "pageViews": {
-        "total1on1": 872,
-        "slotsAvailable": 647,
-        "pctSlotsAvailable": 74.0
-      }
-    },
-    {
-      "date": "2026-09-26",
-      "dayName": "Saturday",
-      "month": "Sep-26",
-      "groupOnline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 273,
-        "phasingTarget": null,
-        "phasingAchieved": 78
-      },
-      "offline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 251,
-        "phasingTarget": 0,
-        "phasingAchieved": 22
-      },
-      "oneOnOne": {
-        "phasingTarget": null,
-        "phasingAchieved": 27
-      },
-      "groupLeaderPhasingTargets": [],
-      "groupLeaderTargets": [],
-      "groupMissedTargets": [],
-      "oneOnOneSlots": {
-        "leadersWithSlots": 115,
-        "leadersAvailableToday": 102,
-        "today": 1672,
-        "t1": 583,
-        "t2": 609,
-        "t3": 639,
-        "t4": 591,
-        "t5": 521,
-        "t6": 525,
-        "t7": 431
-      },
-      "categoryBreakdown": [],
-      "topLeaderSlots": [
-        {
-          "name": "Abhaya Balaji",
-          "slots": 9
-        },
-        {
-          "name": "Disha Sharma",
-          "slots": 33
-        },
-        {
-          "name": "Geetika G Mahajan",
-          "slots": 8
-        },
-        {
-          "name": "Moneka Ingley",
-          "slots": 13
-        },
-        {
-          "name": "Priyanka Agarwal",
-          "slots": 13
-        },
-        {
-          "name": "Rooppreet Caur",
-          "slots": 31
-        },
-        {
-          "name": "Shwetha Gururaj",
-          "slots": 29
-        },
-        {
-          "name": "Sumaa Mahesh Gowda",
-          "slots": 9
-        }
-      ],
-      "slotsFilledToday": 11,
-      "pctSlotsFilledToday": 0.66,
-      "pageViews": {
-        "total1on1": 726,
-        "slotsAvailable": 623,
-        "pctSlotsAvailable": 86.0
-      }
-    },
-    {
-      "date": "2026-09-27",
-      "dayName": "Sunday",
-      "month": "Sep-26",
-      "groupOnline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 138,
-        "phasingTarget": null,
-        "phasingAchieved": 106
-      },
-      "offline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 0,
-        "phasingTarget": 0,
-        "phasingAchieved": 14
-      },
-      "oneOnOne": {
-        "phasingTarget": null,
-        "phasingAchieved": 19
-      },
-      "groupLeaderPhasingTargets": [],
-      "groupLeaderTargets": [],
-      "groupMissedTargets": [],
-      "oneOnOneSlots": {
-        "leadersWithSlots": 115,
-        "leadersAvailableToday": 100,
-        "today": 1596,
-        "t1": 674,
-        "t2": 709,
-        "t3": 666,
-        "t4": 601,
-        "t5": 598,
-        "t6": 508,
-        "t7": 416
-      },
-      "categoryBreakdown": [],
-      "topLeaderSlots": [
-        {
-          "name": "Disha Sharma",
-          "slots": 25
-        },
-        {
-          "name": "Moneka Ingley",
-          "slots": 13
-        },
-        {
-          "name": "Naina Goyal",
-          "slots": 5
-        },
-        {
-          "name": "Poonam Dhandania",
-          "slots": 4
-        },
-        {
-          "name": "Priyanka Agarwal",
-          "slots": 13
-        },
-        {
-          "name": "Rooppreet Caur",
-          "slots": 31
-        },
-        {
-          "name": "Shwetha Gururaj",
-          "slots": 29
-        },
-        {
-          "name": "Sumaa Mahesh Gowda",
-          "slots": 9
-        }
-      ],
-      "slotsFilledToday": 13,
-      "pctSlotsFilledToday": 0.81,
-      "pageViews": {
-        "total1on1": 1490,
-        "slotsAvailable": 660,
-        "pctSlotsAvailable": 44.0
-      }
-    },
-    {
-      "date": "2026-09-28",
-      "dayName": "Monday",
-      "month": "Sep-26",
-      "groupOnline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 57,
-        "phasingTarget": null,
-        "phasingAchieved": 115
-      },
-      "offline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 0,
-        "phasingTarget": 0,
-        "phasingAchieved": 14
-      },
-      "oneOnOne": {
-        "phasingTarget": null,
-        "phasingAchieved": 32
-      },
-      "groupLeaderPhasingTargets": [],
-      "groupLeaderTargets": [],
-      "groupMissedTargets": [],
-      "oneOnOneSlots": {
-        "leadersWithSlots": 113,
-        "leadersAvailableToday": 110,
-        "today": 1751,
-        "t1": 754,
-        "t2": 711,
-        "t3": 646,
-        "t4": 638,
-        "t5": 553,
-        "t6": 443,
-        "t7": 88
-      },
-      "categoryBreakdown": [],
-      "topLeaderSlots": [
-        {
-          "name": "Abhaya Balaji",
-          "slots": 15
-        },
-        {
-          "name": "Binita Aamol Rege",
-          "slots": 1
-        },
-        {
-          "name": "Disha Sharma",
-          "slots": 26
-        },
-        {
-          "name": "Geetika G Mahajan",
-          "slots": 11
-        },
-        {
-          "name": "Maana H Tamhankar",
-          "slots": 2
-        },
-        {
-          "name": "Manisha Sajnani",
-          "slots": 13
-        },
-        {
-          "name": "Moneka Ingley",
-          "slots": 13
-        },
-        {
-          "name": "Poonam Dhandania",
-          "slots": 13
-        },
-        {
-          "name": "Priyanka Agarwal",
-          "slots": 13
-        },
-        {
-          "name": "Rooppreet Caur",
-          "slots": 31
-        },
-        {
-          "name": "Roshni Malek",
-          "slots": 21
-        },
-        {
-          "name": "Shwetha Gururaj",
-          "slots": 5
-        },
-        {
-          "name": "Sumaa Mahesh Gowda",
-          "slots": 9
-        },
-        {
-          "name": "Tamanna Gulati",
-          "slots": 14
-        }
-      ],
-      "slotsFilledToday": 16,
-      "pctSlotsFilledToday": 0.91,
-      "pageViews": {
-        "total1on1": 1221,
-        "slotsAvailable": 672,
-        "pctSlotsAvailable": 55.0
-      }
-    },
-    {
-      "date": "2026-09-29",
-      "dayName": "Tuesday",
-      "month": "Sep-26",
-      "groupOnline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 16,
-        "phasingTarget": null,
-        "phasingAchieved": 154
-      },
-      "offline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 0,
-        "phasingTarget": 0,
-        "phasingAchieved": 15
-      },
-      "oneOnOne": {
-        "phasingTarget": null,
-        "phasingAchieved": 35
-      },
-      "groupLeaderPhasingTargets": [],
-      "groupLeaderTargets": [],
-      "groupMissedTargets": [],
-      "oneOnOneSlots": {
-        "leadersWithSlots": 113,
-        "leadersAvailableToday": 109,
-        "today": 1898,
-        "t1": 736,
-        "t2": 674,
-        "t3": 662,
-        "t4": 590,
-        "t5": 475,
-        "t6": 126,
-        "t7": 99
-      },
-      "categoryBreakdown": [],
-      "topLeaderSlots": [
-        {
-          "name": "Abhaya Balaji",
-          "slots": 26
-        },
-        {
-          "name": "Binita Aamol Rege",
-          "slots": 1
-        },
-        {
-          "name": "Disha Sharma",
-          "slots": 26
-        },
-        {
-          "name": "Geetika G Mahajan",
-          "slots": 24
-        },
-        {
-          "name": "Manisha Sajnani",
-          "slots": 13
-        },
-        {
-          "name": "Moneka Ingley",
-          "slots": 13
-        },
-        {
-          "name": "Naina Goyal",
-          "slots": 7
-        },
-        {
-          "name": "Poonam Dhandania",
-          "slots": 13
-        },
-        {
-          "name": "Priyanka Agarwal",
-          "slots": 13
-        },
-        {
-          "name": "Rooppreet Caur",
-          "slots": 31
-        },
-        {
-          "name": "Roshni Malek",
-          "slots": 25
-        },
-        {
-          "name": "Shaili Netarwala",
-          "slots": 6
-        },
-        {
-          "name": "Shwetha Gururaj",
-          "slots": 29
-        },
-        {
-          "name": "Sumaa Mahesh Gowda",
-          "slots": 9
-        },
-        {
-          "name": "Tamanna Gulati",
-          "slots": 30
-        }
-      ],
-      "slotsFilledToday": 16,
-      "pctSlotsFilledToday": 0.84,
-      "pageViews": {
-        "total1on1": 1217,
-        "slotsAvailable": 978,
-        "pctSlotsAvailable": 80.0
-      }
-    },
-    {
-      "date": "2026-09-30",
-      "dayName": "Wednesday",
-      "month": "Sep-26",
-      "groupOnline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 11,
-        "phasingTarget": null,
-        "phasingAchieved": 191
-      },
-      "offline": {
-        "sessions": null,
-        "sessionTarget": null,
-        "sessionAchieved": 0,
-        "phasingTarget": 0,
-        "phasingAchieved": 23
-      },
-      "oneOnOne": {
-        "phasingTarget": null,
-        "phasingAchieved": 34
-      },
-      "groupLeaderPhasingTargets": [],
-      "groupLeaderTargets": [],
-      "groupMissedTargets": [],
-      "oneOnOneSlots": {
-        "leadersWithSlots": 113,
-        "leadersAvailableToday": 107,
-        "today": 1816,
-        "t1": 712,
-        "t2": 686,
-        "t3": 613,
-        "t4": 514,
-        "t5": 165,
-        "t6": 131,
-        "t7": 84
-      },
-      "categoryBreakdown": [],
-      "topLeaderSlots": [
-        {
-          "name": "Abhaya Balaji",
-          "slots": 33
-        },
-        {
-          "name": "Disha Sharma",
-          "slots": 26
-        },
-        {
-          "name": "Kajal Lunkad",
-          "slots": 10
-        },
-        {
-          "name": "Manisha Sajnani",
-          "slots": 13
-        },
-        {
-          "name": "Moneka Ingley",
-          "slots": 13
-        },
-        {
-          "name": "Poonam Dhandania",
-          "slots": 7
-        },
-        {
-          "name": "Priyanka Agarwal",
-          "slots": 13
-        },
-        {
-          "name": "Rooppreet Caur",
-          "slots": 31
-        },
-        {
-          "name": "Roshni Malek",
-          "slots": 25
-        },
-        {
-          "name": "Shwetha Gururaj",
-          "slots": 26
-        },
-        {
-          "name": "Sumaa Mahesh Gowda",
-          "slots": 9
-        },
-        {
-          "name": "Tamanna Gulati",
-          "slots": 19
-        }
-      ],
-      "slotsFilledToday": 13,
-      "pctSlotsFilledToday": 0.72,
-      "pageViews": {
-        "total1on1": 1111,
-        "slotsAvailable": 1010,
-        "pctSlotsAvailable": 91.0
-      }
-    },
     {
       "date": "2026-10-01",
       "dayName": "Thursday",
@@ -17266,10 +13829,6 @@
           "value": 1
         },
         {
-          "name": "Shreya Singh",
-          "value": 1
-        },
-        {
           "name": "Rhea Mathew",
           "value": 1
         },
@@ -17580,10 +14139,6 @@
           "value": 1
         },
         {
-          "name": "Shreya Singh",
-          "value": 1
-        },
-        {
           "name": "Dr. Jiggnna Desai",
           "value": 1
         },
@@ -17742,7 +14297,7 @@
         "sessions": 8,
         "sessionTarget": 82,
         "sessionAchieved": 42,
-        "phasingTarget": 159,
+        "phasingTarget": 158,
         "phasingAchieved": 163
       },
       "offline": {
@@ -17856,14 +14411,6 @@
         {
           "name": "Divyaa",
           "value": 2
-        },
-        {
-          "name": "Shreya Singh",
-          "value": 1
-        },
-        {
-          "name": "Krishna Pad Das",
-          "value": 1
         },
         {
           "name": "Sanaya Chaturvedi",
@@ -18032,7 +14579,7 @@
         "sessions": 7,
         "sessionTarget": 441,
         "sessionAchieved": 153,
-        "phasingTarget": 146,
+        "phasingTarget": 145,
         "phasingAchieved": 117
       },
       "offline": {
@@ -18120,20 +14667,12 @@
           "value": 2
         },
         {
-          "name": "Shreya Singh",
-          "value": 2
-        },
-        {
           "name": "Hiral Pawar",
           "value": 2
         },
         {
           "name": "Divyaa",
           "value": 2
-        },
-        {
-          "name": "Krishna Pad Das",
-          "value": 1
         },
         {
           "name": "Krishna Jangid",
@@ -18310,7 +14849,7 @@
         "sessions": 9,
         "sessionTarget": 155,
         "sessionAchieved": 312,
-        "phasingTarget": 153,
+        "phasingTarget": 146,
         "phasingAchieved": 84
       },
       "offline": {
@@ -18378,14 +14917,6 @@
           "value": 2
         },
         {
-          "name": "Shreya Singh",
-          "value": 2
-        },
-        {
-          "name": "Krishna Pad Das",
-          "value": 2
-        },
-        {
           "name": "Ruchika Uppal",
           "value": 2
         },
@@ -18419,6 +14950,10 @@
         },
         {
           "name": "Priyanka Agarwal",
+          "value": 1
+        },
+        {
+          "name": "Krishna Pad Das",
           "value": 1
         },
         {
@@ -18592,7 +15127,7 @@
         "sessions": 5,
         "sessionTarget": 93,
         "sessionAchieved": 28,
-        "phasingTarget": 167,
+        "phasingTarget": 158,
         "phasingAchieved": 107
       },
       "offline": {
@@ -18648,14 +15183,6 @@
           "value": 3
         },
         {
-          "name": "Shreya Singh",
-          "value": 3
-        },
-        {
-          "name": "Krishna Pad Das",
-          "value": 3
-        },
-        {
           "name": "Sanaya Chaturvedi",
           "value": 3
         },
@@ -18689,6 +15216,10 @@
         },
         {
           "name": "Priyanka Agarwal",
+          "value": 1
+        },
+        {
+          "name": "Krishna Pad Das",
           "value": 1
         },
         {
@@ -18729,10 +15260,6 @@
         },
         {
           "name": "Shilpa Goel",
-          "value": 1
-        },
-        {
-          "name": "Supriya Chhabra",
           "value": 1
         },
         {
@@ -18815,22 +15342,22 @@
       "dayName": "Monday",
       "month": "Nov-26",
       "groupOnline": {
-        "sessions": 6,
-        "sessionTarget": 141,
-        "sessionAchieved": 63,
-        "phasingTarget": 165,
-        "phasingAchieved": null
+        "sessions": 4,
+        "sessionTarget": 116,
+        "sessionAchieved": 71,
+        "phasingTarget": 158,
+        "phasingAchieved": 18
       },
       "offline": {
         "sessions": 0,
         "sessionTarget": 0,
         "sessionAchieved": 0,
         "phasingTarget": 0,
-        "phasingAchieved": null
+        "phasingAchieved": 9
       },
       "oneOnOne": {
         "phasingTarget": null,
-        "phasingAchieved": null
+        "phasingAchieved": 3
       },
       "groupLeaderPhasingTargets": [
         {
@@ -18866,15 +15393,7 @@
           "value": 6
         },
         {
-          "name": "Shreya Singh",
-          "value": 5
-        },
-        {
           "name": "Hiral Pawar",
-          "value": 3
-        },
-        {
-          "name": "Krishna Pad Das",
           "value": 3
         },
         {
@@ -18922,6 +15441,10 @@
           "value": 1
         },
         {
+          "name": "Krishna Pad Das",
+          "value": 1
+        },
+        {
           "name": "Akanksha Walia",
           "value": 1
         },
@@ -18962,10 +15485,6 @@
           "value": 1
         },
         {
-          "name": "Supriya Chhabra",
-          "value": 1
-        },
-        {
           "name": "Renu Kaushik",
           "value": 1
         },
@@ -18975,10 +15494,6 @@
         },
         {
           "name": "Ashwini Kamath",
-          "value": 1
-        },
-        {
-          "name": "Shalini Chugh",
           "value": 1
         },
         {
@@ -18996,20 +15511,12 @@
           "value": 30
         },
         {
-          "name": "Shreya Singh",
-          "value": 15
-        },
-        {
           "name": "Hiral Pawar",
           "value": 10
         },
         {
           "name": "Dr. Nehaa Jain",
           "value": 1
-        },
-        {
-          "name": "Krishna Pad Das",
-          "value": 10
         }
       ],
       "groupMissedTargets": [],
@@ -19072,8 +15579,8 @@
           "slots": 63
         }
       ],
-      "slotsFilledToday": null,
-      "pctSlotsFilledToday": null,
+      "slotsFilledToday": 2,
+      "pctSlotsFilledToday": 0.07,
       "pageViews": {
         "total1on1": null,
         "slotsAvailable": null,
@@ -19087,8 +15594,8 @@
       "groupOnline": {
         "sessions": 4,
         "sessionTarget": 37,
-        "sessionAchieved": 9,
-        "phasingTarget": 158,
+        "sessionAchieved": 11,
+        "phasingTarget": 159,
         "phasingAchieved": null
       },
       "offline": {
@@ -19148,6 +15655,10 @@
           "value": 2
         },
         {
+          "name": "Supriya Chhabra",
+          "value": 2
+        },
+        {
           "name": "Binita Aamol Rege",
           "value": 2
         },
@@ -19165,6 +15676,10 @@
         },
         {
           "name": "Priyanka Agarwal",
+          "value": 2
+        },
+        {
+          "name": "Krishna Pad Das",
           "value": 2
         },
         {
@@ -19212,10 +15727,6 @@
           "value": 1
         },
         {
-          "name": "Supriya Chhabra",
-          "value": 1
-        },
-        {
           "name": "Renu Kaushik",
           "value": 1
         },
@@ -19225,10 +15736,6 @@
         },
         {
           "name": "Ashwini Kamath",
-          "value": 1
-        },
-        {
-          "name": "Shalini Chugh",
           "value": 1
         },
         {
@@ -19297,7 +15804,7 @@
         "sessions": 5,
         "sessionTarget": 53,
         "sessionAchieved": 4,
-        "phasingTarget": 181,
+        "phasingTarget": 185,
         "phasingAchieved": null
       },
       "offline": {
@@ -19377,6 +15884,10 @@
           "value": 2
         },
         {
+          "name": "Supriya Chhabra",
+          "value": 2
+        },
+        {
           "name": "Akanksha Walia",
           "value": 2
         },
@@ -19390,6 +15901,10 @@
         },
         {
           "name": "Priyanka Agarwal",
+          "value": 2
+        },
+        {
+          "name": "Krishna Pad Das",
           "value": 2
         },
         {
@@ -19421,10 +15936,6 @@
           "value": 1
         },
         {
-          "name": "Supriya Chhabra",
-          "value": 1
-        },
-        {
           "name": "Renu Kaushik",
           "value": 1
         },
@@ -19438,10 +15949,6 @@
         },
         {
           "name": "Ashwini Kamath",
-          "value": 1
-        },
-        {
-          "name": "Shalini Chugh",
           "value": 1
         },
         {
@@ -19522,7 +16029,7 @@
         "sessions": 8,
         "sessionTarget": 62,
         "sessionAchieved": 1,
-        "phasingTarget": 180,
+        "phasingTarget": 187,
         "phasingAchieved": null
       },
       "offline": {
@@ -19560,6 +16067,10 @@
         {
           "name": "Sheelaa M Bajaj",
           "value": 6
+        },
+        {
+          "name": "Supriya Chhabra",
+          "value": 4
         },
         {
           "name": "Nithya Ji",
@@ -19614,6 +16125,10 @@
           "value": 2
         },
         {
+          "name": "Krishna Pad Das",
+          "value": 2
+        },
+        {
           "name": "Disha Sharma",
           "value": 2
         },
@@ -19638,10 +16153,6 @@
           "value": 1
         },
         {
-          "name": "Shreya Singh",
-          "value": 1
-        },
-        {
           "name": "Dr. Kinnari I. Gupta",
           "value": 1
         },
@@ -19654,10 +16165,6 @@
           "value": 1
         },
         {
-          "name": "Supriya Chhabra",
-          "value": 1
-        },
-        {
           "name": "Renu Kaushik",
           "value": 1
         },
@@ -19667,10 +16174,6 @@
         },
         {
           "name": "Ashwini Kamath",
-          "value": 1
-        },
-        {
-          "name": "Shalini Chugh",
           "value": 1
         },
         {
@@ -19776,10 +16279,10 @@
       "dayName": "Friday",
       "month": "Dec-26",
       "groupOnline": {
-        "sessions": 5,
-        "sessionTarget": 32,
+        "sessions": 6,
+        "sessionTarget": 51,
         "sessionAchieved": 0,
-        "phasingTarget": 183,
+        "phasingTarget": 187,
         "phasingAchieved": null
       },
       "offline": {
@@ -19839,6 +16342,14 @@
           "value": 4
         },
         {
+          "name": "Krishna Pad Das",
+          "value": 4
+        },
+        {
+          "name": "Supriya Chhabra",
+          "value": 3
+        },
+        {
           "name": "Premmayi Gurumaa",
           "value": 3
         },
@@ -19871,10 +16382,6 @@
           "value": 2
         },
         {
-          "name": "Divyaa",
-          "value": 2
-        },
-        {
           "name": "Ruchika Uppal",
           "value": 2
         },
@@ -19893,10 +16400,6 @@
         {
           "name": "Rashika Kaul",
           "value": 2
-        },
-        {
-          "name": "Shreya Singh",
-          "value": 1
         },
         {
           "name": "Arpita Thakkar",
@@ -19923,15 +16426,15 @@
           "value": 1
         },
         {
+          "name": "Divyaa",
+          "value": 1
+        },
+        {
           "name": "Bijal Sunil Doshi",
           "value": 1
         },
         {
           "name": "Ashwini Kamath",
-          "value": 1
-        },
-        {
-          "name": "Shalini Chugh",
           "value": 1
         },
         {
@@ -19948,10 +16451,6 @@
         },
         {
           "name": "Sweta Gusain",
-          "value": 1
-        },
-        {
-          "name": "Supriya Chhabra",
           "value": 1
         },
         {
@@ -20006,7 +16505,7 @@
       "groupLeaderTargets": [
         {
           "name": "Supriya Chhabra",
-          "value": 1
+          "value": 10
         },
         {
           "name": "Renu Kaushik",
@@ -20022,6 +16521,10 @@
         },
         {
           "name": "Binita Aamol Rege",
+          "value": 10
+        },
+        {
+          "name": "Krishna Pad Das",
           "value": 10
         }
       ],
@@ -20053,10 +16556,10 @@
       "dayName": "Saturday",
       "month": "Dec-26",
       "groupOnline": {
-        "sessions": 8,
-        "sessionTarget": 42,
+        "sessions": 7,
+        "sessionTarget": 41,
         "sessionAchieved": 0,
-        "phasingTarget": 257,
+        "phasingTarget": 255,
         "phasingAchieved": null
       },
       "offline": {
@@ -20140,15 +16643,7 @@
           "value": 2
         },
         {
-          "name": "Shreya Singh",
-          "value": 2
-        },
-        {
           "name": "Amrita Shah",
-          "value": 2
-        },
-        {
-          "name": "Divyaa",
           "value": 2
         },
         {
@@ -20188,7 +16683,7 @@
           "value": 1
         },
         {
-          "name": "Shreya Singh",
+          "name": "Divyaa",
           "value": 1
         },
         {
@@ -20217,10 +16712,6 @@
         },
         {
           "name": "Ashwini Kamath",
-          "value": 1
-        },
-        {
-          "name": "Shalini Chugh",
           "value": 1
         },
         {
@@ -20282,10 +16773,6 @@
           "value": 8
         },
         {
-          "name": "Shalini Chugh",
-          "value": 1
-        },
-        {
           "name": "Alipta Sabharwal",
           "value": 10
         },
@@ -20329,7 +16816,7 @@
         "sessions": 8,
         "sessionTarget": 44,
         "sessionAchieved": 2,
-        "phasingTarget": 309,
+        "phasingTarget": 306,
         "phasingAchieved": null
       },
       "offline": {
@@ -20409,10 +16896,6 @@
           "value": 3
         },
         {
-          "name": "Shreya Singh",
-          "value": 3
-        },
-        {
           "name": "Arpita Thakkar",
           "value": 2
         },
@@ -20422,10 +16905,6 @@
         },
         {
           "name": "Amrita Shah",
-          "value": 2
-        },
-        {
-          "name": "Divyaa",
           "value": 2
         },
         {
@@ -20453,7 +16932,7 @@
           "value": 1
         },
         {
-          "name": "Shreya Singh",
+          "name": "Divyaa",
           "value": 1
         },
         {
@@ -20587,10 +17066,10 @@
       "dayName": "Monday",
       "month": "Dec-26",
       "groupOnline": {
-        "sessions": 6,
-        "sessionTarget": 832,
-        "sessionAchieved": 203,
-        "phasingTarget": 335,
+        "sessions": 5,
+        "sessionTarget": 822,
+        "sessionAchieved": 200,
+        "phasingTarget": 332,
         "phasingAchieved": null
       },
       "offline": {
@@ -20654,19 +17133,11 @@
           "value": 4
         },
         {
-          "name": "Divyaa",
-          "value": 4
-        },
-        {
           "name": "Navneeth Vallabh",
           "value": 3
         },
         {
           "name": "Hiral Pawar",
-          "value": 3
-        },
-        {
-          "name": "Shreya Singh",
           "value": 3
         },
         {
@@ -20702,15 +17173,15 @@
           "value": 2
         },
         {
+          "name": "Divyaa",
+          "value": 2
+        },
+        {
           "name": "Priyanka Agarwal",
           "value": 1
         },
         {
           "name": "Harpreet B Sharma",
-          "value": 1
-        },
-        {
-          "name": "Shreya Singh",
           "value": 1
         },
         {
@@ -20798,10 +17269,6 @@
         {
           "name": "Hiral Pawar",
           "value": 10
-        },
-        {
-          "name": "Shreya Singh",
-          "value": 10
         }
       ],
       "groupMissedTargets": [],
@@ -20834,8 +17301,8 @@
       "groupOnline": {
         "sessions": 7,
         "sessionTarget": 481,
-        "sessionAchieved": 32,
-        "phasingTarget": 227,
+        "sessionAchieved": 34,
+        "phasingTarget": 222,
         "phasingAchieved": null
       },
       "offline": {
@@ -20899,10 +17366,6 @@
           "value": 4
         },
         {
-          "name": "Divyaa",
-          "value": 4
-        },
-        {
           "name": "Arpita Thakkar",
           "value": 3
         },
@@ -20935,7 +17398,7 @@
           "value": 2
         },
         {
-          "name": "Shreya Singh",
+          "name": "Divyaa",
           "value": 2
         },
         {
@@ -21071,8 +17534,8 @@
       "groupOnline": {
         "sessions": 9,
         "sessionTarget": 250,
-        "sessionAchieved": 29,
-        "phasingTarget": 184,
+        "sessionAchieved": 27,
+        "phasingTarget": 175,
         "phasingAchieved": null
       },
       "offline": {
@@ -21124,10 +17587,6 @@
           "value": 6
         },
         {
-          "name": "Divyaa",
-          "value": 5
-        },
-        {
           "name": "Rashika Kaul",
           "value": 4
         },
@@ -21156,6 +17615,10 @@
           "value": 2
         },
         {
+          "name": "Divyaa",
+          "value": 2
+        },
+        {
           "name": "Priyanka Agarwal",
           "value": 2
         },
@@ -21169,10 +17632,6 @@
         },
         {
           "name": "Bhairavi Mehta",
-          "value": 2
-        },
-        {
-          "name": "Shreya Singh",
           "value": 2
         },
         {
@@ -21193,6 +17652,10 @@
         },
         {
           "name": "Kajal Thakkar",
+          "value": 1
+        },
+        {
+          "name": "Supriya Chhabra",
           "value": 1
         },
         {
@@ -21311,9 +17774,9 @@
       "month": "Dec-26",
       "groupOnline": {
         "sessions": 6,
-        "sessionTarget": 96,
+        "sessionTarget": 81,
         "sessionAchieved": 1,
-        "phasingTarget": 170,
+        "phasingTarget": 164,
         "phasingAchieved": null
       },
       "offline": {
@@ -21353,10 +17816,6 @@
           "value": 10
         },
         {
-          "name": "Divyaa",
-          "value": 9
-        },
-        {
           "name": "Nithya Ji",
           "value": 9
         },
@@ -21389,16 +17848,20 @@
           "value": 4
         },
         {
+          "name": "Divyaa",
+          "value": 4
+        },
+        {
           "name": "Priyanka Agarwal",
+          "value": 3
+        },
+        {
+          "name": "Divyaa",
           "value": 3
         },
         {
           "name": "Harpreet B Sharma",
           "value": 3
-        },
-        {
-          "name": "Shreya Singh",
-          "value": 2
         },
         {
           "name": "Jyoti Soni",
@@ -21425,11 +17888,11 @@
           "value": 1
         },
         {
-          "name": "Divyaa",
+          "name": "Lovish Kandoi",
           "value": 1
         },
         {
-          "name": "Lovish Kandoi",
+          "name": "Supriya Chhabra",
           "value": 1
         },
         {
@@ -21504,7 +17967,7 @@
         },
         {
           "name": "Divyaa",
-          "value": 25
+          "value": 10
         },
         {
           "name": "Krupa Sawant",
@@ -21539,8 +18002,8 @@
       "dayName": "Friday",
       "month": "Dec-26",
       "groupOnline": {
-        "sessions": 6,
-        "sessionTarget": 239,
+        "sessions": 5,
+        "sessionTarget": 229,
         "sessionAchieved": 1,
         "phasingTarget": 178,
         "phasingAchieved": null
@@ -21602,10 +18065,6 @@
           "value": 4
         },
         {
-          "name": "Shreya Singh",
-          "value": 4
-        },
-        {
           "name": "Gunjan Adya",
           "value": 3
         },
@@ -21615,6 +18074,10 @@
         },
         {
           "name": "Jyoti Soni",
+          "value": 3
+        },
+        {
+          "name": "Divyaa",
           "value": 3
         },
         {
@@ -21630,15 +18093,15 @@
           "value": 2
         },
         {
+          "name": "Supriya Chhabra",
+          "value": 2
+        },
+        {
           "name": "Parul Khanna",
           "value": 2
         },
         {
           "name": "Akanksha Walia",
-          "value": 1
-        },
-        {
-          "name": "Divyaa",
           "value": 1
         },
         {
@@ -21726,10 +18189,6 @@
         {
           "name": "Priyanka Agarwal",
           "value": 10
-        },
-        {
-          "name": "Shreya Singh",
-          "value": 10
         }
       ],
       "groupMissedTargets": [],
@@ -21762,14 +18221,14 @@
       "groupOnline": {
         "sessions": 8,
         "sessionTarget": 257,
-        "sessionAchieved": 22,
-        "phasingTarget": 147,
+        "sessionAchieved": 23,
+        "phasingTarget": 153,
         "phasingAchieved": null
       },
       "offline": {
         "sessions": 1,
         "sessionTarget": 70,
-        "sessionAchieved": 22,
+        "sessionAchieved": 23,
         "phasingTarget": 0,
         "phasingAchieved": null
       },
@@ -21819,6 +18278,10 @@
           "value": 7
         },
         {
+          "name": "Divyaa",
+          "value": 5
+        },
+        {
           "name": "Dimple Desai",
           "value": 4
         },
@@ -21835,15 +18298,15 @@
           "value": 3
         },
         {
+          "name": "Supriya Chhabra",
+          "value": 3
+        },
+        {
           "name": "Parul Khanna",
           "value": 2
         },
         {
           "name": "Akanksha Walia",
-          "value": 2
-        },
-        {
-          "name": "Divyaa",
           "value": 2
         },
         {
@@ -21987,14 +18450,14 @@
       "groupOnline": {
         "sessions": 5,
         "sessionTarget": 211,
-        "sessionAchieved": 155,
-        "phasingTarget": 141,
+        "sessionAchieved": 156,
+        "phasingTarget": 148,
         "phasingAchieved": null
       },
       "offline": {
         "sessions": 1,
         "sessionTarget": 500,
-        "sessionAchieved": 154,
+        "sessionAchieved": 155,
         "phasingTarget": 0,
         "phasingAchieved": null
       },
@@ -22028,6 +18491,10 @@
           "value": 9
         },
         {
+          "name": "Divyaa",
+          "value": 8
+        },
+        {
           "name": "Avrril Quadros",
           "value": 8
         },
@@ -22044,11 +18511,11 @@
           "value": 3
         },
         {
-          "name": "Divyaa",
+          "name": "Lovish Kandoi",
           "value": 3
         },
         {
-          "name": "Lovish Kandoi",
+          "name": "Supriya Chhabra",
           "value": 3
         },
         {
@@ -22182,10 +18649,10 @@
       "dayName": "Monday",
       "month": "Dec-26",
       "groupOnline": {
-        "sessions": 5,
-        "sessionTarget": 32,
+        "sessions": 6,
+        "sessionTarget": 57,
         "sessionAchieved": 0,
-        "phasingTarget": 155,
+        "phasingTarget": 162,
         "phasingAchieved": null
       },
       "offline": {
@@ -22217,6 +18684,10 @@
           "value": 9
         },
         {
+          "name": "Divyaa",
+          "value": 8
+        },
+        {
           "name": "Amrita Shah",
           "value": 8
         },
@@ -22237,12 +18708,12 @@
           "value": 3
         },
         {
-          "name": "Divyaa",
+          "name": "Lovish Kandoi",
           "value": 3
         },
         {
-          "name": "Lovish Kandoi",
-          "value": 3
+          "name": "Supriya Chhabra",
+          "value": 2
         },
         {
           "name": "Kajal Thakkar",
@@ -22352,7 +18823,7 @@
         },
         {
           "name": "Divyaa",
-          "value": 10
+          "value": 25
         },
         {
           "name": "Shaan",
@@ -22360,6 +18831,10 @@
         },
         {
           "name": "Lovish Kandoi",
+          "value": 10
+        },
+        {
+          "name": "Supriya Chhabra",
           "value": 10
         }
       ],
@@ -22626,7 +19101,7 @@
       "groupOnline": {
         "sessions": 5,
         "sessionTarget": 172,
-        "sessionAchieved": 0,
+        "sessionAchieved": 1,
         "phasingTarget": 132,
         "phasingAchieved": null
       },
@@ -22843,7 +19318,7 @@
       "groupOnline": {
         "sessions": 5,
         "sessionTarget": 72,
-        "sessionAchieved": 1,
+        "sessionAchieved": 2,
         "phasingTarget": 119,
         "phasingAchieved": null
       },
@@ -23475,7 +19950,7 @@
         "sessions": 6,
         "sessionTarget": 42,
         "sessionAchieved": 0,
-        "phasingTarget": 96,
+        "phasingTarget": 90,
         "phasingAchieved": null
       },
       "offline": {
@@ -23505,10 +19980,6 @@
         {
           "name": "Dr. Rashmi N Muthalkar",
           "value": 8
-        },
-        {
-          "name": "Sheelaa M Bajaj",
-          "value": 6
         },
         {
           "name": "Sandy Chana",
@@ -23656,7 +20127,7 @@
         "sessions": 4,
         "sessionTarget": 22,
         "sessionAchieved": 0,
-        "phasingTarget": 116,
+        "phasingTarget": 110,
         "phasingAchieved": null
       },
       "offline": {
@@ -23686,10 +20157,6 @@
         {
           "name": "Dr. Rashmi N Muthalkar",
           "value": 8
-        },
-        {
-          "name": "Sheelaa M Bajaj",
-          "value": 6
         },
         {
           "name": "Akanksha Walia",
@@ -23821,7 +20288,7 @@
         "sessions": 5,
         "sessionTarget": 271,
         "sessionAchieved": 0,
-        "phasingTarget": 121,
+        "phasingTarget": 116,
         "phasingAchieved": null
       },
       "offline": {
@@ -23851,10 +20318,6 @@
         {
           "name": "Sunaina Rekhi",
           "value": 15
-        },
-        {
-          "name": "Sheelaa M Bajaj",
-          "value": 6
         },
         {
           "name": "Sonika Vickraman",
@@ -23982,7 +20445,7 @@
         "sessions": 6,
         "sessionTarget": 146,
         "sessionAchieved": 1,
-        "phasingTarget": 61,
+        "phasingTarget": 56,
         "phasingAchieved": null
       },
       "offline": {
@@ -24004,10 +20467,6 @@
         {
           "name": "Dr. Rashmi N Muthalkar",
           "value": 17
-        },
-        {
-          "name": "Sheelaa M Bajaj",
-          "value": 6
         },
         {
           "name": "Rooppreet Caur",
@@ -24131,7 +20590,7 @@
         "sessions": 4,
         "sessionTarget": 121,
         "sessionAchieved": 0,
-        "phasingTarget": 40,
+        "phasingTarget": 35,
         "phasingAchieved": null
       },
       "offline": {
@@ -24153,10 +20612,6 @@
         {
           "name": "Swapnil Gawde",
           "value": 8
-        },
-        {
-          "name": "Sheelaa M Bajaj",
-          "value": 6
         },
         {
           "name": "Vidhya K",
@@ -24252,7 +20707,7 @@
         "sessions": 2,
         "sessionTarget": 11,
         "sessionAchieved": 0,
-        "phasingTarget": 23,
+        "phasingTarget": 17,
         "phasingAchieved": null
       },
       "offline": {
@@ -24270,10 +20725,6 @@
         {
           "name": "Swapnil Gawde",
           "value": 8
-        },
-        {
-          "name": "Sheelaa M Bajaj",
-          "value": 6
         },
         {
           "name": "Vidhi Agarwal",
@@ -24349,7 +20800,7 @@
         "sessions": 3,
         "sessionTarget": 12,
         "sessionAchieved": 0,
-        "phasingTarget": 42,
+        "phasingTarget": 37,
         "phasingAchieved": null
       },
       "offline": {
@@ -24367,10 +20818,6 @@
         {
           "name": "Swapnil Gawde",
           "value": 20
-        },
-        {
-          "name": "Sheelaa M Bajaj",
-          "value": 6
         },
         {
           "name": "Vidhi Agarwal",
@@ -24450,7 +20897,7 @@
         "sessions": 2,
         "sessionTarget": 60,
         "sessionAchieved": 0,
-        "phasingTarget": 45,
+        "phasingTarget": 33,
         "phasingAchieved": null
       },
       "offline": {
@@ -24468,10 +20915,6 @@
         {
           "name": "Swapnil Gawde",
           "value": 15
-        },
-        {
-          "name": "Sheelaa M Bajaj",
-          "value": 13
         },
         {
           "name": "Vidhi Agarwal",
@@ -24535,7 +20978,7 @@
         "sessions": 1,
         "sessionTarget": 25,
         "sessionAchieved": 4,
-        "phasingTarget": 28,
+        "phasingTarget": 16,
         "phasingAchieved": null
       },
       "offline": {
@@ -24550,10 +20993,6 @@
         "phasingAchieved": null
       },
       "groupLeaderPhasingTargets": [
-        {
-          "name": "Sheelaa M Bajaj",
-          "value": 13
-        },
         {
           "name": "Vidhi Agarwal",
           "value": 9
@@ -24605,10 +21044,10 @@
       "dayName": "Tuesday",
       "month": "Dec-26",
       "groupOnline": {
-        "sessions": 3,
-        "sessionTarget": 95,
+        "sessions": 2,
+        "sessionTarget": 20,
         "sessionAchieved": 0,
-        "phasingTarget": 19,
+        "phasingTarget": 6,
         "phasingAchieved": null
       },
       "offline": {
@@ -24623,10 +21062,6 @@
         "phasingAchieved": null
       },
       "groupLeaderPhasingTargets": [
-        {
-          "name": "Sheelaa M Bajaj",
-          "value": 13
-        },
         {
           "name": "Sushree Sangeeta",
           "value": 4
@@ -24644,10 +21079,6 @@
         {
           "name": "Sushree Sangeeta",
           "value": 10
-        },
-        {
-          "name": "Sheelaa M Bajaj",
-          "value": 75
         },
         {
           "name": "Manka Malik",
@@ -24973,6 +21404,1471 @@
       "date": "2027-01-05",
       "dayName": "Tuesday",
       "month": "Jan-27",
+      "groupOnline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 0,
+        "phasingTarget": 0,
+        "phasingAchieved": null
+      },
+      "offline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 0,
+        "phasingTarget": 0,
+        "phasingAchieved": null
+      },
+      "oneOnOne": {
+        "phasingTarget": null,
+        "phasingAchieved": null
+      },
+      "groupLeaderPhasingTargets": [],
+      "groupLeaderTargets": [],
+      "groupMissedTargets": [],
+      "oneOnOneSlots": {
+        "leadersWithSlots": null,
+        "leadersAvailableToday": null,
+        "today": null,
+        "t1": null,
+        "t2": null,
+        "t3": null,
+        "t4": null,
+        "t5": null,
+        "t6": null,
+        "t7": null
+      },
+      "categoryBreakdown": [],
+      "topLeaderSlots": [],
+      "slotsFilledToday": null,
+      "pctSlotsFilledToday": null,
+      "pageViews": {
+        "total1on1": null,
+        "slotsAvailable": null,
+        "pctSlotsAvailable": null
+      }
+    },
+    {
+      "date": "2027-01-06",
+      "dayName": "Wednesday",
+      "month": "Jan-27",
+      "groupOnline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 0,
+        "phasingTarget": 0,
+        "phasingAchieved": null
+      },
+      "offline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 0,
+        "phasingTarget": 0,
+        "phasingAchieved": null
+      },
+      "oneOnOne": {
+        "phasingTarget": null,
+        "phasingAchieved": null
+      },
+      "groupLeaderPhasingTargets": [],
+      "groupLeaderTargets": [],
+      "groupMissedTargets": [],
+      "oneOnOneSlots": {
+        "leadersWithSlots": null,
+        "leadersAvailableToday": null,
+        "today": null,
+        "t1": null,
+        "t2": null,
+        "t3": null,
+        "t4": null,
+        "t5": null,
+        "t6": null,
+        "t7": null
+      },
+      "categoryBreakdown": [],
+      "topLeaderSlots": [],
+      "slotsFilledToday": null,
+      "pctSlotsFilledToday": null,
+      "pageViews": {
+        "total1on1": null,
+        "slotsAvailable": null,
+        "pctSlotsAvailable": null
+      }
+    },
+    {
+      "date": "2027-01-07",
+      "dayName": "Thursday",
+      "month": "Jan-27",
+      "groupOnline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 0,
+        "phasingTarget": 0,
+        "phasingAchieved": null
+      },
+      "offline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 0,
+        "phasingTarget": 0,
+        "phasingAchieved": null
+      },
+      "oneOnOne": {
+        "phasingTarget": null,
+        "phasingAchieved": null
+      },
+      "groupLeaderPhasingTargets": [],
+      "groupLeaderTargets": [],
+      "groupMissedTargets": [],
+      "oneOnOneSlots": {
+        "leadersWithSlots": null,
+        "leadersAvailableToday": null,
+        "today": null,
+        "t1": null,
+        "t2": null,
+        "t3": null,
+        "t4": null,
+        "t5": null,
+        "t6": null,
+        "t7": null
+      },
+      "categoryBreakdown": [],
+      "topLeaderSlots": [],
+      "slotsFilledToday": null,
+      "pctSlotsFilledToday": null,
+      "pageViews": {
+        "total1on1": null,
+        "slotsAvailable": null,
+        "pctSlotsAvailable": null
+      }
+    },
+    {
+      "date": "2027-01-08",
+      "dayName": "Friday",
+      "month": "Jan-27",
+      "groupOnline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 0,
+        "phasingTarget": 0,
+        "phasingAchieved": null
+      },
+      "offline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 0,
+        "phasingTarget": 0,
+        "phasingAchieved": null
+      },
+      "oneOnOne": {
+        "phasingTarget": null,
+        "phasingAchieved": null
+      },
+      "groupLeaderPhasingTargets": [],
+      "groupLeaderTargets": [],
+      "groupMissedTargets": [],
+      "oneOnOneSlots": {
+        "leadersWithSlots": null,
+        "leadersAvailableToday": null,
+        "today": null,
+        "t1": null,
+        "t2": null,
+        "t3": null,
+        "t4": null,
+        "t5": null,
+        "t6": null,
+        "t7": null
+      },
+      "categoryBreakdown": [],
+      "topLeaderSlots": [],
+      "slotsFilledToday": null,
+      "pctSlotsFilledToday": null,
+      "pageViews": {
+        "total1on1": null,
+        "slotsAvailable": null,
+        "pctSlotsAvailable": null
+      }
+    },
+    {
+      "date": "2027-01-09",
+      "dayName": "Saturday",
+      "month": "Jan-27",
+      "groupOnline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 0,
+        "phasingTarget": 0,
+        "phasingAchieved": null
+      },
+      "offline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 0,
+        "phasingTarget": 0,
+        "phasingAchieved": null
+      },
+      "oneOnOne": {
+        "phasingTarget": null,
+        "phasingAchieved": null
+      },
+      "groupLeaderPhasingTargets": [],
+      "groupLeaderTargets": [],
+      "groupMissedTargets": [],
+      "oneOnOneSlots": {
+        "leadersWithSlots": null,
+        "leadersAvailableToday": null,
+        "today": null,
+        "t1": null,
+        "t2": null,
+        "t3": null,
+        "t4": null,
+        "t5": null,
+        "t6": null,
+        "t7": null
+      },
+      "categoryBreakdown": [],
+      "topLeaderSlots": [],
+      "slotsFilledToday": null,
+      "pctSlotsFilledToday": null,
+      "pageViews": {
+        "total1on1": null,
+        "slotsAvailable": null,
+        "pctSlotsAvailable": null
+      }
+    },
+    {
+      "date": "2027-01-10",
+      "dayName": "Sunday",
+      "month": "Jan-27",
+      "groupOnline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 0,
+        "phasingTarget": 0,
+        "phasingAchieved": null
+      },
+      "offline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 0,
+        "phasingTarget": 0,
+        "phasingAchieved": null
+      },
+      "oneOnOne": {
+        "phasingTarget": null,
+        "phasingAchieved": null
+      },
+      "groupLeaderPhasingTargets": [],
+      "groupLeaderTargets": [],
+      "groupMissedTargets": [],
+      "oneOnOneSlots": {
+        "leadersWithSlots": null,
+        "leadersAvailableToday": null,
+        "today": null,
+        "t1": null,
+        "t2": null,
+        "t3": null,
+        "t4": null,
+        "t5": null,
+        "t6": null,
+        "t7": null
+      },
+      "categoryBreakdown": [],
+      "topLeaderSlots": [],
+      "slotsFilledToday": null,
+      "pctSlotsFilledToday": null,
+      "pageViews": {
+        "total1on1": null,
+        "slotsAvailable": null,
+        "pctSlotsAvailable": null
+      }
+    },
+    {
+      "date": "2027-01-11",
+      "dayName": "Monday",
+      "month": "Jan-27",
+      "groupOnline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 0,
+        "phasingTarget": 0,
+        "phasingAchieved": null
+      },
+      "offline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 0,
+        "phasingTarget": 0,
+        "phasingAchieved": null
+      },
+      "oneOnOne": {
+        "phasingTarget": null,
+        "phasingAchieved": null
+      },
+      "groupLeaderPhasingTargets": [],
+      "groupLeaderTargets": [],
+      "groupMissedTargets": [],
+      "oneOnOneSlots": {
+        "leadersWithSlots": null,
+        "leadersAvailableToday": null,
+        "today": null,
+        "t1": null,
+        "t2": null,
+        "t3": null,
+        "t4": null,
+        "t5": null,
+        "t6": null,
+        "t7": null
+      },
+      "categoryBreakdown": [],
+      "topLeaderSlots": [],
+      "slotsFilledToday": null,
+      "pctSlotsFilledToday": null,
+      "pageViews": {
+        "total1on1": null,
+        "slotsAvailable": null,
+        "pctSlotsAvailable": null
+      }
+    },
+    {
+      "date": "2027-01-12",
+      "dayName": "Tuesday",
+      "month": "Jan-27",
+      "groupOnline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 0,
+        "phasingTarget": 0,
+        "phasingAchieved": null
+      },
+      "offline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 0,
+        "phasingTarget": 0,
+        "phasingAchieved": null
+      },
+      "oneOnOne": {
+        "phasingTarget": null,
+        "phasingAchieved": null
+      },
+      "groupLeaderPhasingTargets": [],
+      "groupLeaderTargets": [],
+      "groupMissedTargets": [],
+      "oneOnOneSlots": {
+        "leadersWithSlots": null,
+        "leadersAvailableToday": null,
+        "today": null,
+        "t1": null,
+        "t2": null,
+        "t3": null,
+        "t4": null,
+        "t5": null,
+        "t6": null,
+        "t7": null
+      },
+      "categoryBreakdown": [],
+      "topLeaderSlots": [],
+      "slotsFilledToday": null,
+      "pctSlotsFilledToday": null,
+      "pageViews": {
+        "total1on1": null,
+        "slotsAvailable": null,
+        "pctSlotsAvailable": null
+      }
+    },
+    {
+      "date": "2027-01-13",
+      "dayName": "Wednesday",
+      "month": "Jan-27",
+      "groupOnline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 0,
+        "phasingTarget": 0,
+        "phasingAchieved": null
+      },
+      "offline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 0,
+        "phasingTarget": 0,
+        "phasingAchieved": null
+      },
+      "oneOnOne": {
+        "phasingTarget": null,
+        "phasingAchieved": null
+      },
+      "groupLeaderPhasingTargets": [],
+      "groupLeaderTargets": [],
+      "groupMissedTargets": [],
+      "oneOnOneSlots": {
+        "leadersWithSlots": null,
+        "leadersAvailableToday": null,
+        "today": null,
+        "t1": null,
+        "t2": null,
+        "t3": null,
+        "t4": null,
+        "t5": null,
+        "t6": null,
+        "t7": null
+      },
+      "categoryBreakdown": [],
+      "topLeaderSlots": [],
+      "slotsFilledToday": null,
+      "pctSlotsFilledToday": null,
+      "pageViews": {
+        "total1on1": null,
+        "slotsAvailable": null,
+        "pctSlotsAvailable": null
+      }
+    },
+    {
+      "date": "2027-01-14",
+      "dayName": "Thursday",
+      "month": "Jan-27",
+      "groupOnline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 0,
+        "phasingTarget": 0,
+        "phasingAchieved": null
+      },
+      "offline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 0,
+        "phasingTarget": 0,
+        "phasingAchieved": null
+      },
+      "oneOnOne": {
+        "phasingTarget": null,
+        "phasingAchieved": null
+      },
+      "groupLeaderPhasingTargets": [],
+      "groupLeaderTargets": [],
+      "groupMissedTargets": [],
+      "oneOnOneSlots": {
+        "leadersWithSlots": null,
+        "leadersAvailableToday": null,
+        "today": null,
+        "t1": null,
+        "t2": null,
+        "t3": null,
+        "t4": null,
+        "t5": null,
+        "t6": null,
+        "t7": null
+      },
+      "categoryBreakdown": [],
+      "topLeaderSlots": [],
+      "slotsFilledToday": null,
+      "pctSlotsFilledToday": null,
+      "pageViews": {
+        "total1on1": null,
+        "slotsAvailable": null,
+        "pctSlotsAvailable": null
+      }
+    },
+    {
+      "date": "2027-01-15",
+      "dayName": "Friday",
+      "month": "Jan-27",
+      "groupOnline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 0,
+        "phasingTarget": 0,
+        "phasingAchieved": null
+      },
+      "offline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 0,
+        "phasingTarget": 0,
+        "phasingAchieved": null
+      },
+      "oneOnOne": {
+        "phasingTarget": null,
+        "phasingAchieved": null
+      },
+      "groupLeaderPhasingTargets": [],
+      "groupLeaderTargets": [],
+      "groupMissedTargets": [],
+      "oneOnOneSlots": {
+        "leadersWithSlots": null,
+        "leadersAvailableToday": null,
+        "today": null,
+        "t1": null,
+        "t2": null,
+        "t3": null,
+        "t4": null,
+        "t5": null,
+        "t6": null,
+        "t7": null
+      },
+      "categoryBreakdown": [],
+      "topLeaderSlots": [],
+      "slotsFilledToday": null,
+      "pctSlotsFilledToday": null,
+      "pageViews": {
+        "total1on1": null,
+        "slotsAvailable": null,
+        "pctSlotsAvailable": null
+      }
+    },
+    {
+      "date": "2027-01-16",
+      "dayName": "Saturday",
+      "month": "Jan-27",
+      "groupOnline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 0,
+        "phasingTarget": 0,
+        "phasingAchieved": null
+      },
+      "offline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 0,
+        "phasingTarget": 0,
+        "phasingAchieved": null
+      },
+      "oneOnOne": {
+        "phasingTarget": null,
+        "phasingAchieved": null
+      },
+      "groupLeaderPhasingTargets": [],
+      "groupLeaderTargets": [],
+      "groupMissedTargets": [],
+      "oneOnOneSlots": {
+        "leadersWithSlots": null,
+        "leadersAvailableToday": null,
+        "today": null,
+        "t1": null,
+        "t2": null,
+        "t3": null,
+        "t4": null,
+        "t5": null,
+        "t6": null,
+        "t7": null
+      },
+      "categoryBreakdown": [],
+      "topLeaderSlots": [],
+      "slotsFilledToday": null,
+      "pctSlotsFilledToday": null,
+      "pageViews": {
+        "total1on1": null,
+        "slotsAvailable": null,
+        "pctSlotsAvailable": null
+      }
+    },
+    {
+      "date": "2027-01-17",
+      "dayName": "Sunday",
+      "month": "Jan-27",
+      "groupOnline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 0,
+        "phasingTarget": 0,
+        "phasingAchieved": null
+      },
+      "offline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 0,
+        "phasingTarget": 0,
+        "phasingAchieved": null
+      },
+      "oneOnOne": {
+        "phasingTarget": null,
+        "phasingAchieved": null
+      },
+      "groupLeaderPhasingTargets": [],
+      "groupLeaderTargets": [],
+      "groupMissedTargets": [],
+      "oneOnOneSlots": {
+        "leadersWithSlots": null,
+        "leadersAvailableToday": null,
+        "today": null,
+        "t1": null,
+        "t2": null,
+        "t3": null,
+        "t4": null,
+        "t5": null,
+        "t6": null,
+        "t7": null
+      },
+      "categoryBreakdown": [],
+      "topLeaderSlots": [],
+      "slotsFilledToday": null,
+      "pctSlotsFilledToday": null,
+      "pageViews": {
+        "total1on1": null,
+        "slotsAvailable": null,
+        "pctSlotsAvailable": null
+      }
+    },
+    {
+      "date": "2027-01-18",
+      "dayName": "Monday",
+      "month": "Jan-27",
+      "groupOnline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 0,
+        "phasingTarget": 0,
+        "phasingAchieved": null
+      },
+      "offline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 0,
+        "phasingTarget": 0,
+        "phasingAchieved": null
+      },
+      "oneOnOne": {
+        "phasingTarget": null,
+        "phasingAchieved": null
+      },
+      "groupLeaderPhasingTargets": [],
+      "groupLeaderTargets": [],
+      "groupMissedTargets": [],
+      "oneOnOneSlots": {
+        "leadersWithSlots": null,
+        "leadersAvailableToday": null,
+        "today": null,
+        "t1": null,
+        "t2": null,
+        "t3": null,
+        "t4": null,
+        "t5": null,
+        "t6": null,
+        "t7": null
+      },
+      "categoryBreakdown": [],
+      "topLeaderSlots": [],
+      "slotsFilledToday": null,
+      "pctSlotsFilledToday": null,
+      "pageViews": {
+        "total1on1": null,
+        "slotsAvailable": null,
+        "pctSlotsAvailable": null
+      }
+    },
+    {
+      "date": "2027-01-19",
+      "dayName": "Tuesday",
+      "month": "Jan-27",
+      "groupOnline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 0,
+        "phasingTarget": 0,
+        "phasingAchieved": null
+      },
+      "offline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 0,
+        "phasingTarget": 0,
+        "phasingAchieved": null
+      },
+      "oneOnOne": {
+        "phasingTarget": null,
+        "phasingAchieved": null
+      },
+      "groupLeaderPhasingTargets": [],
+      "groupLeaderTargets": [],
+      "groupMissedTargets": [],
+      "oneOnOneSlots": {
+        "leadersWithSlots": null,
+        "leadersAvailableToday": null,
+        "today": null,
+        "t1": null,
+        "t2": null,
+        "t3": null,
+        "t4": null,
+        "t5": null,
+        "t6": null,
+        "t7": null
+      },
+      "categoryBreakdown": [],
+      "topLeaderSlots": [],
+      "slotsFilledToday": null,
+      "pctSlotsFilledToday": null,
+      "pageViews": {
+        "total1on1": null,
+        "slotsAvailable": null,
+        "pctSlotsAvailable": null
+      }
+    },
+    {
+      "date": "2027-01-20",
+      "dayName": "Wednesday",
+      "month": "Jan-27",
+      "groupOnline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 0,
+        "phasingTarget": 0,
+        "phasingAchieved": null
+      },
+      "offline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 0,
+        "phasingTarget": 0,
+        "phasingAchieved": null
+      },
+      "oneOnOne": {
+        "phasingTarget": null,
+        "phasingAchieved": null
+      },
+      "groupLeaderPhasingTargets": [],
+      "groupLeaderTargets": [],
+      "groupMissedTargets": [],
+      "oneOnOneSlots": {
+        "leadersWithSlots": null,
+        "leadersAvailableToday": null,
+        "today": null,
+        "t1": null,
+        "t2": null,
+        "t3": null,
+        "t4": null,
+        "t5": null,
+        "t6": null,
+        "t7": null
+      },
+      "categoryBreakdown": [],
+      "topLeaderSlots": [],
+      "slotsFilledToday": null,
+      "pctSlotsFilledToday": null,
+      "pageViews": {
+        "total1on1": null,
+        "slotsAvailable": null,
+        "pctSlotsAvailable": null
+      }
+    },
+    {
+      "date": "2027-01-21",
+      "dayName": "Thursday",
+      "month": "Jan-27",
+      "groupOnline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 0,
+        "phasingTarget": 21,
+        "phasingAchieved": null
+      },
+      "offline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 0,
+        "phasingTarget": 0,
+        "phasingAchieved": null
+      },
+      "oneOnOne": {
+        "phasingTarget": null,
+        "phasingAchieved": null
+      },
+      "groupLeaderPhasingTargets": [
+        {
+          "name": "Kavyal Sedanni",
+          "value": 22
+        }
+      ],
+      "groupLeaderTargets": [],
+      "groupMissedTargets": [],
+      "oneOnOneSlots": {
+        "leadersWithSlots": null,
+        "leadersAvailableToday": null,
+        "today": null,
+        "t1": null,
+        "t2": null,
+        "t3": null,
+        "t4": null,
+        "t5": null,
+        "t6": null,
+        "t7": null
+      },
+      "categoryBreakdown": [],
+      "topLeaderSlots": [],
+      "slotsFilledToday": null,
+      "pctSlotsFilledToday": null,
+      "pageViews": {
+        "total1on1": null,
+        "slotsAvailable": null,
+        "pctSlotsAvailable": null
+      }
+    },
+    {
+      "date": "2027-01-22",
+      "dayName": "Friday",
+      "month": "Jan-27",
+      "groupOnline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 0,
+        "phasingTarget": 21,
+        "phasingAchieved": null
+      },
+      "offline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 0,
+        "phasingTarget": 0,
+        "phasingAchieved": null
+      },
+      "oneOnOne": {
+        "phasingTarget": null,
+        "phasingAchieved": null
+      },
+      "groupLeaderPhasingTargets": [
+        {
+          "name": "Kavyal Sedanni",
+          "value": 22
+        }
+      ],
+      "groupLeaderTargets": [],
+      "groupMissedTargets": [],
+      "oneOnOneSlots": {
+        "leadersWithSlots": null,
+        "leadersAvailableToday": null,
+        "today": null,
+        "t1": null,
+        "t2": null,
+        "t3": null,
+        "t4": null,
+        "t5": null,
+        "t6": null,
+        "t7": null
+      },
+      "categoryBreakdown": [],
+      "topLeaderSlots": [],
+      "slotsFilledToday": null,
+      "pctSlotsFilledToday": null,
+      "pageViews": {
+        "total1on1": null,
+        "slotsAvailable": null,
+        "pctSlotsAvailable": null
+      }
+    },
+    {
+      "date": "2027-01-23",
+      "dayName": "Saturday",
+      "month": "Jan-27",
+      "groupOnline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 0,
+        "phasingTarget": 21,
+        "phasingAchieved": null
+      },
+      "offline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 0,
+        "phasingTarget": 0,
+        "phasingAchieved": null
+      },
+      "oneOnOne": {
+        "phasingTarget": null,
+        "phasingAchieved": null
+      },
+      "groupLeaderPhasingTargets": [
+        {
+          "name": "Kavyal Sedanni",
+          "value": 22
+        }
+      ],
+      "groupLeaderTargets": [],
+      "groupMissedTargets": [],
+      "oneOnOneSlots": {
+        "leadersWithSlots": null,
+        "leadersAvailableToday": null,
+        "today": null,
+        "t1": null,
+        "t2": null,
+        "t3": null,
+        "t4": null,
+        "t5": null,
+        "t6": null,
+        "t7": null
+      },
+      "categoryBreakdown": [],
+      "topLeaderSlots": [],
+      "slotsFilledToday": null,
+      "pctSlotsFilledToday": null,
+      "pageViews": {
+        "total1on1": null,
+        "slotsAvailable": null,
+        "pctSlotsAvailable": null
+      }
+    },
+    {
+      "date": "2027-01-24",
+      "dayName": "Sunday",
+      "month": "Jan-27",
+      "groupOnline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 0,
+        "phasingTarget": 21,
+        "phasingAchieved": null
+      },
+      "offline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 0,
+        "phasingTarget": 0,
+        "phasingAchieved": null
+      },
+      "oneOnOne": {
+        "phasingTarget": null,
+        "phasingAchieved": null
+      },
+      "groupLeaderPhasingTargets": [
+        {
+          "name": "Kavyal Sedanni",
+          "value": 22
+        }
+      ],
+      "groupLeaderTargets": [],
+      "groupMissedTargets": [],
+      "oneOnOneSlots": {
+        "leadersWithSlots": null,
+        "leadersAvailableToday": null,
+        "today": null,
+        "t1": null,
+        "t2": null,
+        "t3": null,
+        "t4": null,
+        "t5": null,
+        "t6": null,
+        "t7": null
+      },
+      "categoryBreakdown": [],
+      "topLeaderSlots": [],
+      "slotsFilledToday": null,
+      "pctSlotsFilledToday": null,
+      "pageViews": {
+        "total1on1": null,
+        "slotsAvailable": null,
+        "pctSlotsAvailable": null
+      }
+    },
+    {
+      "date": "2027-01-25",
+      "dayName": "Monday",
+      "month": "Jan-27",
+      "groupOnline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 0,
+        "phasingTarget": 21,
+        "phasingAchieved": null
+      },
+      "offline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 0,
+        "phasingTarget": 0,
+        "phasingAchieved": null
+      },
+      "oneOnOne": {
+        "phasingTarget": null,
+        "phasingAchieved": null
+      },
+      "groupLeaderPhasingTargets": [
+        {
+          "name": "Kavyal Sedanni",
+          "value": 22
+        }
+      ],
+      "groupLeaderTargets": [],
+      "groupMissedTargets": [],
+      "oneOnOneSlots": {
+        "leadersWithSlots": null,
+        "leadersAvailableToday": null,
+        "today": null,
+        "t1": null,
+        "t2": null,
+        "t3": null,
+        "t4": null,
+        "t5": null,
+        "t6": null,
+        "t7": null
+      },
+      "categoryBreakdown": [],
+      "topLeaderSlots": [],
+      "slotsFilledToday": null,
+      "pctSlotsFilledToday": null,
+      "pageViews": {
+        "total1on1": null,
+        "slotsAvailable": null,
+        "pctSlotsAvailable": null
+      }
+    },
+    {
+      "date": "2027-01-26",
+      "dayName": "Tuesday",
+      "month": "Jan-27",
+      "groupOnline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 0,
+        "phasingTarget": 21,
+        "phasingAchieved": null
+      },
+      "offline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 0,
+        "phasingTarget": 0,
+        "phasingAchieved": null
+      },
+      "oneOnOne": {
+        "phasingTarget": null,
+        "phasingAchieved": null
+      },
+      "groupLeaderPhasingTargets": [
+        {
+          "name": "Kavyal Sedanni",
+          "value": 22
+        }
+      ],
+      "groupLeaderTargets": [],
+      "groupMissedTargets": [],
+      "oneOnOneSlots": {
+        "leadersWithSlots": null,
+        "leadersAvailableToday": null,
+        "today": null,
+        "t1": null,
+        "t2": null,
+        "t3": null,
+        "t4": null,
+        "t5": null,
+        "t6": null,
+        "t7": null
+      },
+      "categoryBreakdown": [],
+      "topLeaderSlots": [],
+      "slotsFilledToday": null,
+      "pctSlotsFilledToday": null,
+      "pageViews": {
+        "total1on1": null,
+        "slotsAvailable": null,
+        "pctSlotsAvailable": null
+      }
+    },
+    {
+      "date": "2027-01-27",
+      "dayName": "Wednesday",
+      "month": "Jan-27",
+      "groupOnline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 0,
+        "phasingTarget": 21,
+        "phasingAchieved": null
+      },
+      "offline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 0,
+        "phasingTarget": 0,
+        "phasingAchieved": null
+      },
+      "oneOnOne": {
+        "phasingTarget": null,
+        "phasingAchieved": null
+      },
+      "groupLeaderPhasingTargets": [
+        {
+          "name": "Kavyal Sedanni",
+          "value": 22
+        }
+      ],
+      "groupLeaderTargets": [],
+      "groupMissedTargets": [],
+      "oneOnOneSlots": {
+        "leadersWithSlots": null,
+        "leadersAvailableToday": null,
+        "today": null,
+        "t1": null,
+        "t2": null,
+        "t3": null,
+        "t4": null,
+        "t5": null,
+        "t6": null,
+        "t7": null
+      },
+      "categoryBreakdown": [],
+      "topLeaderSlots": [],
+      "slotsFilledToday": null,
+      "pctSlotsFilledToday": null,
+      "pageViews": {
+        "total1on1": null,
+        "slotsAvailable": null,
+        "pctSlotsAvailable": null
+      }
+    },
+    {
+      "date": "2027-01-28",
+      "dayName": "Thursday",
+      "month": "Jan-27",
+      "groupOnline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 0,
+        "phasingTarget": 50,
+        "phasingAchieved": null
+      },
+      "offline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 0,
+        "phasingTarget": 0,
+        "phasingAchieved": null
+      },
+      "oneOnOne": {
+        "phasingTarget": null,
+        "phasingAchieved": null
+      },
+      "groupLeaderPhasingTargets": [
+        {
+          "name": "Kavyal Sedanni",
+          "value": 50
+        }
+      ],
+      "groupLeaderTargets": [],
+      "groupMissedTargets": [],
+      "oneOnOneSlots": {
+        "leadersWithSlots": null,
+        "leadersAvailableToday": null,
+        "today": null,
+        "t1": null,
+        "t2": null,
+        "t3": null,
+        "t4": null,
+        "t5": null,
+        "t6": null,
+        "t7": null
+      },
+      "categoryBreakdown": [],
+      "topLeaderSlots": [],
+      "slotsFilledToday": null,
+      "pctSlotsFilledToday": null,
+      "pageViews": {
+        "total1on1": null,
+        "slotsAvailable": null,
+        "pctSlotsAvailable": null
+      }
+    },
+    {
+      "date": "2027-01-29",
+      "dayName": "Friday",
+      "month": "Jan-27",
+      "groupOnline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 0,
+        "phasingTarget": 50,
+        "phasingAchieved": null
+      },
+      "offline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 0,
+        "phasingTarget": 0,
+        "phasingAchieved": null
+      },
+      "oneOnOne": {
+        "phasingTarget": null,
+        "phasingAchieved": null
+      },
+      "groupLeaderPhasingTargets": [
+        {
+          "name": "Kavyal Sedanni",
+          "value": 51
+        }
+      ],
+      "groupLeaderTargets": [],
+      "groupMissedTargets": [],
+      "oneOnOneSlots": {
+        "leadersWithSlots": null,
+        "leadersAvailableToday": null,
+        "today": null,
+        "t1": null,
+        "t2": null,
+        "t3": null,
+        "t4": null,
+        "t5": null,
+        "t6": null,
+        "t7": null
+      },
+      "categoryBreakdown": [],
+      "topLeaderSlots": [],
+      "slotsFilledToday": null,
+      "pctSlotsFilledToday": null,
+      "pageViews": {
+        "total1on1": null,
+        "slotsAvailable": null,
+        "pctSlotsAvailable": null
+      }
+    },
+    {
+      "date": "2027-01-30",
+      "dayName": "Saturday",
+      "month": "Jan-27",
+      "groupOnline": {
+        "sessions": 1,
+        "sessionTarget": 300,
+        "sessionAchieved": 8,
+        "phasingTarget": 50,
+        "phasingAchieved": null
+      },
+      "offline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 8,
+        "phasingTarget": 0,
+        "phasingAchieved": null
+      },
+      "oneOnOne": {
+        "phasingTarget": null,
+        "phasingAchieved": null
+      },
+      "groupLeaderPhasingTargets": [
+        {
+          "name": "Kavyal Sedanni",
+          "value": 51
+        }
+      ],
+      "groupLeaderTargets": [
+        {
+          "name": "Kavyal Sedanni",
+          "value": 300
+        }
+      ],
+      "groupMissedTargets": [],
+      "oneOnOneSlots": {
+        "leadersWithSlots": null,
+        "leadersAvailableToday": null,
+        "today": null,
+        "t1": null,
+        "t2": null,
+        "t3": null,
+        "t4": null,
+        "t5": null,
+        "t6": null,
+        "t7": null
+      },
+      "categoryBreakdown": [],
+      "topLeaderSlots": [],
+      "slotsFilledToday": null,
+      "pctSlotsFilledToday": null,
+      "pageViews": {
+        "total1on1": null,
+        "slotsAvailable": null,
+        "pctSlotsAvailable": null
+      }
+    },
+    {
+      "date": "2027-01-31",
+      "dayName": "Sunday",
+      "month": "Jan-27",
+      "groupOnline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 0,
+        "phasingTarget": 0,
+        "phasingAchieved": null
+      },
+      "offline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 0,
+        "phasingTarget": 0,
+        "phasingAchieved": null
+      },
+      "oneOnOne": {
+        "phasingTarget": null,
+        "phasingAchieved": null
+      },
+      "groupLeaderPhasingTargets": [],
+      "groupLeaderTargets": [],
+      "groupMissedTargets": [],
+      "oneOnOneSlots": {
+        "leadersWithSlots": null,
+        "leadersAvailableToday": null,
+        "today": null,
+        "t1": null,
+        "t2": null,
+        "t3": null,
+        "t4": null,
+        "t5": null,
+        "t6": null,
+        "t7": null
+      },
+      "categoryBreakdown": [],
+      "topLeaderSlots": [],
+      "slotsFilledToday": null,
+      "pctSlotsFilledToday": null,
+      "pageViews": {
+        "total1on1": null,
+        "slotsAvailable": null,
+        "pctSlotsAvailable": null
+      }
+    },
+    {
+      "date": "2027-02-01",
+      "dayName": "Monday",
+      "month": "Feb-27",
+      "groupOnline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 0,
+        "phasingTarget": 0,
+        "phasingAchieved": null
+      },
+      "offline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 0,
+        "phasingTarget": 0,
+        "phasingAchieved": null
+      },
+      "oneOnOne": {
+        "phasingTarget": null,
+        "phasingAchieved": null
+      },
+      "groupLeaderPhasingTargets": [],
+      "groupLeaderTargets": [],
+      "groupMissedTargets": [],
+      "oneOnOneSlots": {
+        "leadersWithSlots": null,
+        "leadersAvailableToday": null,
+        "today": null,
+        "t1": null,
+        "t2": null,
+        "t3": null,
+        "t4": null,
+        "t5": null,
+        "t6": null,
+        "t7": null
+      },
+      "categoryBreakdown": [],
+      "topLeaderSlots": [],
+      "slotsFilledToday": null,
+      "pctSlotsFilledToday": null,
+      "pageViews": {
+        "total1on1": null,
+        "slotsAvailable": null,
+        "pctSlotsAvailable": null
+      }
+    },
+    {
+      "date": "2027-02-02",
+      "dayName": "Tuesday",
+      "month": "Feb-27",
+      "groupOnline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 0,
+        "phasingTarget": 0,
+        "phasingAchieved": null
+      },
+      "offline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 0,
+        "phasingTarget": 0,
+        "phasingAchieved": null
+      },
+      "oneOnOne": {
+        "phasingTarget": null,
+        "phasingAchieved": null
+      },
+      "groupLeaderPhasingTargets": [],
+      "groupLeaderTargets": [],
+      "groupMissedTargets": [],
+      "oneOnOneSlots": {
+        "leadersWithSlots": null,
+        "leadersAvailableToday": null,
+        "today": null,
+        "t1": null,
+        "t2": null,
+        "t3": null,
+        "t4": null,
+        "t5": null,
+        "t6": null,
+        "t7": null
+      },
+      "categoryBreakdown": [],
+      "topLeaderSlots": [],
+      "slotsFilledToday": null,
+      "pctSlotsFilledToday": null,
+      "pageViews": {
+        "total1on1": null,
+        "slotsAvailable": null,
+        "pctSlotsAvailable": null
+      }
+    },
+    {
+      "date": "2027-02-03",
+      "dayName": "Wednesday",
+      "month": "Feb-27",
+      "groupOnline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 0,
+        "phasingTarget": 0,
+        "phasingAchieved": null
+      },
+      "offline": {
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 0,
+        "phasingTarget": 0,
+        "phasingAchieved": null
+      },
+      "oneOnOne": {
+        "phasingTarget": null,
+        "phasingAchieved": null
+      },
+      "groupLeaderPhasingTargets": [],
+      "groupLeaderTargets": [],
+      "groupMissedTargets": [],
+      "oneOnOneSlots": {
+        "leadersWithSlots": null,
+        "leadersAvailableToday": null,
+        "today": null,
+        "t1": null,
+        "t2": null,
+        "t3": null,
+        "t4": null,
+        "t5": null,
+        "t6": null,
+        "t7": null
+      },
+      "categoryBreakdown": [],
+      "topLeaderSlots": [],
+      "slotsFilledToday": null,
+      "pctSlotsFilledToday": null,
+      "pageViews": {
+        "total1on1": null,
+        "slotsAvailable": null,
+        "pctSlotsAvailable": null
+      }
+    },
+    {
+      "date": "2027-02-04",
+      "dayName": "Thursday",
+      "month": "Feb-27",
       "groupOnline": {
         "sessions": 0,
         "sessionTarget": 0,
@@ -35586,8 +33482,8 @@
       "totalRegistrations": 79,
       "phasingDays": 5,
       "pctVsTarget": 32.0,
-      "revenueAchieved": 370252,
-      "pctRevenueVsTarget": 58.0
+      "revenueAchieved": 397970,
+      "pctRevenueVsTarget": 62.0
     },
     {
       "leader": "Nithya Shanti",
@@ -36110,11 +34006,11 @@
         "d1": 13,
         "d0": 13
       },
-      "totalRegistrations": 34,
+      "totalRegistrations": 38,
       "phasingDays": 10,
-      "pctVsTarget": 45.0,
-      "revenueAchieved": 31641,
-      "pctRevenueVsTarget": 53.0
+      "pctVsTarget": 51.0,
+      "revenueAchieved": 35404,
+      "pctRevenueVsTarget": 59.0
     },
     {
       "leader": "Nattasha Kapoor",
@@ -36141,42 +34037,11 @@
         "d1": 9,
         "d0": 9
       },
-      "totalRegistrations": 7,
+      "totalRegistrations": 8,
       "phasingDays": 5,
-      "pctVsTarget": 23.0,
-      "revenueAchieved": 6601,
-      "pctRevenueVsTarget": 28.0
-    },
-    {
-      "leader": "Shreya Singh",
-      "target": 15,
-      "price": 799,
-      "revenueTarget": 11985,
-      "courseInstanceId": "9454",
-      "courseId": "1895",
-      "date": "2026-11-30",
-      "time": "17:00",
-      "campaign": "ROL Boost",
-      "leaderTagging": "",
-      "language": "English",
-      "topic": "Vishnusahasranama (Paid)",
-      "timeBucket": "After 12PM",
-      "phasing": {
-        "before7": 0,
-        "d7": 0,
-        "d6": 1,
-        "d5": 1,
-        "d4": 1,
-        "d3": 2,
-        "d2": 2,
-        "d1": 3,
-        "d0": 5
-      },
-      "totalRegistrations": 3,
-      "phasingDays": 3,
-      "pctVsTarget": 20.0,
-      "revenueAchieved": 2829,
-      "pctRevenueVsTarget": 24.0
+      "pctVsTarget": 27.0,
+      "revenueAchieved": 7544,
+      "pctRevenueVsTarget": 31.0
     },
     {
       "leader": "Hiral Pawar",
@@ -36241,37 +34106,6 @@
       "pctRevenueVsTarget": 251.0
     },
     {
-      "leader": "Krishna Pad Das",
-      "target": 10,
-      "price": 799,
-      "revenueTarget": 7990,
-      "courseInstanceId": "9431",
-      "courseId": "2002",
-      "date": "2026-11-30",
-      "time": "19:00",
-      "campaign": "Hindi",
-      "leaderTagging": "",
-      "language": "Hindi",
-      "topic": "Krishna Sadhana with Sound Meditation",
-      "timeBucket": "After 12PM",
-      "phasing": {
-        "before7": 0,
-        "d7": 0,
-        "d6": 0,
-        "d5": 0,
-        "d4": 1,
-        "d3": 1,
-        "d2": 2,
-        "d1": 3,
-        "d0": 3
-      },
-      "totalRegistrations": 0,
-      "phasingDays": 5,
-      "pctVsTarget": 0.0,
-      "revenueAchieved": 0,
-      "pctRevenueVsTarget": 0.0
-    },
-    {
       "leader": "Bansari Nagda",
       "target": 1,
       "price": 799,
@@ -36296,11 +34130,11 @@
         "d1": 0,
         "d0": 0
       },
-      "totalRegistrations": 0,
+      "totalRegistrations": 1,
       "phasingDays": null,
-      "pctVsTarget": 0.0,
-      "revenueAchieved": 0,
-      "pctRevenueVsTarget": 0.0
+      "pctVsTarget": 100.0,
+      "revenueAchieved": 943,
+      "pctRevenueVsTarget": 118.0
     },
     {
       "leader": "Krishna Jangid",
@@ -36800,14 +34634,14 @@
     },
     {
       "leader": "Supriya Chhabra",
-      "target": 1,
+      "target": 10,
       "price": 799,
-      "revenueTarget": 799,
+      "revenueTarget": 7990,
       "courseInstanceId": "9947",
       "courseId": "1089",
       "date": "2026-12-04",
       "time": "11:00",
-      "campaign": "Do Not Market",
+      "campaign": "ROL Boost",
       "leaderTagging": "",
       "language": "English",
       "topic": "Vishuddhi chakra",
@@ -36818,13 +34652,13 @@
         "d6": 0,
         "d5": 0,
         "d4": 0,
-        "d3": 0,
-        "d2": 0,
-        "d1": 0,
-        "d0": 0
+        "d3": 2,
+        "d2": 2,
+        "d1": 4,
+        "d0": 3
       },
       "totalRegistrations": 0,
-      "phasingDays": null,
+      "phasingDays": 4,
       "pctVsTarget": 0.0,
       "revenueAchieved": 0,
       "pctRevenueVsTarget": 0.0
@@ -36954,6 +34788,37 @@
       "pctRevenueVsTarget": 0.0
     },
     {
+      "leader": "Krishna Pad Das",
+      "target": 10,
+      "price": 799,
+      "revenueTarget": 7990,
+      "courseInstanceId": "",
+      "courseId": "",
+      "date": "2026-12-04",
+      "time": "19:00",
+      "campaign": "ROL Boost",
+      "leaderTagging": "",
+      "language": "English",
+      "topic": "Krishna Sadhana with Sound Meditation",
+      "timeBucket": "After 12PM",
+      "phasing": {
+        "before7": 0,
+        "d7": 0,
+        "d6": 1,
+        "d5": 1,
+        "d4": 1,
+        "d3": 1,
+        "d2": 1,
+        "d1": 2,
+        "d0": 3
+      },
+      "totalRegistrations": null,
+      "phasingDays": 3,
+      "pctVsTarget": 0.0,
+      "revenueAchieved": null,
+      "pctRevenueVsTarget": 0.0
+    },
+    {
       "leader": "Bijal Sunil Doshi",
       "target": 1,
       "price": 799,
@@ -37073,37 +34938,6 @@
       },
       "totalRegistrations": 0,
       "phasingDays": 5,
-      "pctVsTarget": 0.0,
-      "revenueAchieved": 0,
-      "pctRevenueVsTarget": 0.0
-    },
-    {
-      "leader": "Shalini Chugh",
-      "target": 1,
-      "price": 799,
-      "revenueTarget": 799,
-      "courseInstanceId": "10214",
-      "courseId": "1750",
-      "date": "2026-12-05",
-      "time": "11:00",
-      "campaign": "Do Not Market",
-      "leaderTagging": "",
-      "language": "English",
-      "topic": "7 Chakra Healing for Anxiety",
-      "timeBucket": "B4 12PM",
-      "phasing": {
-        "before7": 0,
-        "d7": 0,
-        "d6": 0,
-        "d5": 0,
-        "d4": 0,
-        "d3": 0,
-        "d2": 0,
-        "d1": 0,
-        "d0": 0
-      },
-      "totalRegistrations": 0,
-      "phasingDays": null,
       "pctVsTarget": 0.0,
       "revenueAchieved": 0,
       "pctRevenueVsTarget": 0.0
@@ -37474,11 +35308,11 @@
         "d1": 133,
         "d0": 133
       },
-      "totalRegistrations": 203,
+      "totalRegistrations": 200,
       "phasingDays": 10,
       "pctVsTarget": 25.0,
-      "revenueAchieved": 272539,
-      "pctRevenueVsTarget": 30.0
+      "revenueAchieved": 268544,
+      "pctRevenueVsTarget": 29.0
     },
     {
       "leader": "Punita Kadam",
@@ -37605,37 +35439,6 @@
       "pctRevenueVsTarget": 0.0
     },
     {
-      "leader": "Shreya Singh",
-      "target": 10,
-      "price": 799,
-      "revenueTarget": 7990,
-      "courseInstanceId": "10201",
-      "courseId": "1503",
-      "date": "2026-12-07",
-      "time": "20:00",
-      "campaign": "Hindi",
-      "leaderTagging": "",
-      "language": "Hindi",
-      "topic": "Maa Lalithatripurasundari",
-      "timeBucket": "After 12PM",
-      "phasing": {
-        "before7": 0,
-        "d7": 0,
-        "d6": 0,
-        "d5": 0,
-        "d4": 1,
-        "d3": 1,
-        "d2": 2,
-        "d1": 3,
-        "d0": 3
-      },
-      "totalRegistrations": 0,
-      "phasingDays": 5,
-      "pctVsTarget": 0.0,
-      "revenueAchieved": 0,
-      "pctRevenueVsTarget": 0.0
-    },
-    {
       "leader": "Dr. Saloni Singh",
       "target": 1,
       "price": 799,
@@ -37722,11 +35525,11 @@
         "d1": 75,
         "d0": 75
       },
-      "totalRegistrations": 31,
+      "totalRegistrations": 33,
       "phasingDays": 10,
       "pctVsTarget": 7.0,
-      "revenueAchieved": 37324,
-      "pctRevenueVsTarget": 8.0
+      "revenueAchieved": 39732,
+      "pctRevenueVsTarget": 9.0
     },
     {
       "leader": "Nazneen Mistry",
@@ -38125,11 +35928,11 @@
         "d1": 25,
         "d0": 25
       },
-      "totalRegistrations": 29,
+      "totalRegistrations": 27,
       "phasingDays": 10,
-      "pctVsTarget": 19.0,
-      "revenueAchieved": 47674,
-      "pctRevenueVsTarget": 23.0
+      "pctVsTarget": 18.0,
+      "revenueAchieved": 44391,
+      "pctRevenueVsTarget": 21.0
     },
     {
       "leader": "Amrita Shah",
@@ -38257,14 +36060,14 @@
     },
     {
       "leader": "Divyaa",
-      "target": 25,
+      "target": 10,
       "price": 799,
-      "revenueTarget": 19975,
+      "revenueTarget": 7990,
       "courseInstanceId": "",
       "courseId": "",
       "date": "2026-12-10",
       "time": "21:00",
-      "campaign": "Biz Boost",
+      "campaign": "ROL Boost",
       "leaderTagging": "",
       "language": "English",
       "topic": "Face Yoga",
@@ -38272,13 +36075,13 @@
       "phasing": {
         "before7": 0,
         "d7": 0,
-        "d6": 2,
-        "d5": 2,
-        "d4": 2,
-        "d3": 3,
-        "d2": 3,
-        "d1": 5,
-        "d0": 8
+        "d6": 1,
+        "d5": 1,
+        "d4": 1,
+        "d3": 1,
+        "d2": 1,
+        "d1": 2,
+        "d0": 3
       },
       "totalRegistrations": null,
       "phasingDays": 3,
@@ -38473,37 +36276,6 @@
       "pctRevenueVsTarget": 0.0
     },
     {
-      "leader": "Shreya Singh",
-      "target": 10,
-      "price": 799,
-      "revenueTarget": 7990,
-      "courseInstanceId": "10205",
-      "courseId": "1895",
-      "date": "2026-12-11",
-      "time": "20:00",
-      "campaign": "ROL Boost",
-      "leaderTagging": "",
-      "language": "English",
-      "topic": "Vishnusahasranama (Paid)",
-      "timeBucket": "After 12PM",
-      "phasing": {
-        "before7": 0,
-        "d7": 0,
-        "d6": 1,
-        "d5": 1,
-        "d4": 1,
-        "d3": 1,
-        "d2": 1,
-        "d1": 2,
-        "d0": 3
-      },
-      "totalRegistrations": 0,
-      "phasingDays": 3,
-      "pctVsTarget": 0.0,
-      "revenueAchieved": 0,
-      "pctRevenueVsTarget": 0.0
-    },
-    {
       "leader": "Jyoti Soni",
       "target": 10,
       "price": 799,
@@ -38683,11 +36455,11 @@
         "d1": 0,
         "d0": 0
       },
-      "totalRegistrations": 22,
+      "totalRegistrations": 23,
       "phasingDays": 6,
-      "pctVsTarget": 31.0,
-      "revenueAchieved": 274413,
-      "pctRevenueVsTarget": 39.0
+      "pctVsTarget": 33.0,
+      "revenueAchieved": 286344,
+      "pctRevenueVsTarget": 40.0
     },
     {
       "leader": "Seemaa Dhingra",
@@ -38931,11 +36703,11 @@
         "d1": 0,
         "d0": 0
       },
-      "totalRegistrations": 154,
+      "totalRegistrations": 155,
       "phasingDays": 6,
       "pctVsTarget": 31.0,
-      "revenueAchieved": 943338,
-      "pctRevenueVsTarget": 75.0
+      "revenueAchieved": 946287,
+      "pctRevenueVsTarget": 76.0
     },
     {
       "leader": "Parul Khanna",
@@ -39032,9 +36804,9 @@
     },
     {
       "leader": "Divyaa",
-      "target": 10,
+      "target": 25,
       "price": 850,
-      "revenueTarget": 8500,
+      "revenueTarget": 21250,
       "courseInstanceId": "10020",
       "courseId": "760",
       "date": "2026-12-14",
@@ -39049,11 +36821,11 @@
         "d7": 0,
         "d6": 0,
         "d5": 0,
-        "d4": 1,
-        "d3": 1,
-        "d2": 2,
-        "d1": 3,
-        "d0": 3
+        "d4": 3,
+        "d3": 3,
+        "d2": 5,
+        "d1": 8,
+        "d0": 8
       },
       "totalRegistrations": 0,
       "phasingDays": 5,
@@ -39121,6 +36893,37 @@
       "phasingDays": 5,
       "pctVsTarget": 0.0,
       "revenueAchieved": 0,
+      "pctRevenueVsTarget": 0.0
+    },
+    {
+      "leader": "Supriya Chhabra",
+      "target": 10,
+      "price": 799,
+      "revenueTarget": 7990,
+      "courseInstanceId": "",
+      "courseId": "",
+      "date": "2026-12-14",
+      "time": "11:00",
+      "campaign": "Hindi",
+      "leaderTagging": "",
+      "language": "Hindi",
+      "topic": "Vishuddhi Chakra",
+      "timeBucket": "B4 12PM",
+      "phasing": {
+        "before7": 0,
+        "d7": 0,
+        "d6": 0,
+        "d5": 1,
+        "d4": 1,
+        "d3": 2,
+        "d2": 3,
+        "d1": 3,
+        "d0": 2
+      },
+      "totalRegistrations": null,
+      "phasingDays": 6,
+      "pctVsTarget": 0.0,
+      "revenueAchieved": null,
       "pctRevenueVsTarget": 0.0
     },
     {
@@ -39489,11 +37292,11 @@
         "d1": 2,
         "d0": 3
       },
-      "totalRegistrations": 0,
+      "totalRegistrations": 1,
       "phasingDays": 3,
-      "pctVsTarget": 0.0,
-      "revenueAchieved": 0,
-      "pctRevenueVsTarget": 0.0
+      "pctVsTarget": 10.0,
+      "revenueAchieved": 943,
+      "pctRevenueVsTarget": 12.0
     },
     {
       "leader": "Amrita Shah",
@@ -39520,11 +37323,11 @@
         "d1": 20,
         "d0": 15
       },
-      "totalRegistrations": 1,
+      "totalRegistrations": 2,
       "phasingDays": 4,
-      "pctVsTarget": 2.0,
-      "revenueAchieved": 943,
-      "pctRevenueVsTarget": 2.0
+      "pctVsTarget": 4.0,
+      "revenueAchieved": 1886,
+      "pctRevenueVsTarget": 5.0
     },
     {
       "leader": "Bansari Nagda",
@@ -39901,8 +37704,8 @@
     {
       "leader": "Ruchika Uppal",
       "target": 10,
-      "price": 850,
-      "revenueTarget": 8500,
+      "price": 799,
+      "revenueTarget": 7990,
       "courseInstanceId": "",
       "courseId": "",
       "date": "2026-12-19",
@@ -40654,7 +38457,7 @@
       "campaign": "ROL Boost",
       "leaderTagging": "",
       "language": "English",
-      "topic": "new year TBC",
+      "topic": "Meditation: Journey into Patal Lok — Releasing Fear, Reclaiming Strength",
       "timeBucket": "After 12PM",
       "phasing": {
         "before7": 0,
@@ -41165,37 +38968,6 @@
       },
       "totalRegistrations": null,
       "phasingDays": 3,
-      "pctVsTarget": 0.0,
-      "revenueAchieved": null,
-      "pctRevenueVsTarget": 0.0
-    },
-    {
-      "leader": "Sheelaa M Bajaj",
-      "target": 75,
-      "price": 1450,
-      "revenueTarget": 108750,
-      "courseInstanceId": "",
-      "courseId": "",
-      "date": "2026-12-29",
-      "time": "19:00",
-      "campaign": "ASC Course",
-      "leaderTagging": "ASC Course Hero",
-      "language": "English",
-      "topic": "Mini Workshop - TBC",
-      "timeBucket": "After 12PM",
-      "phasing": {
-        "before7": 11,
-        "d7": 5,
-        "d6": 5,
-        "d5": 5,
-        "d4": 5,
-        "d3": 5,
-        "d2": 12,
-        "d1": 13,
-        "d0": 13
-      },
-      "totalRegistrations": null,
-      "phasingDays": 10,
       "pctVsTarget": 0.0,
       "revenueAchieved": null,
       "pctRevenueVsTarget": 0.0
