@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T16:44:17Z",
+  "lastUpdated": "2026-12-04T23:41:24Z",
   "sheetName": "Supply_Index_Dashboard",
   "days": [
     {
@@ -16322,18 +16322,18 @@
         "sessionTarget": 31,
         "sessionAchieved": 16,
         "phasingTarget": 162,
-        "phasingAchieved": null
+        "phasingAchieved": 63
       },
       "offline": {
         "sessions": 0,
         "sessionTarget": 0,
         "sessionAchieved": 0,
         "phasingTarget": 0,
-        "phasingAchieved": null
+        "phasingAchieved": 21
       },
       "oneOnOne": {
         "phasingTarget": null,
-        "phasingAchieved": null
+        "phasingAchieved": 7
       },
       "groupLeaderPhasingTargets": [
         {
@@ -16599,8 +16599,8 @@
           "slots": 66
         }
       ],
-      "slotsFilledToday": null,
-      "pctSlotsFilledToday": null,
+      "slotsFilledToday": 21,
+      "pctSlotsFilledToday": 1.01,
       "pageViews": {
         "total1on1": null,
         "slotsAvailable": null,
@@ -16831,19 +16831,64 @@
       ],
       "groupMissedTargets": [],
       "oneOnOneSlots": {
-        "leadersWithSlots": null,
-        "leadersAvailableToday": null,
-        "today": 1355,
-        "t1": 803,
-        "t2": 1039,
-        "t3": 1012,
-        "t4": 855,
-        "t5": 708,
-        "t6": 642,
-        "t7": null
+        "leadersWithSlots": 64,
+        "leadersAvailableToday": 46,
+        "today": 2230,
+        "t1": 973,
+        "t2": 1372,
+        "t3": 1359,
+        "t4": 1255,
+        "t5": 1088,
+        "t6": 832,
+        "t7": 555
       },
       "categoryBreakdown": [],
-      "topLeaderSlots": [],
+      "topLeaderSlots": [
+        {
+          "name": "Abhaya Balaji",
+          "slots": 129
+        },
+        {
+          "name": "Disha Sharma",
+          "slots": 31
+        },
+        {
+          "name": "Geetika G Mahajan",
+          "slots": 26
+        },
+        {
+          "name": "Kajal Lunkad",
+          "slots": 5
+        },
+        {
+          "name": "Moneka Ingley",
+          "slots": 29
+        },
+        {
+          "name": "Poonam Dhandania",
+          "slots": 38
+        },
+        {
+          "name": "Priyanka Agarwal",
+          "slots": 103
+        },
+        {
+          "name": "Rooppreet Caur",
+          "slots": 76
+        },
+        {
+          "name": "Roshni Malek",
+          "slots": 77
+        },
+        {
+          "name": "Shwetha Gururaj",
+          "slots": 6
+        },
+        {
+          "name": "Tamanna Gulati",
+          "slots": 38
+        }
+      ],
       "slotsFilledToday": null,
       "pctSlotsFilledToday": null,
       "pageViews": {
@@ -17086,13 +17131,13 @@
       "oneOnOneSlots": {
         "leadersWithSlots": null,
         "leadersAvailableToday": null,
-        "today": 803,
-        "t1": 1039,
-        "t2": 1012,
-        "t3": 855,
-        "t4": 708,
-        "t5": 642,
-        "t6": null,
+        "today": 973,
+        "t1": 1372,
+        "t2": 1359,
+        "t3": 1255,
+        "t4": 1088,
+        "t5": 832,
+        "t6": 555,
         "t7": null
       },
       "categoryBreakdown": [],
@@ -17112,7 +17157,7 @@
       "groupOnline": {
         "sessions": 6,
         "sessionTarget": 823,
-        "sessionAchieved": 572,
+        "sessionAchieved": 611,
         "phasingTarget": 305,
         "phasingAchieved": null
       },
@@ -17315,12 +17360,12 @@
       "oneOnOneSlots": {
         "leadersWithSlots": null,
         "leadersAvailableToday": null,
-        "today": 1039,
-        "t1": 1012,
-        "t2": 855,
-        "t3": 708,
-        "t4": 642,
-        "t5": null,
+        "today": 1372,
+        "t1": 1359,
+        "t2": 1255,
+        "t3": 1088,
+        "t4": 832,
+        "t5": 555,
         "t6": null,
         "t7": null
       },
@@ -17341,7 +17386,7 @@
       "groupOnline": {
         "sessions": 7,
         "sessionTarget": 481,
-        "sessionAchieved": 153,
+        "sessionAchieved": 159,
         "phasingTarget": 196,
         "phasingAchieved": null
       },
@@ -17540,11 +17585,11 @@
       "oneOnOneSlots": {
         "leadersWithSlots": null,
         "leadersAvailableToday": null,
-        "today": 1012,
-        "t1": 855,
-        "t2": 708,
-        "t3": 642,
-        "t4": null,
+        "today": 1359,
+        "t1": 1255,
+        "t2": 1088,
+        "t3": 832,
+        "t4": 555,
         "t5": null,
         "t6": null,
         "t7": null
@@ -17566,7 +17611,7 @@
       "groupOnline": {
         "sessions": 8,
         "sessionTarget": 175,
-        "sessionAchieved": 68,
+        "sessionAchieved": 70,
         "phasingTarget": 154,
         "phasingAchieved": null
       },
@@ -17773,10 +17818,10 @@
       "oneOnOneSlots": {
         "leadersWithSlots": null,
         "leadersAvailableToday": null,
-        "today": 855,
-        "t1": 708,
-        "t2": 642,
-        "t3": null,
+        "today": 1255,
+        "t1": 1088,
+        "t2": 832,
+        "t3": 555,
         "t4": null,
         "t5": null,
         "t6": null,
@@ -18006,9 +18051,9 @@
       "oneOnOneSlots": {
         "leadersWithSlots": null,
         "leadersAvailableToday": null,
-        "today": 708,
-        "t1": 642,
-        "t2": null,
+        "today": 1088,
+        "t1": 832,
+        "t2": 555,
         "t3": null,
         "t4": null,
         "t5": null,
@@ -18032,7 +18077,7 @@
       "groupOnline": {
         "sessions": 5,
         "sessionTarget": 229,
-        "sessionAchieved": 7,
+        "sessionAchieved": 8,
         "phasingTarget": 148,
         "phasingAchieved": null
       },
@@ -18219,8 +18264,8 @@
       "oneOnOneSlots": {
         "leadersWithSlots": null,
         "leadersAvailableToday": null,
-        "today": 642,
-        "t1": null,
+        "today": 832,
+        "t1": 555,
         "t2": null,
         "t3": null,
         "t4": null,
@@ -18444,7 +18489,7 @@
       "oneOnOneSlots": {
         "leadersWithSlots": null,
         "leadersAvailableToday": null,
-        "today": null,
+        "today": 555,
         "t1": null,
         "t2": null,
         "t3": null,
@@ -18470,14 +18515,14 @@
       "groupOnline": {
         "sessions": 4,
         "sessionTarget": 61,
-        "sessionAchieved": 205,
+        "sessionAchieved": 211,
         "phasingTarget": 126,
         "phasingAchieved": null
       },
       "offline": {
         "sessions": 1,
         "sessionTarget": 500,
-        "sessionAchieved": 205,
+        "sessionAchieved": 211,
         "phasingTarget": 0,
         "phasingAchieved": null
       },
@@ -18896,7 +18941,7 @@
       "groupOnline": {
         "sessions": 7,
         "sessionTarget": 314,
-        "sessionAchieved": 21,
+        "sessionAchieved": 23,
         "phasingTarget": 203,
         "phasingAchieved": null
       },
@@ -21278,7 +21323,7 @@
       "groupOnline": {
         "sessions": 4,
         "sessionTarget": 105,
-        "sessionAchieved": 1,
+        "sessionAchieved": 2,
         "phasingTarget": 22,
         "phasingAchieved": null
       },
@@ -22875,14 +22920,14 @@
       "groupOnline": {
         "sessions": 1,
         "sessionTarget": 300,
-        "sessionAchieved": 11,
+        "sessionAchieved": 13,
         "phasingTarget": 50,
         "phasingAchieved": null
       },
       "offline": {
         "sessions": 0,
         "sessionTarget": 0,
-        "sessionAchieved": 11,
+        "sessionAchieved": 13,
         "phasingTarget": 0,
         "phasingAchieved": null
       },
@@ -35432,11 +35477,11 @@
         "d1": 133,
         "d0": 133
       },
-      "totalRegistrations": 571,
+      "totalRegistrations": 610,
       "phasingDays": 10,
-      "pctVsTarget": 71.0,
-      "revenueAchieved": 767086,
-      "pctRevenueVsTarget": 84.0
+      "pctVsTarget": 76.0,
+      "revenueAchieved": 819389,
+      "pctRevenueVsTarget": 90.0
     },
     {
       "leader": "Punita Kadam",
@@ -35680,11 +35725,11 @@
         "d1": 75,
         "d0": 75
       },
-      "totalRegistrations": 149,
+      "totalRegistrations": 155,
       "phasingDays": 10,
-      "pctVsTarget": 33.0,
-      "revenueAchieved": 179396,
-      "pctRevenueVsTarget": 39.0
+      "pctVsTarget": 34.0,
+      "revenueAchieved": 186620,
+      "pctRevenueVsTarget": 41.0
     },
     {
       "leader": "Nazneen Mistry",
@@ -36052,11 +36097,11 @@
         "d1": 25,
         "d0": 25
       },
-      "totalRegistrations": 65,
+      "totalRegistrations": 67,
       "phasingDays": 10,
-      "pctVsTarget": 43.0,
-      "revenueAchieved": 106230,
-      "pctRevenueVsTarget": 51.0
+      "pctVsTarget": 45.0,
+      "revenueAchieved": 109524,
+      "pctRevenueVsTarget": 52.0
     },
     {
       "leader": "Rooppreet Caur",
@@ -36424,11 +36469,11 @@
         "d1": 33,
         "d0": 33
       },
-      "totalRegistrations": 4,
+      "totalRegistrations": 5,
       "phasingDays": 10,
-      "pctVsTarget": 2.0,
-      "revenueAchieved": 5664,
-      "pctRevenueVsTarget": 2.0
+      "pctVsTarget": 3.0,
+      "revenueAchieved": 7080,
+      "pctRevenueVsTarget": 3.0
     },
     {
       "leader": "Jyoti Soni",
@@ -37261,11 +37306,11 @@
         "d1": 45,
         "d0": 45
       },
-      "totalRegistrations": 19,
+      "totalRegistrations": 20,
       "phasingDays": 5,
       "pctVsTarget": 13.0,
-      "revenueAchieved": 19057,
-      "pctRevenueVsTarget": 15.0
+      "revenueAchieved": 20060,
+      "pctRevenueVsTarget": 16.0
     },
     {
       "leader": "Sheelaa M Bajaj",
@@ -37292,11 +37337,11 @@
         "d1": 25,
         "d0": 25
       },
-      "totalRegistrations": 1,
+      "totalRegistrations": 2,
       "phasingDays": 10,
       "pctVsTarget": 1.0,
-      "revenueAchieved": 1003,
-      "pctRevenueVsTarget": 1.0
+      "revenueAchieved": 2006,
+      "pctRevenueVsTarget": 2.0
     },
     {
       "leader": "Chaittali",
@@ -39400,11 +39445,11 @@
         "d1": 13,
         "d0": 13
       },
-      "totalRegistrations": 1,
+      "totalRegistrations": 2,
       "phasingDays": 10,
-      "pctVsTarget": 1.0,
-      "revenueAchieved": 783,
-      "pctRevenueVsTarget": 1.0
+      "pctVsTarget": 3.0,
+      "revenueAchieved": 2553,
+      "pctRevenueVsTarget": 2.0
     },
     {
       "leader": "Damini Grover",
