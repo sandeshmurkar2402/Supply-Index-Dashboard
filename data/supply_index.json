@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T23:41:24Z",
+  "lastUpdated": "2026-12-05T06:54:48Z",
   "sheetName": "Supply_Index_Dashboard",
   "days": [
     {
@@ -16322,7 +16322,7 @@
         "sessionTarget": 31,
         "sessionAchieved": 16,
         "phasingTarget": 162,
-        "phasingAchieved": 63
+        "phasingAchieved": 238
       },
       "offline": {
         "sessions": 0,
@@ -16333,7 +16333,7 @@
       },
       "oneOnOne": {
         "phasingTarget": null,
-        "phasingAchieved": 7
+        "phasingAchieved": 38
       },
       "groupLeaderPhasingTargets": [
         {
@@ -16614,7 +16614,7 @@
       "groupOnline": {
         "sessions": 6,
         "sessionTarget": 33,
-        "sessionAchieved": 9,
+        "sessionAchieved": 10,
         "phasingTarget": 237,
         "phasingAchieved": null
       },
@@ -16904,7 +16904,7 @@
       "groupOnline": {
         "sessions": 8,
         "sessionTarget": 58,
-        "sessionAchieved": 15,
+        "sessionAchieved": 17,
         "phasingTarget": 292,
         "phasingAchieved": null
       },
@@ -17157,7 +17157,7 @@
       "groupOnline": {
         "sessions": 6,
         "sessionTarget": 823,
-        "sessionAchieved": 611,
+        "sessionAchieved": 644,
         "phasingTarget": 305,
         "phasingAchieved": null
       },
@@ -17386,7 +17386,7 @@
       "groupOnline": {
         "sessions": 7,
         "sessionTarget": 481,
-        "sessionAchieved": 159,
+        "sessionAchieved": 176,
         "phasingTarget": 196,
         "phasingAchieved": null
       },
@@ -17611,7 +17611,7 @@
       "groupOnline": {
         "sessions": 8,
         "sessionTarget": 175,
-        "sessionAchieved": 70,
+        "sessionAchieved": 71,
         "phasingTarget": 154,
         "phasingAchieved": null
       },
@@ -17844,7 +17844,7 @@
       "groupOnline": {
         "sessions": 7,
         "sessionTarget": 91,
-        "sessionAchieved": 4,
+        "sessionAchieved": 5,
         "phasingTarget": 150,
         "phasingAchieved": null
       },
@@ -18290,14 +18290,14 @@
       "groupOnline": {
         "sessions": 7,
         "sessionTarget": 216,
-        "sessionAchieved": 33,
+        "sessionAchieved": 34,
         "phasingTarget": 124,
         "phasingAchieved": null
       },
       "offline": {
         "sessions": 2,
         "sessionTarget": 120,
-        "sessionAchieved": 32,
+        "sessionAchieved": 33,
         "phasingTarget": 0,
         "phasingAchieved": null
       },
@@ -18515,14 +18515,14 @@
       "groupOnline": {
         "sessions": 4,
         "sessionTarget": 61,
-        "sessionAchieved": 211,
+        "sessionAchieved": 220,
         "phasingTarget": 126,
         "phasingAchieved": null
       },
       "offline": {
         "sessions": 1,
         "sessionTarget": 500,
-        "sessionAchieved": 211,
+        "sessionAchieved": 220,
         "phasingTarget": 0,
         "phasingAchieved": null
       },
@@ -19853,14 +19853,14 @@
       "groupOnline": {
         "sessions": 6,
         "sessionTarget": 155,
-        "sessionAchieved": 8,
+        "sessionAchieved": 12,
         "phasingTarget": 133,
         "phasingAchieved": null
       },
       "offline": {
         "sessions": 1,
         "sessionTarget": 200,
-        "sessionAchieved": 8,
+        "sessionAchieved": 12,
         "phasingTarget": 0,
         "phasingAchieved": null
       },
@@ -21323,7 +21323,7 @@
       "groupOnline": {
         "sessions": 4,
         "sessionTarget": 105,
-        "sessionAchieved": 2,
+        "sessionAchieved": 3,
         "phasingTarget": 22,
         "phasingAchieved": null
       },
@@ -22920,14 +22920,14 @@
       "groupOnline": {
         "sessions": 1,
         "sessionTarget": 300,
-        "sessionAchieved": 13,
+        "sessionAchieved": 14,
         "phasingTarget": 50,
         "phasingAchieved": null
       },
       "offline": {
         "sessions": 0,
         "sessionTarget": 0,
-        "sessionAchieved": 13,
+        "sessionAchieved": 14,
         "phasingTarget": 0,
         "phasingAchieved": null
       },
@@ -35043,11 +35043,11 @@
         "d1": 0,
         "d0": 0
       },
-      "totalRegistrations": 0,
+      "totalRegistrations": 1,
       "phasingDays": null,
-      "pctVsTarget": 0.0,
-      "revenueAchieved": 0,
-      "pctRevenueVsTarget": 0.0
+      "pctVsTarget": 100.0,
+      "revenueAchieved": 943,
+      "pctRevenueVsTarget": 118.0
     },
     {
       "leader": "Ashwini Kamath",
@@ -35384,11 +35384,11 @@
         "d1": 3,
         "d0": 3
       },
-      "totalRegistrations": 1,
+      "totalRegistrations": 2,
       "phasingDays": 5,
-      "pctVsTarget": 10.0,
-      "revenueAchieved": 943,
-      "pctRevenueVsTarget": 12.0
+      "pctVsTarget": 20.0,
+      "revenueAchieved": 1886,
+      "pctRevenueVsTarget": 24.0
     },
     {
       "leader": "Manka Malik",
@@ -35446,11 +35446,11 @@
         "d1": 2,
         "d0": 2
       },
-      "totalRegistrations": 0,
+      "totalRegistrations": 1,
       "phasingDays": 5,
-      "pctVsTarget": 0.0,
-      "revenueAchieved": 0,
-      "pctRevenueVsTarget": 0.0
+      "pctVsTarget": 13.0,
+      "revenueAchieved": 943,
+      "pctRevenueVsTarget": 15.0
     },
     {
       "leader": "Kavyal Sedanni",
@@ -35477,11 +35477,11 @@
         "d1": 133,
         "d0": 133
       },
-      "totalRegistrations": 610,
+      "totalRegistrations": 643,
       "phasingDays": 10,
-      "pctVsTarget": 76.0,
-      "revenueAchieved": 819389,
-      "pctRevenueVsTarget": 90.0
+      "pctVsTarget": 80.0,
+      "revenueAchieved": 863774,
+      "pctRevenueVsTarget": 95.0
     },
     {
       "leader": "Punita Kadam",
@@ -35725,11 +35725,11 @@
         "d1": 75,
         "d0": 75
       },
-      "totalRegistrations": 155,
+      "totalRegistrations": 172,
       "phasingDays": 10,
-      "pctVsTarget": 34.0,
-      "revenueAchieved": 186620,
-      "pctRevenueVsTarget": 41.0
+      "pctVsTarget": 38.0,
+      "revenueAchieved": 207088,
+      "pctRevenueVsTarget": 45.0
     },
     {
       "leader": "Nazneen Mistry",
@@ -36097,11 +36097,11 @@
         "d1": 25,
         "d0": 25
       },
-      "totalRegistrations": 67,
+      "totalRegistrations": 68,
       "phasingDays": 10,
       "pctVsTarget": 45.0,
-      "revenueAchieved": 109524,
-      "pctRevenueVsTarget": 52.0
+      "revenueAchieved": 111171,
+      "pctRevenueVsTarget": 53.0
     },
     {
       "leader": "Rooppreet Caur",
@@ -36283,11 +36283,11 @@
         "d1": 6,
         "d0": 10
       },
-      "totalRegistrations": 2,
+      "totalRegistrations": 3,
       "phasingDays": 3,
-      "pctVsTarget": 7.0,
-      "revenueAchieved": 1886,
-      "pctRevenueVsTarget": 8.0
+      "pctVsTarget": 10.0,
+      "revenueAchieved": 2829,
+      "pctRevenueVsTarget": 12.0
     },
     {
       "leader": "Sushree Sangeeta",
@@ -36624,11 +36624,11 @@
         "d1": 0,
         "d0": 0
       },
-      "totalRegistrations": 32,
+      "totalRegistrations": 33,
       "phasingDays": 6,
-      "pctVsTarget": 46.0,
-      "revenueAchieved": 393723,
-      "pctRevenueVsTarget": 56.0
+      "pctVsTarget": 47.0,
+      "revenueAchieved": 405654,
+      "pctRevenueVsTarget": 57.0
     },
     {
       "leader": "Dimple Desai",
@@ -36852,8 +36852,8 @@
       "target": 500,
       "price": 2499,
       "revenueTarget": 1249500,
-      "courseInstanceId": "7344",
-      "courseId": "1838",
+      "courseInstanceId": "7365",
+      "courseId": "1845",
       "date": "2026-12-13",
       "time": "17:00",
       "campaign": "OFFLINE",
@@ -36872,11 +36872,11 @@
         "d1": 0,
         "d0": 0
       },
-      "totalRegistrations": 8,
+      "totalRegistrations": 212,
       "phasingDays": 6,
-      "pctVsTarget": 2.0,
-      "revenueAchieved": 31372,
-      "pctRevenueVsTarget": 3.0
+      "pctVsTarget": 42.0,
+      "revenueAchieved": 1242393,
+      "pctRevenueVsTarget": 99.0
     },
     {
       "leader": "Parul Khanna",
@@ -37937,8 +37937,8 @@
       "target": 25,
       "price": 850,
       "revenueTarget": 21250,
-      "courseInstanceId": "",
-      "courseId": "",
+      "courseInstanceId": "10518",
+      "courseId": "1693",
       "date": "2026-12-18",
       "time": "21:00",
       "campaign": "Biz Boost",
@@ -37957,10 +37957,10 @@
         "d1": 5,
         "d0": 8
       },
-      "totalRegistrations": null,
+      "totalRegistrations": 0,
       "phasingDays": 3,
       "pctVsTarget": 0.0,
-      "revenueAchieved": null,
+      "revenueAchieved": 0,
       "pctRevenueVsTarget": 0.0
     },
     {
@@ -38154,8 +38154,8 @@
       "target": 125,
       "price": 850,
       "revenueTarget": 106250,
-      "courseInstanceId": "",
-      "courseId": "",
+      "courseInstanceId": "10553",
+      "courseId": "2079",
       "date": "2026-12-19",
       "time": "11:00",
       "campaign": "Hindi",
@@ -38174,10 +38174,10 @@
         "d1": 31,
         "d0": 25
       },
-      "totalRegistrations": null,
+      "totalRegistrations": 0,
       "phasingDays": 6,
       "pctVsTarget": 0.0,
-      "revenueAchieved": null,
+      "revenueAchieved": 0,
       "pctRevenueVsTarget": 0.0
     },
     {
@@ -38619,8 +38619,8 @@
       "target": 125,
       "price": 850,
       "revenueTarget": 106250,
-      "courseInstanceId": "",
-      "courseId": "",
+      "courseInstanceId": "10556",
+      "courseId": "2082",
       "date": "2026-12-22",
       "time": "20:00",
       "campaign": "Hindi",
@@ -38639,10 +38639,10 @@
         "d1": 38,
         "d0": 38
       },
-      "totalRegistrations": null,
+      "totalRegistrations": 0,
       "phasingDays": 5,
       "pctVsTarget": 0.0,
-      "revenueAchieved": null,
+      "revenueAchieved": 0,
       "pctRevenueVsTarget": 0.0
     },
     {
@@ -38743,8 +38743,8 @@
       "target": 10,
       "price": 799,
       "revenueTarget": 7990,
-      "courseInstanceId": "",
-      "courseId": "",
+      "courseInstanceId": "10555",
+      "courseId": "2081",
       "date": "2026-12-23",
       "time": "21:00",
       "campaign": "ROL Boost",
@@ -38763,10 +38763,10 @@
         "d1": 2,
         "d0": 3
       },
-      "totalRegistrations": null,
+      "totalRegistrations": 0,
       "phasingDays": 3,
       "pctVsTarget": 0.0,
-      "revenueAchieved": null,
+      "revenueAchieved": 0,
       "pctRevenueVsTarget": 0.0
     },
     {
@@ -39363,8 +39363,8 @@
       "target": 10,
       "price": 799,
       "revenueTarget": 7990,
-      "courseInstanceId": "",
-      "courseId": "",
+      "courseInstanceId": "10554",
+      "courseId": "2080",
       "date": "2026-12-29",
       "time": "16:00",
       "campaign": "ROL Boost",
@@ -39383,10 +39383,10 @@
         "d1": 2,
         "d0": 3
       },
-      "totalRegistrations": null,
+      "totalRegistrations": 0,
       "phasingDays": 3,
       "pctVsTarget": 0.0,
-      "revenueAchieved": null,
+      "revenueAchieved": 0,
       "pctRevenueVsTarget": 0.0
     },
     {
@@ -39445,11 +39445,11 @@
         "d1": 13,
         "d0": 13
       },
-      "totalRegistrations": 2,
+      "totalRegistrations": 3,
       "phasingDays": 10,
-      "pctVsTarget": 3.0,
-      "revenueAchieved": 2553,
-      "pctRevenueVsTarget": 2.0
+      "pctVsTarget": 4.0,
+      "revenueAchieved": 4323,
+      "pctRevenueVsTarget": 4.0
     },
     {
       "leader": "Damini Grover",
