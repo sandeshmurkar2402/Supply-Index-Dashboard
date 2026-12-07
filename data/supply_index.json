@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T21:41:00Z",
+  "lastUpdated": "2026-12-07T03:08:45Z",
   "sheetName": "Supply_Index_Dashboard",
   "days": [
     {
@@ -17171,8 +17171,8 @@
           "slots": 67
         }
       ],
-      "slotsFilledToday": 1,
-      "pctSlotsFilledToday": 0.05,
+      "slotsFilledToday": 40,
+      "pctSlotsFilledToday": 1.87,
       "pageViews": {
         "total1on1": null,
         "slotsAvailable": null,
@@ -17186,7 +17186,7 @@
       "groupOnline": {
         "sessions": 6,
         "sessionTarget": 823,
-        "sessionAchieved": 886,
+        "sessionAchieved": 890,
         "phasingTarget": 305,
         "phasingAchieved": null
       },
@@ -17387,19 +17387,56 @@
       ],
       "groupMissedTargets": [],
       "oneOnOneSlots": {
-        "leadersWithSlots": null,
-        "leadersAvailableToday": null,
-        "today": 1791,
-        "t1": 1745,
-        "t2": 1700,
-        "t3": 1512,
-        "t4": 1234,
-        "t5": 650,
-        "t6": 457,
-        "t7": null
+        "leadersWithSlots": 65,
+        "leadersAvailableToday": 53,
+        "today": 2930,
+        "t1": 1821,
+        "t2": 1883,
+        "t3": 1704,
+        "t4": 1408,
+        "t5": 745,
+        "t6": 547,
+        "t7": 720
       },
       "categoryBreakdown": [],
-      "topLeaderSlots": [],
+      "topLeaderSlots": [
+        {
+          "name": "Abhaya Balaji",
+          "slots": 107
+        },
+        {
+          "name": "Geetika G Mahajan",
+          "slots": 34
+        },
+        {
+          "name": "Kajal Lunkad",
+          "slots": 10
+        },
+        {
+          "name": "Moneka Ingley",
+          "slots": 39
+        },
+        {
+          "name": "Poonam Dhandania",
+          "slots": 30
+        },
+        {
+          "name": "Priyanka Agarwal",
+          "slots": 102
+        },
+        {
+          "name": "Roshni Malek",
+          "slots": 73
+        },
+        {
+          "name": "Shwetha Gururaj",
+          "slots": 42
+        },
+        {
+          "name": "Tamanna Gulati",
+          "slots": 66
+        }
+      ],
       "slotsFilledToday": null,
       "pctSlotsFilledToday": null,
       "pageViews": {
@@ -17415,7 +17452,7 @@
       "groupOnline": {
         "sessions": 7,
         "sessionTarget": 481,
-        "sessionAchieved": 234,
+        "sessionAchieved": 235,
         "phasingTarget": 196,
         "phasingAchieved": null
       },
@@ -17614,13 +17651,13 @@
       "oneOnOneSlots": {
         "leadersWithSlots": null,
         "leadersAvailableToday": null,
-        "today": 1745,
-        "t1": 1700,
-        "t2": 1512,
-        "t3": 1234,
-        "t4": 650,
-        "t5": 457,
-        "t6": null,
+        "today": 1821,
+        "t1": 1883,
+        "t2": 1704,
+        "t3": 1408,
+        "t4": 745,
+        "t5": 547,
+        "t6": 720,
         "t7": null
       },
       "categoryBreakdown": [],
@@ -17640,7 +17677,7 @@
       "groupOnline": {
         "sessions": 8,
         "sessionTarget": 175,
-        "sessionAchieved": 85,
+        "sessionAchieved": 86,
         "phasingTarget": 154,
         "phasingAchieved": null
       },
@@ -17847,12 +17884,12 @@
       "oneOnOneSlots": {
         "leadersWithSlots": null,
         "leadersAvailableToday": null,
-        "today": 1700,
-        "t1": 1512,
-        "t2": 1234,
-        "t3": 650,
-        "t4": 457,
-        "t5": null,
+        "today": 1883,
+        "t1": 1704,
+        "t2": 1408,
+        "t3": 745,
+        "t4": 547,
+        "t5": 720,
         "t6": null,
         "t7": null
       },
@@ -18080,11 +18117,11 @@
       "oneOnOneSlots": {
         "leadersWithSlots": null,
         "leadersAvailableToday": null,
-        "today": 1512,
-        "t1": 1234,
-        "t2": 650,
-        "t3": 457,
-        "t4": null,
+        "today": 1704,
+        "t1": 1408,
+        "t2": 745,
+        "t3": 547,
+        "t4": 720,
         "t5": null,
         "t6": null,
         "t7": null
@@ -18293,10 +18330,10 @@
       "oneOnOneSlots": {
         "leadersWithSlots": null,
         "leadersAvailableToday": null,
-        "today": 1234,
-        "t1": 650,
-        "t2": 457,
-        "t3": null,
+        "today": 1408,
+        "t1": 745,
+        "t2": 547,
+        "t3": 720,
         "t4": null,
         "t5": null,
         "t6": null,
@@ -18518,9 +18555,9 @@
       "oneOnOneSlots": {
         "leadersWithSlots": null,
         "leadersAvailableToday": null,
-        "today": 650,
-        "t1": 457,
-        "t2": null,
+        "today": 745,
+        "t1": 547,
+        "t2": 720,
         "t3": null,
         "t4": null,
         "t5": null,
@@ -18715,8 +18752,8 @@
       "oneOnOneSlots": {
         "leadersWithSlots": null,
         "leadersAvailableToday": null,
-        "today": 457,
-        "t1": null,
+        "today": 547,
+        "t1": 720,
         "t2": null,
         "t3": null,
         "t4": null,
@@ -18944,7 +18981,7 @@
       "oneOnOneSlots": {
         "leadersWithSlots": null,
         "leadersAvailableToday": null,
-        "today": null,
+        "today": 720,
         "t1": null,
         "t2": null,
         "t3": null,
@@ -35506,11 +35543,11 @@
         "d1": 133,
         "d0": 133
       },
-      "totalRegistrations": 875,
+      "totalRegistrations": 879,
       "phasingDays": 10,
-      "pctVsTarget": 109.0,
-      "revenueAchieved": 1175663,
-      "pctRevenueVsTarget": 129.0
+      "pctVsTarget": 110.0,
+      "revenueAchieved": 1181043,
+      "pctRevenueVsTarget": 130.0
     },
     {
       "leader": "Punita Kadam",
@@ -35723,11 +35760,11 @@
         "d1": 3,
         "d0": 3
       },
-      "totalRegistrations": 1,
+      "totalRegistrations": 2,
       "phasingDays": 5,
-      "pctVsTarget": 10.0,
-      "revenueAchieved": 1003,
-      "pctRevenueVsTarget": 12.0
+      "pctVsTarget": 20.0,
+      "revenueAchieved": 2006,
+      "pctRevenueVsTarget": 24.0
     },
     {
       "leader": "Avrril Quadros",
@@ -36126,11 +36163,11 @@
         "d1": 25,
         "d0": 25
       },
-      "totalRegistrations": 81,
+      "totalRegistrations": 82,
       "phasingDays": 10,
-      "pctVsTarget": 54.0,
-      "revenueAchieved": 132642,
-      "pctRevenueVsTarget": 63.0
+      "pctVsTarget": 55.0,
+      "revenueAchieved": 134290,
+      "pctRevenueVsTarget": 64.0
     },
     {
       "leader": "Rooppreet Caur",
