@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T22:08:21Z",
+  "lastUpdated": "2026-12-15T16:32:22Z",
   "sheetName": "Supply_Index_Dashboard",
   "days": [
     {
@@ -4973,8 +4973,8 @@
       "slotsFilledToday": 13,
       "pctSlotsFilledToday": 0.53,
       "pageViews": {
-        "total1on1": 2817,
-        "slotsAvailable": 2014,
+        "total1on1": 2816,
+        "slotsAvailable": 2013,
         "pctSlotsAvailable": 71.0
       }
     },
@@ -5162,7 +5162,7 @@
       "slotsFilledToday": 24,
       "pctSlotsFilledToday": 1.19,
       "pageViews": {
-        "total1on1": 3476,
+        "total1on1": 3475,
         "slotsAvailable": 2374,
         "pctSlotsAvailable": 68.0
       }
@@ -15164,10 +15164,6 @@
           "value": 2
         },
         {
-          "name": "Swapnil Gawde",
-          "value": 2
-        },
-        {
           "name": "Supriya Chhabra",
           "value": 2
         },
@@ -15300,8 +15296,8 @@
       "slotsFilledToday": 24,
       "pctSlotsFilledToday": 0.93,
       "pageViews": {
-        "total1on1": 1541,
-        "slotsAvailable": 1380,
+        "total1on1": 1540,
+        "slotsAvailable": 1379,
         "pctSlotsAvailable": 90.0
       }
     },
@@ -15374,10 +15370,6 @@
         },
         {
           "name": "Lovish Kandoi",
-          "value": 2
-        },
-        {
-          "name": "Swapnil Gawde",
           "value": 2
         },
         {
@@ -15594,10 +15586,6 @@
           "value": 2
         },
         {
-          "name": "Swapnil Gawde",
-          "value": 2
-        },
-        {
           "name": "Neha Ranglani",
           "value": 2
         },
@@ -15714,8 +15702,8 @@
       "slotsFilledToday": 34,
       "pctSlotsFilledToday": 2.07,
       "pageViews": {
-        "total1on1": 1168,
-        "slotsAvailable": 885,
+        "total1on1": 1169,
+        "slotsAvailable": 886,
         "pctSlotsAvailable": 76.0
       }
     },
@@ -15728,7 +15716,7 @@
         "sessionTarget": 52,
         "sessionAchieved": 18,
         "phasingTarget": 201,
-        "phasingAchieved": 35
+        "phasingAchieved": 176
       },
       "offline": {
         "sessions": 0,
@@ -15739,7 +15727,7 @@
       },
       "oneOnOne": {
         "phasingTarget": null,
-        "phasingAchieved": 6
+        "phasingAchieved": 43
       },
       "groupLeaderPhasingTargets": [
         {
@@ -15780,10 +15768,6 @@
         },
         {
           "name": "Avani & QvItta",
-          "value": 4
-        },
-        {
-          "name": "Swapnil Gawde",
           "value": 4
         },
         {
@@ -15948,12 +15932,12 @@
       },
       "categoryBreakdown": [],
       "topLeaderSlots": [],
-      "slotsFilledToday": 2,
-      "pctSlotsFilledToday": 0.07,
+      "slotsFilledToday": 24,
+      "pctSlotsFilledToday": 0.83,
       "pageViews": {
-        "total1on1": 114,
-        "slotsAvailable": 89,
-        "pctSlotsAvailable": 78.0
+        "total1on1": 1144,
+        "slotsAvailable": 837,
+        "pctSlotsAvailable": 73.0
       }
     },
     {
@@ -15963,8 +15947,8 @@
       "groupOnline": {
         "sessions": 7,
         "sessionTarget": 314,
-        "sessionAchieved": 210,
-        "phasingTarget": 221,
+        "sessionAchieved": 251,
+        "phasingTarget": 206,
         "phasingAchieved": null
       },
       "offline": {
@@ -16016,15 +16000,7 @@
           "value": 8
         },
         {
-          "name": "Dr. Rashmi N Muthalkar",
-          "value": 8
-        },
-        {
           "name": "Kajal Thakkar",
-          "value": 4
-        },
-        {
-          "name": "Swapnil Gawde",
           "value": 4
         },
         {
@@ -16176,16 +16152,16 @@
       ],
       "groupMissedTargets": [],
       "oneOnOneSlots": {
-        "leadersWithSlots": null,
-        "leadersAvailableToday": null,
-        "today": 2244,
-        "t1": 2031,
-        "t2": 1912,
-        "t3": 1647,
-        "t4": 1407,
-        "t5": 1096,
-        "t6": 762,
-        "t7": null
+        "leadersWithSlots": 62,
+        "leadersAvailableToday": 54,
+        "today": 3213,
+        "t1": 2262,
+        "t2": 2191,
+        "t3": 1870,
+        "t4": 1639,
+        "t5": 1297,
+        "t6": 878,
+        "t7": 1090
       },
       "categoryBreakdown": [],
       "topLeaderSlots": [],
@@ -16204,8 +16180,8 @@
       "groupOnline": {
         "sessions": 6,
         "sessionTarget": 178,
-        "sessionAchieved": 268,
-        "phasingTarget": 195,
+        "sessionAchieved": 285,
+        "phasingTarget": 178,
         "phasingAchieved": null
       },
       "offline": {
@@ -16247,14 +16223,6 @@
         {
           "name": "Sheelaa M Bajaj",
           "value": 8
-        },
-        {
-          "name": "Dr. Rashmi N Muthalkar",
-          "value": 8
-        },
-        {
-          "name": "Swapnil Gawde",
-          "value": 5
         },
         {
           "name": "Nattasha Kapoor",
@@ -16407,13 +16375,13 @@
       "oneOnOneSlots": {
         "leadersWithSlots": null,
         "leadersAvailableToday": null,
-        "today": 2031,
-        "t1": 1912,
-        "t2": 1647,
-        "t3": 1407,
-        "t4": 1096,
-        "t5": 762,
-        "t6": null,
+        "today": 2262,
+        "t1": 2191,
+        "t2": 1870,
+        "t3": 1639,
+        "t4": 1297,
+        "t5": 878,
+        "t6": 1090,
         "t7": null
       },
       "categoryBreakdown": [],
@@ -16431,10 +16399,10 @@
       "dayName": "Thursday",
       "month": "Dec-26",
       "groupOnline": {
-        "sessions": 6,
-        "sessionTarget": 115,
-        "sessionAchieved": 40,
-        "phasingTarget": 193,
+        "sessions": 5,
+        "sessionTarget": 90,
+        "sessionAchieved": 56,
+        "phasingTarget": 179,
         "phasingAchieved": null
       },
       "offline": {
@@ -16474,15 +16442,7 @@
           "value": 9
         },
         {
-          "name": "Swapnil Gawde",
-          "value": 9
-        },
-        {
           "name": "Sheelaa M Bajaj",
-          "value": 8
-        },
-        {
-          "name": "Dr. Rashmi N Muthalkar",
           "value": 8
         },
         {
@@ -16630,22 +16590,18 @@
         {
           "name": "Seemaa Dhingra",
           "value": 10
-        },
-        {
-          "name": "Swapnil Gawde",
-          "value": 25
         }
       ],
       "groupMissedTargets": [],
       "oneOnOneSlots": {
         "leadersWithSlots": null,
         "leadersAvailableToday": null,
-        "today": 1912,
-        "t1": 1647,
-        "t2": 1407,
-        "t3": 1096,
-        "t4": 762,
-        "t5": null,
+        "today": 2191,
+        "t1": 1870,
+        "t2": 1639,
+        "t3": 1297,
+        "t4": 878,
+        "t5": 1090,
         "t6": null,
         "t7": null
       },
@@ -16667,7 +16623,7 @@
         "sessions": 8,
         "sessionTarget": 176,
         "sessionAchieved": 23,
-        "phasingTarget": 188,
+        "phasingTarget": 181,
         "phasingAchieved": null
       },
       "offline": {
@@ -16715,10 +16671,6 @@
           "value": 8
         },
         {
-          "name": "Dr. Rashmi N Muthalkar",
-          "value": 8
-        },
-        {
           "name": "Nithya Ji",
           "value": 4
         },
@@ -16832,6 +16784,10 @@
         },
         {
           "name": "Shilpa Goel",
+          "value": 1
+        },
+        {
+          "name": "Peyush Bhatia",
           "value": 1
         }
       ],
@@ -16873,11 +16829,11 @@
       "oneOnOneSlots": {
         "leadersWithSlots": null,
         "leadersAvailableToday": null,
-        "today": 1647,
-        "t1": 1407,
-        "t2": 1096,
-        "t3": 762,
-        "t4": null,
+        "today": 1870,
+        "t1": 1639,
+        "t2": 1297,
+        "t3": 878,
+        "t4": 1090,
         "t5": null,
         "t6": null,
         "t7": null
@@ -16899,14 +16855,14 @@
       "groupOnline": {
         "sessions": 6,
         "sessionTarget": 155,
-        "sessionAchieved": 57,
-        "phasingTarget": 158,
+        "sessionAchieved": 60,
+        "phasingTarget": 152,
         "phasingAchieved": null
       },
       "offline": {
         "sessions": 1,
         "sessionTarget": 200,
-        "sessionAchieved": 55,
+        "sessionAchieved": 58,
         "phasingTarget": 0,
         "phasingAchieved": null
       },
@@ -16937,10 +16893,6 @@
         },
         {
           "name": "Sheelaa M Bajaj",
-          "value": 8
-        },
-        {
-          "name": "Dr. Rashmi N Muthalkar",
           "value": 8
         },
         {
@@ -17004,6 +16956,10 @@
           "value": 1
         },
         {
+          "name": "Krishna Pad Das",
+          "value": 1
+        },
+        {
           "name": "Rooppreet Caur",
           "value": 1
         },
@@ -17041,6 +16997,10 @@
         },
         {
           "name": "Shilpa Goel",
+          "value": 1
+        },
+        {
+          "name": "Peyush Bhatia",
           "value": 1
         },
         {
@@ -17082,10 +17042,10 @@
       "oneOnOneSlots": {
         "leadersWithSlots": null,
         "leadersAvailableToday": null,
-        "today": 1407,
-        "t1": 1096,
-        "t2": 762,
-        "t3": null,
+        "today": 1639,
+        "t1": 1297,
+        "t2": 878,
+        "t3": 1090,
         "t4": null,
         "t5": null,
         "t6": null,
@@ -17109,7 +17069,7 @@
         "sessions": 5,
         "sessionTarget": 156,
         "sessionAchieved": 4,
-        "phasingTarget": 148,
+        "phasingTarget": 136,
         "phasingAchieved": null
       },
       "offline": {
@@ -17143,14 +17103,6 @@
         {
           "name": "Sheelaa M Bajaj",
           "value": 8
-        },
-        {
-          "name": "Dr. Rashmi N Muthalkar",
-          "value": 8
-        },
-        {
-          "name": "Sheelaa M Bajaj",
-          "value": 6
         },
         {
           "name": "Sonika Vickraman",
@@ -17209,6 +17161,10 @@
           "value": 2
         },
         {
+          "name": "Krishna Pad Das",
+          "value": 1
+        },
+        {
           "name": "Jyoti Soni",
           "value": 1
         },
@@ -17238,6 +17194,10 @@
         },
         {
           "name": "Shilpa Goel",
+          "value": 1
+        },
+        {
+          "name": "Peyush Bhatia",
           "value": 1
         },
         {
@@ -17275,9 +17235,9 @@
       "oneOnOneSlots": {
         "leadersWithSlots": null,
         "leadersAvailableToday": null,
-        "today": 1096,
-        "t1": 762,
-        "t2": null,
+        "today": 1297,
+        "t1": 878,
+        "t2": 1090,
         "t3": null,
         "t4": null,
         "t5": null,
@@ -17302,7 +17262,7 @@
         "sessions": 7,
         "sessionTarget": 52,
         "sessionAchieved": 2,
-        "phasingTarget": 201,
+        "phasingTarget": 191,
         "phasingAchieved": null
       },
       "offline": {
@@ -17332,14 +17292,6 @@
         {
           "name": "Dr. Sweta Adatia",
           "value": 11
-        },
-        {
-          "name": "Dr. Rashmi N Muthalkar",
-          "value": 8
-        },
-        {
-          "name": "Sheelaa M Bajaj",
-          "value": 6
         },
         {
           "name": "Akanksha Walia",
@@ -17378,6 +17330,10 @@
           "value": 2
         },
         {
+          "name": "Krishna Pad Das",
+          "value": 2
+        },
+        {
           "name": "Jyoti Soni",
           "value": 2
         },
@@ -17411,6 +17367,10 @@
         },
         {
           "name": "Nazneen Mistry",
+          "value": 1
+        },
+        {
+          "name": "Peyush Bhatia",
           "value": 1
         },
         {
@@ -17472,8 +17432,8 @@
       "oneOnOneSlots": {
         "leadersWithSlots": null,
         "leadersAvailableToday": null,
-        "today": 762,
-        "t1": null,
+        "today": 878,
+        "t1": 1090,
         "t2": null,
         "t3": null,
         "t4": null,
@@ -17496,10 +17456,10 @@
       "dayName": "Tuesday",
       "month": "Dec-26",
       "groupOnline": {
-        "sessions": 4,
-        "sessionTarget": 146,
-        "sessionAchieved": 1,
-        "phasingTarget": 201,
+        "sessions": 5,
+        "sessionTarget": 147,
+        "sessionAchieved": 2,
+        "phasingTarget": 183,
         "phasingAchieved": null
       },
       "offline": {
@@ -17527,16 +17487,8 @@
           "value": 17
         },
         {
-          "name": "Dr. Rashmi N Muthalkar",
-          "value": 17
-        },
-        {
           "name": "Dr. Sweta Adatia",
           "value": 11
-        },
-        {
-          "name": "Sheelaa M Bajaj",
-          "value": 6
         },
         {
           "name": "Akanksha Walia",
@@ -17552,6 +17504,10 @@
         },
         {
           "name": "Premmayi Gurumaa",
+          "value": 3
+        },
+        {
+          "name": "Krishna Pad Das",
           "value": 3
         },
         {
@@ -17615,6 +17571,10 @@
           "value": 1
         },
         {
+          "name": "Peyush Bhatia",
+          "value": 1
+        },
+        {
           "name": "Shilpa Goel",
           "value": 1
         },
@@ -17647,13 +17607,17 @@
         {
           "name": "Shilpa Goel",
           "value": 1
+        },
+        {
+          "name": "Peyush Bhatia",
+          "value": 1
         }
       ],
       "groupMissedTargets": [],
       "oneOnOneSlots": {
         "leadersWithSlots": null,
         "leadersAvailableToday": null,
-        "today": null,
+        "today": 1090,
         "t1": null,
         "t2": null,
         "t3": null,
@@ -17677,10 +17641,10 @@
       "dayName": "Wednesday",
       "month": "Dec-26",
       "groupOnline": {
-        "sessions": 5,
-        "sessionTarget": 635,
-        "sessionAchieved": 44,
-        "phasingTarget": 162,
+        "sessions": 6,
+        "sessionTarget": 645,
+        "sessionAchieved": 49,
+        "phasingTarget": 143,
         "phasingAchieved": null
       },
       "offline": {
@@ -17704,16 +17668,8 @@
           "value": 17
         },
         {
-          "name": "Dr. Rashmi N Muthalkar",
-          "value": 17
-        },
-        {
           "name": "Dr. Sweta Adatia",
           "value": 11
-        },
-        {
-          "name": "Sheelaa M Bajaj",
-          "value": 6
         },
         {
           "name": "Nithya Ji",
@@ -17729,6 +17685,10 @@
         },
         {
           "name": "Akanksha Walia",
+          "value": 3
+        },
+        {
+          "name": "Krishna Pad Das",
           "value": 3
         },
         {
@@ -17788,10 +17748,6 @@
           "value": 1
         },
         {
-          "name": "Sushree Sangeeta",
-          "value": 1
-        },
-        {
           "name": "Dr. Devanshi",
           "value": 1
         },
@@ -17824,6 +17780,10 @@
         {
           "name": "Sheelaa M Bajaj",
           "value": 100
+        },
+        {
+          "name": "Krishna Pad Das",
+          "value": 10
         }
       ],
       "groupMissedTargets": [],
@@ -17854,10 +17814,10 @@
       "dayName": "Thursday",
       "month": "Dec-26",
       "groupOnline": {
-        "sessions": 4,
-        "sessionTarget": 121,
+        "sessions": 3,
+        "sessionTarget": 21,
         "sessionAchieved": 1,
-        "phasingTarget": 85,
+        "phasingTarget": 63,
         "phasingAchieved": null
       },
       "offline": {
@@ -17877,16 +17837,8 @@
           "value": 25
         },
         {
-          "name": "Dr. Rashmi N Muthalkar",
-          "value": 17
-        },
-        {
           "name": "Swapnil Gawde",
           "value": 8
-        },
-        {
-          "name": "Sheelaa M Bajaj",
-          "value": 6
         },
         {
           "name": "Aditi Grover",
@@ -17953,18 +17905,6 @@
           "value": 1
         },
         {
-          "name": "Sushree Sangeeta",
-          "value": 1
-        },
-        {
-          "name": "Seemaa Dhingra",
-          "value": 1
-        },
-        {
-          "name": "Jyotismita Das",
-          "value": 1
-        },
-        {
           "name": "Dr. Devanshi",
           "value": 1
         },
@@ -17985,10 +17925,6 @@
         {
           "name": "Jyoti Soni",
           "value": 10
-        },
-        {
-          "name": "Dr. Rashmi N Muthalkar",
-          "value": 100
         },
         {
           "name": "Siddhi Shah",
@@ -18026,7 +17962,7 @@
         "sessions": 4,
         "sessionTarget": 31,
         "sessionAchieved": 0,
-        "phasingTarget": 76,
+        "phasingTarget": 70,
         "phasingAchieved": null
       },
       "offline": {
@@ -18052,10 +17988,6 @@
         {
           "name": "Swapnil Gawde",
           "value": 8
-        },
-        {
-          "name": "Sheelaa M Bajaj",
-          "value": 6
         },
         {
           "name": "Rashi Gaur",
@@ -18114,31 +18046,11 @@
           "value": 2
         },
         {
-          "name": "Sushree Sangeeta",
-          "value": 1
-        },
-        {
-          "name": "Seemaa Dhingra",
-          "value": 1
-        },
-        {
-          "name": "Jyotismita Das",
-          "value": 1
-        },
-        {
-          "name": "Sujata Dutta",
-          "value": 1
-        },
-        {
           "name": "Setu Gokani",
           "value": 1
         },
         {
           "name": "Vanita Keswani",
-          "value": 1
-        },
-        {
-          "name": "Nishi Shah",
           "value": 1
         }
       ],
@@ -18190,8 +18102,8 @@
       "groupOnline": {
         "sessions": 6,
         "sessionTarget": 191,
-        "sessionAchieved": 15,
-        "phasingTarget": 101,
+        "sessionAchieved": 18,
+        "phasingTarget": 94,
         "phasingAchieved": null
       },
       "offline": {
@@ -18217,10 +18129,6 @@
         {
           "name": "Nithya Ji",
           "value": 9
-        },
-        {
-          "name": "Sheelaa M Bajaj",
-          "value": 6
         },
         {
           "name": "Ambika Ganesh",
@@ -18275,31 +18183,7 @@
           "value": 2
         },
         {
-          "name": "Sushree Sangeeta",
-          "value": 2
-        },
-        {
-          "name": "Krupa Shah",
-          "value": 1
-        },
-        {
-          "name": "Sujata Dutta",
-          "value": 1
-        },
-        {
-          "name": "Seemaa Dhingra",
-          "value": 1
-        },
-        {
-          "name": "Jyotismita Das",
-          "value": 1
-        },
-        {
           "name": "Vanita Keswani",
-          "value": 1
-        },
-        {
-          "name": "Nishi Shah",
           "value": 1
         }
       ],
@@ -18360,7 +18244,7 @@
         "sessions": 4,
         "sessionTarget": 120,
         "sessionAchieved": 3,
-        "phasingTarget": 74,
+        "phasingTarget": 56,
         "phasingAchieved": null
       },
       "offline": {
@@ -18378,10 +18262,6 @@
         {
           "name": "Swapnil Gawde",
           "value": 15
-        },
-        {
-          "name": "Sheelaa M Bajaj",
-          "value": 13
         },
         {
           "name": "Nithya Ji",
@@ -18424,27 +18304,7 @@
           "value": 2
         },
         {
-          "name": "Sujata Dutta",
-          "value": 2
-        },
-        {
-          "name": "Sushree Sangeeta",
-          "value": 2
-        },
-        {
-          "name": "Seemaa Dhingra",
-          "value": 2
-        },
-        {
-          "name": "Jyotismita Das",
-          "value": 2
-        },
-        {
-          "name": "Krupa Shah",
-          "value": 1
-        },
-        {
-          "name": "Nishi Shah",
+          "name": "Pranjal Katoch",
           "value": 1
         }
       ],
@@ -18496,8 +18356,8 @@
       "groupOnline": {
         "sessions": 5,
         "sessionTarget": 65,
-        "sessionAchieved": 12,
-        "phasingTarget": 55,
+        "sessionAchieved": 13,
+        "phasingTarget": 28,
         "phasingAchieved": null
       },
       "offline": {
@@ -18512,10 +18372,6 @@
         "phasingAchieved": null
       },
       "groupLeaderPhasingTargets": [
-        {
-          "name": "Sheelaa M Bajaj",
-          "value": 13
-        },
         {
           "name": "Vidhi Agarwal",
           "value": 9
@@ -18545,27 +18401,7 @@
           "value": 3
         },
         {
-          "name": "Sujata Dutta",
-          "value": 3
-        },
-        {
-          "name": "Sushree Sangeeta",
-          "value": 2
-        },
-        {
-          "name": "Krupa Shah",
-          "value": 2
-        },
-        {
-          "name": "Seemaa Dhingra",
-          "value": 2
-        },
-        {
-          "name": "Jyotismita Das",
-          "value": 2
-        },
-        {
-          "name": "Nishi Shah",
+          "name": "Pranjal Katoch",
           "value": 1
         },
         {
@@ -18627,10 +18463,10 @@
       "dayName": "Tuesday",
       "month": "Dec-26",
       "groupOnline": {
-        "sessions": 4,
-        "sessionTarget": 105,
-        "sessionAchieved": 4,
-        "phasingTarget": 61,
+        "sessions": 2,
+        "sessionTarget": 20,
+        "sessionAchieved": 5,
+        "phasingTarget": 31,
         "phasingAchieved": null
       },
       "offline": {
@@ -18650,14 +18486,6 @@
           "value": 25
         },
         {
-          "name": "Sheelaa M Bajaj",
-          "value": 13
-        },
-        {
-          "name": "Sushree Sangeeta",
-          "value": 4
-        },
-        {
           "name": "Manka Malik",
           "value": 3
         },
@@ -18666,27 +18494,11 @@
           "value": 3
         },
         {
-          "name": "Krupa Shah",
-          "value": 3
-        },
-        {
-          "name": "Sujata Dutta",
-          "value": 3
-        },
-        {
-          "name": "Seemaa Dhingra",
-          "value": 2
-        },
-        {
-          "name": "Jyotismita Das",
-          "value": 2
-        },
-        {
           "name": "Divyaa",
           "value": 1
         },
         {
-          "name": "Nishi Shah",
+          "name": "Pranjal Katoch",
           "value": 1
         },
         {
@@ -18704,7 +18516,7 @@
       ],
       "groupLeaderTargets": [
         {
-          "name": "Sushree Sangeeta",
+          "name": "#N/A",
           "value": 10
         },
         {
@@ -18712,7 +18524,7 @@
           "value": 10
         },
         {
-          "name": "Sheelaa M Bajaj",
+          "name": "#N/A",
           "value": 75
         },
         {
@@ -18748,10 +18560,10 @@
       "dayName": "Wednesday",
       "month": "Dec-26",
       "groupOnline": {
-        "sessions": 5,
-        "sessionTarget": 41,
+        "sessions": 0,
+        "sessionTarget": 0,
         "sessionAchieved": 1,
-        "phasingTarget": 37,
+        "phasingTarget": 25,
         "phasingAchieved": null
       },
       "offline": {
@@ -18771,19 +18583,7 @@
           "value": 25
         },
         {
-          "name": "Seemaa Dhingra",
-          "value": 4
-        },
-        {
-          "name": "Jyotismita Das",
-          "value": 4
-        },
-        {
-          "name": "Krupa Shah",
-          "value": 3
-        },
-        {
-          "name": "Sujata Dutta",
+          "name": "Pranjal Katoch",
           "value": 2
         },
         {
@@ -18792,10 +18592,6 @@
         },
         {
           "name": "Lovina Gidwani",
-          "value": 1
-        },
-        {
-          "name": "Nishi Shah",
           "value": 1
         },
         {
@@ -18817,24 +18613,12 @@
       ],
       "groupLeaderTargets": [
         {
-          "name": "Krupa Shah",
+          "name": "#N/A",
           "value": 10
         },
         {
-          "name": "Nishi Shah",
+          "name": "#N/A",
           "value": 1
-        },
-        {
-          "name": "Sujata Dutta",
-          "value": 10
-        },
-        {
-          "name": "Seemaa Dhingra",
-          "value": 10
-        },
-        {
-          "name": "Jyotismita Das",
-          "value": 10
         }
       ],
       "groupMissedTargets": [],
@@ -18868,7 +18652,7 @@
         "sessions": 0,
         "sessionTarget": 0,
         "sessionAchieved": 0,
-        "phasingTarget": 28,
+        "phasingTarget": 32,
         "phasingAchieved": null
       },
       "offline": {
@@ -18886,6 +18670,14 @@
         {
           "name": "Avrril Quadros",
           "value": 25
+        },
+        {
+          "name": "Alipta Sabharwal",
+          "value": 2
+        },
+        {
+          "name": "Pranjal Katoch",
+          "value": 2
         },
         {
           "name": "Dr. Mitali Jaiswal",
@@ -18956,7 +18748,7 @@
         "sessions": 0,
         "sessionTarget": 0,
         "sessionAchieved": 0,
-        "phasingTarget": 29,
+        "phasingTarget": 34,
         "phasingAchieved": null
       },
       "offline": {
@@ -18976,7 +18768,15 @@
           "value": 25
         },
         {
+          "name": "Pranjal Katoch",
+          "value": 2
+        },
+        {
           "name": "Neha Ranglani",
+          "value": 2
+        },
+        {
+          "name": "Alipta Sabharwal",
           "value": 2
         },
         {
@@ -19057,10 +18857,10 @@
       "dayName": "Saturday",
       "month": "Jan-27",
       "groupOnline": {
-        "sessions": 2,
-        "sessionTarget": 2,
+        "sessions": 3,
+        "sessionTarget": 11,
         "sessionAchieved": 0,
-        "phasingTarget": 35,
+        "phasingTarget": 41,
         "phasingAchieved": null
       },
       "offline": {
@@ -19078,6 +18878,14 @@
         {
           "name": "Avrril Quadros",
           "value": 25
+        },
+        {
+          "name": "Alipta Sabharwal",
+          "value": 4
+        },
+        {
+          "name": "Pranjal Katoch",
+          "value": 3
         },
         {
           "name": "Dr. Mitali Jaiswal",
@@ -19156,6 +18964,10 @@
         {
           "name": "Simran Jadhwani",
           "value": 1
+        },
+        {
+          "name": "Pranjal Katoch",
+          "value": 9
         }
       ],
       "groupMissedTargets": [],
@@ -19186,10 +18998,10 @@
       "dayName": "Sunday",
       "month": "Jan-27",
       "groupOnline": {
-        "sessions": 1,
-        "sessionTarget": 1,
+        "sessions": 2,
+        "sessionTarget": 10,
         "sessionAchieved": 0,
-        "phasingTarget": 57,
+        "phasingTarget": 53,
         "phasingAchieved": null
       },
       "offline": {
@@ -19213,15 +19025,15 @@
           "value": 8
         },
         {
-          "name": "Vidhi Agarwal",
-          "value": 8
-        },
-        {
           "name": "Dr. Mitali Jaiswal",
           "value": 3
         },
         {
           "name": "Satakshi kapoor Porwal",
+          "value": 3
+        },
+        {
+          "name": "Alipta Sabharwal",
           "value": 3
         },
         {
@@ -19293,6 +19105,10 @@
         {
           "name": "Jaya Mandhian",
           "value": 1
+        },
+        {
+          "name": "Alipta Sabharwal",
+          "value": 9
         }
       ],
       "groupMissedTargets": [],
@@ -19323,10 +19139,10 @@
       "dayName": "Monday",
       "month": "Jan-27",
       "groupOnline": {
-        "sessions": 4,
+        "sessions": 5,
         "sessionTarget": 31,
         "sessionAchieved": 0,
-        "phasingTarget": 62,
+        "phasingTarget": 55,
         "phasingAchieved": null
       },
       "offline": {
@@ -19347,10 +19163,6 @@
         },
         {
           "name": "Amrita Shah",
-          "value": 8
-        },
-        {
-          "name": "Vidhi Agarwal",
           "value": 8
         },
         {
@@ -19454,6 +19266,10 @@
         {
           "name": "Divyaa",
           "value": 10
+        },
+        {
+          "name": "Meenakshi Mishra",
+          "value": 0
         }
       ],
       "groupMissedTargets": [],
@@ -19484,10 +19300,10 @@
       "dayName": "Tuesday",
       "month": "Jan-27",
       "groupOnline": {
-        "sessions": 2,
+        "sessions": 6,
         "sessionTarget": 20,
         "sessionAchieved": 0,
-        "phasingTarget": 111,
+        "phasingTarget": 104,
         "phasingAchieved": null
       },
       "offline": {
@@ -19509,10 +19325,6 @@
         {
           "name": "Amrita Shah",
           "value": 20
-        },
-        {
-          "name": "Vidhi Agarwal",
-          "value": 8
         },
         {
           "name": "Lovina Gidwani",
@@ -19595,6 +19407,22 @@
         {
           "name": "Lovina Gidwani",
           "value": 10
+        },
+        {
+          "name": "Bansari Nagda",
+          "value": 0
+        },
+        {
+          "name": "Sujata Dutta",
+          "value": 0
+        },
+        {
+          "name": "Arpita Thakkar",
+          "value": 0
+        },
+        {
+          "name": "Vidhi Agarwal",
+          "value": 0
         }
       ],
       "groupMissedTargets": [],
@@ -19627,8 +19455,8 @@
       "groupOnline": {
         "sessions": 4,
         "sessionTarget": 69,
-        "sessionAchieved": 0,
-        "phasingTarget": 110,
+        "sessionAchieved": 1,
+        "phasingTarget": 103,
         "phasingAchieved": null
       },
       "offline": {
@@ -19650,10 +19478,6 @@
         {
           "name": "Amrita Shah",
           "value": 15
-        },
-        {
-          "name": "Vidhi Agarwal",
-          "value": 8
         },
         {
           "name": "Neha Ranglani",
@@ -19722,20 +19546,20 @@
       ],
       "groupLeaderTargets": [
         {
-          "name": "Amrita Shah",
-          "value": 50
-        },
-        {
-          "name": "Seemaa Dhingra",
-          "value": 10
-        },
-        {
           "name": "Neha Kumra",
           "value": 1
         },
         {
           "name": "Ved Prakash",
           "value": 8
+        },
+        {
+          "name": "Seemaa Dhingra",
+          "value": 10
+        },
+        {
+          "name": "Amrita Shah",
+          "value": 50
         }
       ],
       "groupMissedTargets": [],
@@ -19768,8 +19592,8 @@
       "groupOnline": {
         "sessions": 7,
         "sessionTarget": 396,
-        "sessionAchieved": 1,
-        "phasingTarget": 102,
+        "sessionAchieved": 2,
+        "phasingTarget": 95,
         "phasingAchieved": null
       },
       "offline": {
@@ -19794,10 +19618,6 @@
         },
         {
           "name": "Smita Venkatesh",
-          "value": 8
-        },
-        {
-          "name": "Vidhi Agarwal",
           "value": 8
         },
         {
@@ -19867,18 +19687,6 @@
       ],
       "groupLeaderTargets": [
         {
-          "name": "Krupa Sawant",
-          "value": 0
-        },
-        {
-          "name": "Avrril Quadros",
-          "value": 350
-        },
-        {
-          "name": "Rooppreet Caur",
-          "value": 0
-        },
-        {
           "name": "Ashwini Bhave",
           "value": 1
         },
@@ -19893,6 +19701,18 @@
         {
           "name": "Neha Ranglani",
           "value": 25
+        },
+        {
+          "name": "Avrril Quadros",
+          "value": 350
+        },
+        {
+          "name": "Krupa Sawant",
+          "value": 0
+        },
+        {
+          "name": "Rooppreet Caur",
+          "value": 0
         }
       ],
       "groupMissedTargets": [],
@@ -19923,10 +19743,10 @@
       "dayName": "Friday",
       "month": "Jan-27",
       "groupOnline": {
-        "sessions": 3,
+        "sessions": 4,
         "sessionTarget": 21,
         "sessionAchieved": 0,
-        "phasingTarget": 37,
+        "phasingTarget": 30,
         "phasingAchieved": null
       },
       "offline": {
@@ -19944,10 +19764,6 @@
         {
           "name": "Smita Venkatesh",
           "value": 11
-        },
-        {
-          "name": "Vidhi Agarwal",
-          "value": 8
         },
         {
           "name": "Vidhya K",
@@ -20016,16 +19832,20 @@
       ],
       "groupLeaderTargets": [
         {
-          "name": "Vidhya K",
-          "value": 10
-        },
-        {
           "name": "Pallavi Kambo",
           "value": 1
         },
         {
+          "name": "Vidhya K",
+          "value": 10
+        },
+        {
           "name": "Poonam Dhandania",
           "value": 10
+        },
+        {
+          "name": "Peyush Bhatia",
+          "value": 0
         }
       ],
       "groupMissedTargets": [],
@@ -20059,7 +19879,7 @@
         "sessions": 4,
         "sessionTarget": 13,
         "sessionAchieved": 0,
-        "phasingTarget": 41,
+        "phasingTarget": 34,
         "phasingAchieved": null
       },
       "offline": {
@@ -20077,10 +19897,6 @@
         {
           "name": "Smita Venkatesh",
           "value": 11
-        },
-        {
-          "name": "Vidhi Agarwal",
-          "value": 8
         },
         {
           "name": "Navneeth Vallabh",
@@ -20205,10 +20021,10 @@
       "dayName": "Sunday",
       "month": "Jan-27",
       "groupOnline": {
-        "sessions": 4,
+        "sessions": 6,
         "sessionTarget": 20,
         "sessionAchieved": 0,
-        "phasingTarget": 61,
+        "phasingTarget": 44,
         "phasingAchieved": null
       },
       "offline": {
@@ -20223,10 +20039,6 @@
         "phasingAchieved": null
       },
       "groupLeaderPhasingTargets": [
-        {
-          "name": "Vidhi Agarwal",
-          "value": 17
-        },
         {
           "name": "Smita Venkatesh",
           "value": 11
@@ -20298,6 +20110,14 @@
       ],
       "groupLeaderTargets": [
         {
+          "name": "Navneeth Vallabh",
+          "value": 10
+        },
+        {
+          "name": "Ruchika Uppal",
+          "value": 10
+        },
+        {
           "name": "Ashwini Kamath",
           "value": 0
         },
@@ -20306,12 +20126,12 @@
           "value": 0
         },
         {
-          "name": "Navneeth Vallabh",
-          "value": 10
+          "name": "Preety",
+          "value": 0
         },
         {
-          "name": "Ruchika Uppal",
-          "value": 10
+          "name": "Parul Khanna",
+          "value": 0
         }
       ],
       "groupMissedTargets": [],
@@ -20345,7 +20165,7 @@
         "sessions": 4,
         "sessionTarget": 28,
         "sessionAchieved": 0,
-        "phasingTarget": 71,
+        "phasingTarget": 54,
         "phasingAchieved": null
       },
       "offline": {
@@ -20360,10 +20180,6 @@
         "phasingAchieved": null
       },
       "groupLeaderPhasingTargets": [
-        {
-          "name": "Vidhi Agarwal",
-          "value": 17
-        },
         {
           "name": "Smita Venkatesh",
           "value": 11
@@ -20443,8 +20259,8 @@
       ],
       "groupLeaderTargets": [
         {
-          "name": "Rishita Makhija",
-          "value": 0
+          "name": "Arpana Khanna",
+          "value": 8
         },
         {
           "name": "Sushree Sangeeta",
@@ -20455,8 +20271,8 @@
           "value": 10
         },
         {
-          "name": "Arpana Khanna",
-          "value": 8
+          "name": "Rishita Makhija",
+          "value": 0
         }
       ],
       "groupMissedTargets": [],
@@ -20488,9 +20304,9 @@
       "month": "Jan-27",
       "groupOnline": {
         "sessions": 5,
-        "sessionTarget": 140,
+        "sessionTarget": 40,
         "sessionAchieved": 0,
-        "phasingTarget": 79,
+        "phasingTarget": 63,
         "phasingAchieved": null
       },
       "offline": {
@@ -20505,10 +20321,6 @@
         "phasingAchieved": null
       },
       "groupLeaderPhasingTargets": [
-        {
-          "name": "Vidhi Agarwal",
-          "value": 17
-        },
         {
           "name": "Smita Venkatesh",
           "value": 11
@@ -20600,16 +20412,16 @@
           "value": 10
         },
         {
-          "name": "Vidhi Agarwal",
-          "value": 100
-        },
-        {
           "name": "Aditi Grover",
           "value": 10
         },
         {
           "name": "Nazneen Mistry",
           "value": 10
+        },
+        {
+          "name": "Bhairavi Mehta",
+          "value": 0
         }
       ],
       "groupMissedTargets": [],
@@ -20640,7 +20452,7 @@
       "dayName": "Wednesday",
       "month": "Jan-27",
       "groupOnline": {
-        "sessions": 2,
+        "sessions": 4,
         "sessionTarget": 26,
         "sessionAchieved": 0,
         "phasingTarget": 57,
@@ -20743,6 +20555,14 @@
         {
           "name": "Amrita Shah",
           "value": 25
+        },
+        {
+          "name": "Krupa Shah",
+          "value": 0
+        },
+        {
+          "name": "Avani & QvItta",
+          "value": 0
         }
       ],
       "groupMissedTargets": [],
@@ -20773,7 +20593,7 @@
       "dayName": "Thursday",
       "month": "Jan-27",
       "groupOnline": {
-        "sessions": 3,
+        "sessions": 4,
         "sessionTarget": 12,
         "sessionAchieved": 0,
         "phasingTarget": 62,
@@ -20888,6 +20708,10 @@
         {
           "name": "Divyaa",
           "value": 10
+        },
+        {
+          "name": "Mystic Grace",
+          "value": 0
         }
       ],
       "groupMissedTargets": [],
@@ -21200,20 +21024,16 @@
       ],
       "groupLeaderTargets": [
         {
-          "name": "Nattasha Kapoor",
-          "value": 10
-        },
-        {
-          "name": "Bijal Sunil Doshi",
-          "value": 0
+          "name": "Vanita Keswani",
+          "value": 1
         },
         {
           "name": "Disha Sharma",
           "value": 7
         },
         {
-          "name": "Vanita Keswani",
-          "value": 1
+          "name": "Nattasha Kapoor",
+          "value": 10
         },
         {
           "name": "Nithya Ji",
@@ -21222,6 +21042,10 @@
         {
           "name": "Avrril Quadros",
           "value": 50
+        },
+        {
+          "name": "Bijal Sunil Doshi",
+          "value": 0
         }
       ],
       "groupMissedTargets": [],
@@ -21252,7 +21076,7 @@
       "dayName": "Sunday",
       "month": "Jan-27",
       "groupOnline": {
-        "sessions": 3,
+        "sessions": 6,
         "sessionTarget": 170,
         "sessionAchieved": 0,
         "phasingTarget": 76,
@@ -21373,16 +21197,28 @@
       ],
       "groupLeaderTargets": [
         {
-          "name": "Smita Venkatesh",
-          "value": 150
-        },
-        {
           "name": "Dr. Mitali Jaiswal",
           "value": 10
         },
         {
           "name": "Ruchika Uppal",
           "value": 10
+        },
+        {
+          "name": "Smita Venkatesh",
+          "value": 150
+        },
+        {
+          "name": "Sujata Dutta",
+          "value": 0
+        },
+        {
+          "name": "Tamanna Gulati",
+          "value": 0
+        },
+        {
+          "name": "Pranjal Katoch",
+          "value": 0
         }
       ],
       "groupMissedTargets": [],
@@ -21413,7 +21249,7 @@
       "dayName": "Monday",
       "month": "Jan-27",
       "groupOnline": {
-        "sessions": 4,
+        "sessions": 6,
         "sessionTarget": 21,
         "sessionAchieved": 0,
         "phasingTarget": 53,
@@ -21542,12 +21378,20 @@
           "value": 10
         },
         {
+          "name": "Lovish Kandoi",
+          "value": 10
+        },
+        {
           "name": "Lovina Gidwani",
           "value": 0
         },
         {
-          "name": "Lovish Kandoi",
-          "value": 10
+          "name": "Meher Gehi",
+          "value": 0
+        },
+        {
+          "name": "Dr. Kinnari I. Gupta",
+          "value": 0
         }
       ],
       "groupMissedTargets": [],
@@ -21578,7 +21422,7 @@
       "dayName": "Tuesday",
       "month": "Jan-27",
       "groupOnline": {
-        "sessions": 6,
+        "sessions": 7,
         "sessionTarget": 154,
         "sessionAchieved": 1,
         "phasingTarget": 61,
@@ -21617,10 +21461,6 @@
           "value": 2
         },
         {
-          "name": "Neha Ranglani",
-          "value": 2
-        },
-        {
           "name": "Rashika Kaul",
           "value": 2
         },
@@ -21642,14 +21482,6 @@
         },
         {
           "name": "Meheck Mukherjee",
-          "value": 1
-        },
-        {
-          "name": "Setu Gokani",
-          "value": 1
-        },
-        {
-          "name": "Divyaa",
           "value": 1
         },
         {
@@ -21703,10 +21535,6 @@
           "value": 1
         },
         {
-          "name": "Dr. Jiggnna Desai",
-          "value": 0
-        },
-        {
           "name": "Neha Kumra",
           "value": 1
         },
@@ -21721,6 +21549,14 @@
         {
           "name": "Dr. Tamanna C",
           "value": 150
+        },
+        {
+          "name": "Dr. Jiggnna Desai",
+          "value": 0
+        },
+        {
+          "name": "Bansari Nagda",
+          "value": 0
         }
       ],
       "groupMissedTargets": [],
@@ -21751,7 +21587,7 @@
       "dayName": "Wednesday",
       "month": "Jan-27",
       "groupOnline": {
-        "sessions": 4,
+        "sessions": 5,
         "sessionTarget": 3,
         "sessionAchieved": 0,
         "phasingTarget": 47,
@@ -21794,10 +21630,6 @@
           "value": 2
         },
         {
-          "name": "Neha Ranglani",
-          "value": 2
-        },
-        {
           "name": "Dr. Devanshi",
           "value": 2
         },
@@ -21812,14 +21644,6 @@
         {
           "name": "Meheck Mukherjee",
           "value": 2
-        },
-        {
-          "name": "Setu Gokani",
-          "value": 1
-        },
-        {
-          "name": "Divyaa",
-          "value": 1
         },
         {
           "name": "Krupa Sawant",
@@ -21848,10 +21672,6 @@
         {
           "name": "Bijal Sunil Doshi",
           "value": 1
-        },
-        {
-          "name": "Chaittali",
-          "value": 1
         }
       ],
       "groupLeaderTargets": [
@@ -21864,12 +21684,16 @@
           "value": 1
         },
         {
+          "name": "Punita Kadam",
+          "value": 1
+        },
+        {
           "name": "Amrita Shah",
           "value": 0
         },
         {
-          "name": "Punita Kadam",
-          "value": 1
+          "name": "Meenakshi Mishra",
+          "value": 0
         }
       ],
       "groupMissedTargets": [],
@@ -21903,7 +21727,7 @@
         "sessions": 5,
         "sessionTarget": 122,
         "sessionAchieved": 1,
-        "phasingTarget": 62,
+        "phasingTarget": 57,
         "phasingAchieved": null
       },
       "offline": {
@@ -21931,10 +21755,6 @@
           "value": 8
         },
         {
-          "name": "Smita Venkatesh",
-          "value": 5
-        },
-        {
           "name": "Rashika Kaul",
           "value": 4
         },
@@ -21959,24 +21779,8 @@
           "value": 2
         },
         {
-          "name": "Neha Ranglani",
-          "value": 2
-        },
-        {
           "name": "Meheck Mukherjee",
           "value": 2
-        },
-        {
-          "name": "Setu Gokani",
-          "value": 1
-        },
-        {
-          "name": "Divyaa",
-          "value": 1
-        },
-        {
-          "name": "Aditi Grover",
-          "value": 1
         },
         {
           "name": "Rup Jhunjhunwala",
@@ -21992,10 +21796,6 @@
         },
         {
           "name": "Bijal Sunil Doshi",
-          "value": 1
-        },
-        {
-          "name": "Chaittali",
           "value": 1
         }
       ],
@@ -22013,12 +21813,12 @@
           "value": 10
         },
         {
-          "name": "Avrril Quadros",
-          "value": 100
-        },
-        {
           "name": "Rashika Kaul",
           "value": 10
+        },
+        {
+          "name": "Avrril Quadros",
+          "value": 100
         }
       ],
       "groupMissedTargets": [],
@@ -22052,7 +21852,7 @@
         "sessions": 4,
         "sessionTarget": 40,
         "sessionAchieved": 0,
-        "phasingTarget": 50,
+        "phasingTarget": 42,
         "phasingAchieved": null
       },
       "offline": {
@@ -22076,10 +21876,6 @@
           "value": 9
         },
         {
-          "name": "Smita Venkatesh",
-          "value": 8
-        },
-        {
           "name": "Dr. Devanshi",
           "value": 4
         },
@@ -22092,10 +21888,6 @@
           "value": 4
         },
         {
-          "name": "Neha Ranglani",
-          "value": 4
-        },
-        {
           "name": "Sushree Sangeeta",
           "value": 3
         },
@@ -22104,43 +21896,11 @@
           "value": 2
         },
         {
-          "name": "Setu Gokani",
-          "value": 2
-        },
-        {
-          "name": "Divyaa",
-          "value": 2
-        },
-        {
-          "name": "Akanksha Walia",
-          "value": 1
-        },
-        {
-          "name": "Aditi Grover",
-          "value": 1
-        },
-        {
-          "name": "Binita Aamol Rege",
-          "value": 1
-        },
-        {
-          "name": "Nattasha Kapoor",
-          "value": 1
-        },
-        {
-          "name": "Krishna Jangid",
-          "value": 1
-        },
-        {
           "name": "Nishi Shah",
           "value": 1
         },
         {
           "name": "Bijal Sunil Doshi",
-          "value": 1
-        },
-        {
-          "name": "Chaittali",
           "value": 1
         }
       ],
@@ -22193,7 +21953,7 @@
         "sessions": 6,
         "sessionTarget": 62,
         "sessionAchieved": 0,
-        "phasingTarget": 51,
+        "phasingTarget": 28,
         "phasingAchieved": null
       },
       "offline": {
@@ -22217,52 +21977,8 @@
           "value": 9
         },
         {
-          "name": "Smita Venkatesh",
-          "value": 8
-        },
-        {
           "name": "Meheck Mukherjee",
           "value": 4
-        },
-        {
-          "name": "Neha Ranglani",
-          "value": 4
-        },
-        {
-          "name": "Setu Gokani",
-          "value": 2
-        },
-        {
-          "name": "Divyaa",
-          "value": 2
-        },
-        {
-          "name": "Akanksha Walia",
-          "value": 1
-        },
-        {
-          "name": "Krishna Jangid",
-          "value": 1
-        },
-        {
-          "name": "Aditi Grover",
-          "value": 1
-        },
-        {
-          "name": "Binita Aamol Rege",
-          "value": 1
-        },
-        {
-          "name": "Nattasha Kapoor",
-          "value": 1
-        },
-        {
-          "name": "Navneeth Vallabh",
-          "value": 1
-        },
-        {
-          "name": "Dr. Neelam Parwani",
-          "value": 1
         },
         {
           "name": "Nishi Shah",
@@ -22270,10 +21986,6 @@
         },
         {
           "name": "Bijal Sunil Doshi",
-          "value": 1
-        },
-        {
-          "name": "Chaittali",
           "value": 1
         }
       ],
@@ -22291,12 +22003,12 @@
           "value": 10
         },
         {
-          "name": "Jaya Mandhian",
-          "value": 0
-        },
-        {
           "name": "Nithya Shanti",
           "value": 50
+        },
+        {
+          "name": "Jaya Mandhian",
+          "value": 0
         },
         {
           "name": "Premmayi Gurumaa",
@@ -22331,10 +22043,10 @@
       "dayName": "Sunday",
       "month": "Jan-27",
       "groupOnline": {
-        "sessions": 2,
+        "sessions": 3,
         "sessionTarget": 100,
-        "sessionAchieved": 3,
-        "phasingTarget": 46,
+        "sessionAchieved": 4,
+        "phasingTarget": 17,
         "phasingAchieved": null
       },
       "offline": {
@@ -22352,68 +22064,20 @@
         {
           "name": "Smita Venkatesh",
           "value": 17
-        },
-        {
-          "name": "Smita Venkatesh",
-          "value": 8
-        },
-        {
-          "name": "Neha Ranglani",
-          "value": 5
-        },
-        {
-          "name": "Setu Gokani",
-          "value": 2
-        },
-        {
-          "name": "Divyaa",
-          "value": 2
-        },
-        {
-          "name": "Akanksha Walia",
-          "value": 2
-        },
-        {
-          "name": "Krishna Jangid",
-          "value": 2
-        },
-        {
-          "name": "Aditi Grover",
-          "value": 2
-        },
-        {
-          "name": "Binita Aamol Rege",
-          "value": 1
-        },
-        {
-          "name": "Nattasha Kapoor",
-          "value": 1
-        },
-        {
-          "name": "Navneeth Vallabh",
-          "value": 1
-        },
-        {
-          "name": "Dr. Neelam Parwani",
-          "value": 1
-        },
-        {
-          "name": "Chaittali",
-          "value": 1
-        },
-        {
-          "name": "Dr. Nehaa Jain",
-          "value": 1
         }
       ],
       "groupLeaderTargets": [
+        {
+          "name": "Smita Venkatesh",
+          "value": 100
+        },
         {
           "name": "Ambika Ganesh",
           "value": 0
         },
         {
-          "name": "Smita Venkatesh",
-          "value": 100
+          "name": "Preety",
+          "value": 0
         }
       ],
       "groupMissedTargets": [],
@@ -22444,10 +22108,10 @@
       "dayName": "Monday",
       "month": "Jan-27",
       "groupOnline": {
-        "sessions": 5,
-        "sessionTarget": 46,
+        "sessions": 1,
+        "sessionTarget": 0,
         "sessionAchieved": 0,
-        "phasingTarget": 31,
+        "phasingTarget": 0,
         "phasingAchieved": null
       },
       "offline": {
@@ -22461,84 +22125,23 @@
         "phasingTarget": null,
         "phasingAchieved": null
       },
-      "groupLeaderPhasingTargets": [
-        {
-          "name": "Neha Ranglani",
-          "value": 9
-        },
-        {
-          "name": "Smita Venkatesh",
-          "value": 8
-        },
-        {
-          "name": "Setu Gokani",
-          "value": 4
-        },
-        {
-          "name": "Divyaa",
-          "value": 4
-        },
-        {
-          "name": "Akanksha Walia",
-          "value": 3
-        },
-        {
-          "name": "Krishna Jangid",
-          "value": 3
-        },
-        {
-          "name": "Susitha Pappiah",
-          "value": 2
-        },
-        {
-          "name": "Aditi Grover",
-          "value": 2
-        },
-        {
-          "name": "Binita Aamol Rege",
-          "value": 2
-        },
-        {
-          "name": "Nattasha Kapoor",
-          "value": 2
-        },
-        {
-          "name": "Navneeth Vallabh",
-          "value": 1
-        },
-        {
-          "name": "Dr. Neelam Parwani",
-          "value": 1
-        },
-        {
-          "name": "Chaittali",
-          "value": 1
-        },
-        {
-          "name": "Dr. Nehaa Jain",
-          "value": 1
-        }
-      ],
+      "groupLeaderPhasingTargets": [],
       "groupLeaderTargets": [
+        {
+          "name": "#N/A",
+          "value": 1
+        },
+        {
+          "name": "#N/A",
+          "value": 10
+        },
+        {
+          "name": "#N/A",
+          "value": 25
+        },
         {
           "name": "Sonika Vickraman",
           "value": 0
-        },
-        {
-          "name": "Setu Gokani",
-          "value": 10
-        },
-        {
-          "name": "Chaittali",
-          "value": 1
-        },
-        {
-          "name": "Divyaa",
-          "value": 10
-        },
-        {
-          "name": "Neha Ranglani",
-          "value": 25
         }
       ],
       "groupMissedTargets": [],
@@ -22569,10 +22172,10 @@
       "dayName": "Tuesday",
       "month": "Jan-27",
       "groupOnline": {
-        "sessions": 4,
-        "sessionTarget": 10,
+        "sessions": 0,
+        "sessionTarget": 0,
         "sessionAchieved": 0,
-        "phasingTarget": 24,
+        "phasingTarget": 0,
         "phasingAchieved": null
       },
       "offline": {
@@ -22586,67 +22189,14 @@
         "phasingTarget": null,
         "phasingAchieved": null
       },
-      "groupLeaderPhasingTargets": [
-        {
-          "name": "Smita Venkatesh",
-          "value": 8
-        },
-        {
-          "name": "Akanksha Walia",
-          "value": 3
-        },
-        {
-          "name": "Krishna Jangid",
-          "value": 3
-        },
-        {
-          "name": "Aditi Grover",
-          "value": 2
-        },
-        {
-          "name": "Susitha Pappiah",
-          "value": 2
-        },
-        {
-          "name": "Binita Aamol Rege",
-          "value": 2
-        },
-        {
-          "name": "Nattasha Kapoor",
-          "value": 2
-        },
-        {
-          "name": "Navneeth Vallabh",
-          "value": 2
-        },
-        {
-          "name": "Dr. Neelam Parwani",
-          "value": 2
-        },
-        {
-          "name": "Dr. Nehaa Jain",
-          "value": 1
-        },
-        {
-          "name": "Ruchika Uppal",
-          "value": 1
-        }
-      ],
+      "groupLeaderPhasingTargets": [],
       "groupLeaderTargets": [
         {
-          "name": "Rooppreet Caur",
-          "value": 0
-        },
-        {
-          "name": "Jyoti Soni",
-          "value": 0
-        },
-        {
-          "name": "Akanksha Walia",
+          "name": "#N/A",
           "value": 10
         },
         {
-          "name": "Nazneen Mistry",
+          "name": "#N/A",
           "value": 0
         }
       ],
@@ -22678,10 +22228,10 @@
       "dayName": "Wednesday",
       "month": "Jan-27",
       "groupOnline": {
-        "sessions": 2,
-        "sessionTarget": 20,
+        "sessions": 0,
+        "sessionTarget": 0,
         "sessionAchieved": 0,
-        "phasingTarget": 31,
+        "phasingTarget": 0,
         "phasingAchieved": null
       },
       "offline": {
@@ -22695,55 +22245,10 @@
         "phasingTarget": null,
         "phasingAchieved": null
       },
-      "groupLeaderPhasingTargets": [
-        {
-          "name": "Smita Venkatesh",
-          "value": 8
-        },
-        {
-          "name": "Susitha Pappiah",
-          "value": 4
-        },
-        {
-          "name": "Aditi Grover",
-          "value": 4
-        },
-        {
-          "name": "Krishna Jangid",
-          "value": 2
-        },
-        {
-          "name": "Binita Aamol Rege",
-          "value": 2
-        },
-        {
-          "name": "Nattasha Kapoor",
-          "value": 2
-        },
-        {
-          "name": "Navneeth Vallabh",
-          "value": 2
-        },
-        {
-          "name": "Dr. Neelam Parwani",
-          "value": 2
-        },
-        {
-          "name": "Dr. Nehaa Jain",
-          "value": 1
-        },
-        {
-          "name": "Ruchika Uppal",
-          "value": 1
-        }
-      ],
+      "groupLeaderPhasingTargets": [],
       "groupLeaderTargets": [
         {
-          "name": "Krishna Jangid",
-          "value": 10
-        },
-        {
-          "name": "Aditi Grover",
+          "name": "#N/A",
           "value": 10
         }
       ],
@@ -22775,10 +22280,10 @@
       "dayName": "Thursday",
       "month": "Jan-27",
       "groupOnline": {
-        "sessions": 4,
-        "sessionTarget": 31,
+        "sessions": 0,
+        "sessionTarget": 0,
         "sessionAchieved": 0,
-        "phasingTarget": 25,
+        "phasingTarget": 0,
         "phasingAchieved": null
       },
       "offline": {
@@ -22792,55 +22297,14 @@
         "phasingTarget": null,
         "phasingAchieved": null
       },
-      "groupLeaderPhasingTargets": [
-        {
-          "name": "Smita Venkatesh",
-          "value": 8
-        },
-        {
-          "name": "Binita Aamol Rege",
-          "value": 4
-        },
-        {
-          "name": "Nattasha Kapoor",
-          "value": 4
-        },
-        {
-          "name": "Susitha Pappiah",
-          "value": 3
-        },
-        {
-          "name": "Navneeth Vallabh",
-          "value": 2
-        },
-        {
-          "name": "Dr. Neelam Parwani",
-          "value": 2
-        },
-        {
-          "name": "Dr. Nehaa Jain",
-          "value": 1
-        },
-        {
-          "name": "Ruchika Uppal",
-          "value": 1
-        }
-      ],
+      "groupLeaderPhasingTargets": [],
       "groupLeaderTargets": [
         {
-          "name": "Susitha Pappiah",
-          "value": 10
-        },
-        {
-          "name": "Dr. Nehaa Jain",
+          "name": "#N/A",
           "value": 1
         },
         {
-          "name": "Binita Aamol Rege",
-          "value": 10
-        },
-        {
-          "name": "Nattasha Kapoor",
+          "name": "#N/A",
           "value": 10
         }
       ],
@@ -22872,10 +22336,10 @@
       "dayName": "Friday",
       "month": "Jan-27",
       "groupOnline": {
-        "sessions": 2,
-        "sessionTarget": 20,
+        "sessions": 0,
+        "sessionTarget": 0,
         "sessionAchieved": 0,
-        "phasingTarget": 23,
+        "phasingTarget": 0,
         "phasingAchieved": null
       },
       "offline": {
@@ -22889,31 +22353,10 @@
         "phasingTarget": null,
         "phasingAchieved": null
       },
-      "groupLeaderPhasingTargets": [
-        {
-          "name": "Smita Venkatesh",
-          "value": 17
-        },
-        {
-          "name": "Navneeth Vallabh",
-          "value": 4
-        },
-        {
-          "name": "Dr. Neelam Parwani",
-          "value": 4
-        },
-        {
-          "name": "Ruchika Uppal",
-          "value": 1
-        }
-      ],
+      "groupLeaderPhasingTargets": [],
       "groupLeaderTargets": [
         {
-          "name": "Navneeth Vallabh",
-          "value": 10
-        },
-        {
-          "name": "Dr. Neelam Parwani",
+          "name": "#N/A",
           "value": 10
         }
       ],
@@ -22945,16 +22388,16 @@
       "dayName": "Saturday",
       "month": "Jan-27",
       "groupOnline": {
-        "sessions": 1,
+        "sessions": 0,
         "sessionTarget": 0,
-        "sessionAchieved": 29,
-        "phasingTarget": 17,
+        "sessionAchieved": 30,
+        "phasingTarget": 0,
         "phasingAchieved": null
       },
       "offline": {
-        "sessions": 1,
-        "sessionTarget": 300,
-        "sessionAchieved": 29,
+        "sessions": 0,
+        "sessionTarget": 0,
+        "sessionAchieved": 30,
         "phasingTarget": 0,
         "phasingAchieved": null
       },
@@ -22962,23 +22405,14 @@
         "phasingTarget": null,
         "phasingAchieved": null
       },
-      "groupLeaderPhasingTargets": [
-        {
-          "name": "Smita Venkatesh",
-          "value": 17
-        },
-        {
-          "name": "Ruchika Uppal",
-          "value": 1
-        }
-      ],
+      "groupLeaderPhasingTargets": [],
       "groupLeaderTargets": [
         {
-          "name": "Kavyal Sedanni",
+          "name": "#N/A",
           "value": 300
         },
         {
-          "name": "Disha Sharma",
+          "name": "#N/A",
           "value": 0
         }
       ],
@@ -23010,10 +22444,10 @@
       "dayName": "Sunday",
       "month": "Jan-27",
       "groupOnline": {
-        "sessions": 2,
-        "sessionTarget": 101,
+        "sessions": 0,
+        "sessionTarget": 0,
         "sessionAchieved": 0,
-        "phasingTarget": 12,
+        "phasingTarget": 0,
         "phasingAchieved": null
       },
       "offline": {
@@ -23027,23 +22461,14 @@
         "phasingTarget": null,
         "phasingAchieved": null
       },
-      "groupLeaderPhasingTargets": [
-        {
-          "name": "Smita Venkatesh",
-          "value": 12
-        },
-        {
-          "name": "Ruchika Uppal",
-          "value": 1
-        }
-      ],
+      "groupLeaderPhasingTargets": [],
       "groupLeaderTargets": [
         {
-          "name": "Ruchika Uppal",
+          "name": "#N/A",
           "value": 1
         },
         {
-          "name": "Smita Venkatesh",
+          "name": "#N/A",
           "value": 100
         }
       ],
@@ -37049,11 +36474,11 @@
         "d1": 2,
         "d0": 3
       },
-      "totalRegistrations": 3,
+      "totalRegistrations": 4,
       "phasingDays": 3,
-      "pctVsTarget": 30.0,
-      "revenueAchieved": 2829,
-      "pctRevenueVsTarget": 35.0
+      "pctVsTarget": 40.0,
+      "revenueAchieved": 3772,
+      "pctRevenueVsTarget": 47.0
     },
     {
       "leader": "Taniyaa Gupta",
@@ -37173,11 +36598,11 @@
         "d1": 0,
         "d0": 0
       },
-      "totalRegistrations": 1,
+      "totalRegistrations": 2,
       "phasingDays": null,
-      "pctVsTarget": 100.0,
-      "revenueAchieved": 943,
-      "pctRevenueVsTarget": 118.0
+      "pctVsTarget": 200.0,
+      "revenueAchieved": 1886,
+      "pctRevenueVsTarget": 236.0
     },
     {
       "leader": "Smita Venkatesh",
@@ -37204,11 +36629,11 @@
         "d1": 45,
         "d0": 45
       },
-      "totalRegistrations": 108,
+      "totalRegistrations": 128,
       "phasingDays": 5,
-      "pctVsTarget": 72.0,
-      "revenueAchieved": 110093,
-      "pctRevenueVsTarget": 86.0
+      "pctVsTarget": 85.0,
+      "revenueAchieved": 130538,
+      "pctRevenueVsTarget": 102.0
     },
     {
       "leader": "Sheelaa M Bajaj",
@@ -37235,11 +36660,11 @@
         "d1": 25,
         "d0": 25
       },
-      "totalRegistrations": 94,
+      "totalRegistrations": 109,
       "phasingDays": 10,
-      "pctVsTarget": 63.0,
-      "revenueAchieved": 95942,
-      "pctRevenueVsTarget": 75.0
+      "pctVsTarget": 73.0,
+      "revenueAchieved": 110987,
+      "pctRevenueVsTarget": 87.0
     },
     {
       "leader": "Chaittali",
@@ -37359,11 +36784,11 @@
         "d1": 25,
         "d0": 25
       },
-      "totalRegistrations": 267,
+      "totalRegistrations": 283,
       "phasingDays": 10,
-      "pctVsTarget": 178.0,
-      "revenueAchieved": 253688,
-      "pctRevenueVsTarget": 212.0
+      "pctVsTarget": 189.0,
+      "revenueAchieved": 269210,
+      "pctRevenueVsTarget": 225.0
     },
     {
       "leader": "Sanaya Chaturvedi",
@@ -37483,11 +36908,11 @@
         "d1": 3,
         "d0": 3
       },
-      "totalRegistrations": 1,
+      "totalRegistrations": 4,
       "phasingDays": 5,
-      "pctVsTarget": 10.0,
-      "revenueAchieved": 943,
-      "pctRevenueVsTarget": 12.0
+      "pctVsTarget": 40.0,
+      "revenueAchieved": 3772,
+      "pctRevenueVsTarget": 47.0
     },
     {
       "leader": "Abhirammi",
@@ -37514,11 +36939,11 @@
         "d1": 2,
         "d0": 3
       },
-      "totalRegistrations": 2,
+      "totalRegistrations": 3,
       "phasingDays": 3,
-      "pctVsTarget": 20.0,
-      "revenueAchieved": 1886,
-      "pctRevenueVsTarget": 24.0
+      "pctVsTarget": 30.0,
+      "revenueAchieved": 2829,
+      "pctRevenueVsTarget": 35.0
     },
     {
       "leader": "Amrita Shah",
@@ -37545,11 +36970,11 @@
         "d1": 20,
         "d0": 15
       },
-      "totalRegistrations": 33,
+      "totalRegistrations": 45,
       "phasingDays": 4,
-      "pctVsTarget": 66.0,
-      "revenueAchieved": 31472,
-      "pctRevenueVsTarget": 79.0
+      "pctVsTarget": 90.0,
+      "revenueAchieved": 42788,
+      "pctRevenueVsTarget": 107.0
     },
     {
       "leader": "Seemaa Dhingra",
@@ -37581,37 +37006,6 @@
       "pctVsTarget": 10.0,
       "revenueAchieved": 1003,
       "pctRevenueVsTarget": 13.0
-    },
-    {
-      "leader": "Swapnil Gawde",
-      "target": 25,
-      "price": 799,
-      "revenueTarget": 19975,
-      "courseInstanceId": "9939",
-      "courseId": "2050",
-      "date": "2026-12-17",
-      "time": "21:00",
-      "campaign": "Biz Boost",
-      "leaderTagging": "ASC Course Bets",
-      "language": "English",
-      "topic": "Nada Yoga (the yoga of inner voice and frequencies)",
-      "timeBucket": "After 12PM",
-      "phasing": {
-        "before7": 0,
-        "d7": 0,
-        "d6": 2,
-        "d5": 2,
-        "d4": 2,
-        "d3": 3,
-        "d2": 3,
-        "d1": 5,
-        "d0": 8
-      },
-      "totalRegistrations": 2,
-      "phasingDays": 3,
-      "pctVsTarget": 8.0,
-      "revenueAchieved": 1886,
-      "pctRevenueVsTarget": 9.0
     },
     {
       "leader": "Satakshi kapoor Porwal",
@@ -38083,8 +37477,8 @@
       "target": 1,
       "price": 799,
       "revenueTarget": 799,
-      "courseInstanceId": "",
-      "courseId": "",
+      "courseInstanceId": "10738",
+      "courseId": "2090",
       "date": "2026-12-20",
       "time": "17:00",
       "campaign": "Do Not Market",
@@ -38103,10 +37497,10 @@
         "d1": 0,
         "d0": 0
       },
-      "totalRegistrations": null,
+      "totalRegistrations": 0,
       "phasingDays": null,
       "pctVsTarget": 0.0,
-      "revenueAchieved": null,
+      "revenueAchieved": 0,
       "pctRevenueVsTarget": 0.0
     },
     {
@@ -38537,11 +37931,11 @@
         "d1": 38,
         "d0": 38
       },
-      "totalRegistrations": 0,
+      "totalRegistrations": 1,
       "phasingDays": 5,
-      "pctVsTarget": 0.0,
-      "revenueAchieved": 0,
-      "pctRevenueVsTarget": 0.0
+      "pctVsTarget": 1.0,
+      "revenueAchieved": 1003,
+      "pctRevenueVsTarget": 1.0
     },
     {
       "leader": "Shilpa Goel",
@@ -38556,6 +37950,37 @@
       "leaderTagging": "",
       "language": "",
       "topic": "Finding Your Way Through Grief",
+      "timeBucket": "After 12PM",
+      "phasing": {
+        "before7": 0,
+        "d7": 0,
+        "d6": 0,
+        "d5": 0,
+        "d4": 0,
+        "d3": 0,
+        "d2": 0,
+        "d1": 0,
+        "d0": 0
+      },
+      "totalRegistrations": 0,
+      "phasingDays": null,
+      "pctVsTarget": 0.0,
+      "revenueAchieved": 0,
+      "pctRevenueVsTarget": 0.0
+    },
+    {
+      "leader": "Peyush Bhatia",
+      "target": 1,
+      "price": 799,
+      "revenueTarget": 799,
+      "courseInstanceId": "10260",
+      "courseId": "1509",
+      "date": "2026-12-22",
+      "time": "19:00",
+      "campaign": "Do Not Market",
+      "leaderTagging": "",
+      "language": "Hindi",
+      "topic": "Learn The Foundations Of Manifesting",
       "timeBucket": "After 12PM",
       "phasing": {
         "before7": 0,
@@ -38692,11 +38117,11 @@
         "d1": 83,
         "d0": 83
       },
-      "totalRegistrations": 38,
+      "totalRegistrations": 41,
       "phasingDays": 10,
       "pctVsTarget": 8.0,
-      "revenueAchieved": 52965,
-      "pctRevenueVsTarget": 9.0
+      "revenueAchieved": 57036,
+      "pctRevenueVsTarget": 10.0
     },
     {
       "leader": "Sheelaa M Bajaj",
@@ -38723,11 +38148,42 @@
         "d1": 17,
         "d0": 17
       },
-      "totalRegistrations": 5,
+      "totalRegistrations": 7,
       "phasingDays": 10,
-      "pctVsTarget": 5.0,
-      "revenueAchieved": 5015,
-      "pctRevenueVsTarget": 6.0
+      "pctVsTarget": 7.0,
+      "revenueAchieved": 7021,
+      "pctRevenueVsTarget": 8.0
+    },
+    {
+      "leader": "Krishna Pad Das",
+      "target": 10,
+      "price": 799,
+      "revenueTarget": 7990,
+      "courseInstanceId": "10515",
+      "courseId": "2002",
+      "date": "2026-12-23",
+      "time": "18:00",
+      "campaign": "Hindi",
+      "leaderTagging": "",
+      "language": "Hindi",
+      "topic": "Krishna Sadhana with Sound Meditation",
+      "timeBucket": "After 12PM",
+      "phasing": {
+        "before7": 0,
+        "d7": 0,
+        "d6": 0,
+        "d5": 0,
+        "d4": 1,
+        "d3": 1,
+        "d2": 2,
+        "d1": 3,
+        "d0": 3
+      },
+      "totalRegistrations": 0,
+      "phasingDays": 5,
+      "pctVsTarget": 0.0,
+      "revenueAchieved": 0,
+      "pctRevenueVsTarget": 0.0
     },
     {
       "leader": "Dr. Devanshi",
@@ -38787,37 +38243,6 @@
       },
       "totalRegistrations": 0,
       "phasingDays": 6,
-      "pctVsTarget": 0.0,
-      "revenueAchieved": 0,
-      "pctRevenueVsTarget": 0.0
-    },
-    {
-      "leader": "Dr. Rashmi N Muthalkar",
-      "target": 100,
-      "price": 1200,
-      "revenueTarget": 120000,
-      "courseInstanceId": "10208",
-      "courseId": "2063",
-      "date": "2026-12-24",
-      "time": "17:00",
-      "campaign": "ASC Course",
-      "leaderTagging": "ASC Course Hero",
-      "language": "English",
-      "topic": "Nazar & Drishti Cleanse / Lakshmi Narasimha Protection Healing",
-      "timeBucket": "After 12PM",
-      "phasing": {
-        "before7": 14,
-        "d7": 7,
-        "d6": 7,
-        "d5": 7,
-        "d4": 7,
-        "d3": 7,
-        "d2": 17,
-        "d1": 17,
-        "d0": 17
-      },
-      "totalRegistrations": 0,
-      "phasingDays": 10,
       "pctVsTarget": 0.0,
       "revenueAchieved": 0,
       "pctRevenueVsTarget": 0.0
@@ -39095,11 +38520,11 @@
         "d1": 25,
         "d0": 25
       },
-      "totalRegistrations": 13,
+      "totalRegistrations": 16,
       "phasingDays": 10,
-      "pctVsTarget": 9.0,
-      "revenueAchieved": 26065,
-      "pctRevenueVsTarget": 10.0
+      "pctVsTarget": 11.0,
+      "revenueAchieved": 32080,
+      "pctRevenueVsTarget": 13.0
     },
     {
       "leader": "Rhea Mathew",
@@ -39312,11 +38737,11 @@
         "d1": 5,
         "d0": 8
       },
-      "totalRegistrations": 11,
+      "totalRegistrations": 12,
       "phasingDays": 3,
-      "pctVsTarget": 44.0,
-      "revenueAchieved": 10844,
-      "pctRevenueVsTarget": 54.0
+      "pctVsTarget": 48.0,
+      "revenueAchieved": 11787,
+      "pctRevenueVsTarget": 59.0
     },
     {
       "leader": "Avani & QvItta",
@@ -39416,8 +38841,8 @@
       "target": 10,
       "price": 799,
       "revenueTarget": 7990,
-      "courseInstanceId": "",
-      "courseId": "",
+      "courseInstanceId": "10748",
+      "courseId": "1061",
       "date": "2026-12-28",
       "time": "19:00",
       "campaign": "ROL Boost",
@@ -39436,14 +38861,14 @@
         "d1": 2,
         "d0": 3
       },
-      "totalRegistrations": null,
+      "totalRegistrations": 0,
       "phasingDays": 3,
       "pctVsTarget": 0.0,
-      "revenueAchieved": null,
+      "revenueAchieved": 0,
       "pctRevenueVsTarget": 0.0
     },
     {
-      "leader": "Sushree Sangeeta",
+      "leader": "#N/A",
       "target": 10,
       "price": 799,
       "revenueTarget": 7990,
@@ -39457,15 +38882,15 @@
       "topic": "12 moon manifestation",
       "timeBucket": "After 12PM",
       "phasing": {
-        "before7": 0,
-        "d7": 0,
-        "d6": 1,
-        "d5": 1,
-        "d4": 1,
-        "d3": 1,
-        "d2": 1,
-        "d1": 2,
-        "d0": 3
+        "before7": 10,
+        "d7": null,
+        "d6": null,
+        "d5": null,
+        "d4": null,
+        "d3": null,
+        "d2": null,
+        "d1": null,
+        "d0": null
       },
       "totalRegistrations": 0,
       "phasingDays": 3,
@@ -39498,14 +38923,14 @@
         "d1": 4,
         "d0": 3
       },
-      "totalRegistrations": 0,
+      "totalRegistrations": 1,
       "phasingDays": 4,
-      "pctVsTarget": 0.0,
-      "revenueAchieved": 0,
-      "pctRevenueVsTarget": 0.0
+      "pctVsTarget": 10.0,
+      "revenueAchieved": 1003,
+      "pctRevenueVsTarget": 12.0
     },
     {
-      "leader": "Sheelaa M Bajaj",
+      "leader": "#N/A",
       "target": 75,
       "price": 1500,
       "revenueTarget": 112500,
@@ -39514,20 +38939,20 @@
       "date": "2026-12-29",
       "time": "19:00",
       "campaign": "ASC Course",
-      "leaderTagging": "ASC Course Hero",
+      "leaderTagging": "",
       "language": "English",
       "topic": "Hypnotherapy for Trauma",
       "timeBucket": "After 12PM",
       "phasing": {
-        "before7": 11,
-        "d7": 5,
-        "d6": 5,
-        "d5": 5,
-        "d4": 5,
-        "d3": 5,
-        "d2": 12,
-        "d1": 13,
-        "d0": 13
+        "before7": 75,
+        "d7": null,
+        "d6": null,
+        "d5": null,
+        "d4": null,
+        "d3": null,
+        "d2": null,
+        "d1": null,
+        "d0": null
       },
       "totalRegistrations": 3,
       "phasingDays": 10,
@@ -39567,7 +38992,7 @@
       "pctRevenueVsTarget": 12.0
     },
     {
-      "leader": "Krupa Shah",
+      "leader": "#N/A",
       "target": 10,
       "price": 799,
       "revenueTarget": 7990,
@@ -39581,15 +39006,15 @@
       "topic": "Maa Maha Kali",
       "timeBucket": "After 12PM",
       "phasing": {
-        "before7": 0,
-        "d7": 0,
-        "d6": 0,
-        "d5": 0,
-        "d4": 1,
-        "d3": 1,
-        "d2": 2,
-        "d1": 3,
-        "d0": 3
+        "before7": 10,
+        "d7": null,
+        "d6": null,
+        "d5": null,
+        "d4": null,
+        "d3": null,
+        "d2": null,
+        "d1": null,
+        "d0": null
       },
       "totalRegistrations": 0,
       "phasingDays": 5,
@@ -39598,7 +39023,7 @@
       "pctRevenueVsTarget": 0.0
     },
     {
-      "leader": "Nishi Shah",
+      "leader": "#N/A",
       "target": 1,
       "price": 799,
       "revenueTarget": 799,
@@ -39612,15 +39037,15 @@
       "topic": "Yoga for Hormonal Issues",
       "timeBucket": "B4 12PM",
       "phasing": {
-        "before7": 0,
-        "d7": 0,
-        "d6": 0,
-        "d5": 0,
-        "d4": 0,
-        "d3": 0,
-        "d2": 0,
-        "d1": 0,
-        "d0": 0
+        "before7": 1,
+        "d7": null,
+        "d6": null,
+        "d5": null,
+        "d4": null,
+        "d3": null,
+        "d2": null,
+        "d1": null,
+        "d0": null
       },
       "totalRegistrations": 0,
       "phasingDays": null,
@@ -39629,7 +39054,7 @@
       "pctRevenueVsTarget": 0.0
     },
     {
-      "leader": "Sujata Dutta",
+      "leader": "#N/A",
       "target": 10,
       "price": 799,
       "revenueTarget": 7990,
@@ -39643,15 +39068,15 @@
       "topic": "A Money Healing Journey with EFT + Reiki",
       "timeBucket": "B4 12PM",
       "phasing": {
-        "before7": 0,
-        "d7": 0,
-        "d6": 0,
-        "d5": 1,
-        "d4": 1,
-        "d3": 2,
-        "d2": 3,
-        "d1": 3,
-        "d0": 2
+        "before7": 10,
+        "d7": null,
+        "d6": null,
+        "d5": null,
+        "d4": null,
+        "d3": null,
+        "d2": null,
+        "d1": null,
+        "d0": null
       },
       "totalRegistrations": 0,
       "phasingDays": 6,
@@ -39660,7 +39085,7 @@
       "pctRevenueVsTarget": 0.0
     },
     {
-      "leader": "Seemaa Dhingra",
+      "leader": "#N/A",
       "target": 10,
       "price": 799,
       "revenueTarget": 7990,
@@ -39674,15 +39099,15 @@
       "topic": "Sai Baba wisdom workshop",
       "timeBucket": "After 12PM",
       "phasing": {
-        "before7": 0,
-        "d7": 0,
-        "d6": 1,
-        "d5": 1,
-        "d4": 1,
-        "d3": 1,
-        "d2": 1,
-        "d1": 2,
-        "d0": 3
+        "before7": 10,
+        "d7": null,
+        "d6": null,
+        "d5": null,
+        "d4": null,
+        "d3": null,
+        "d2": null,
+        "d1": null,
+        "d0": null
       },
       "totalRegistrations": 0,
       "phasingDays": 3,
@@ -39691,7 +39116,7 @@
       "pctRevenueVsTarget": 0.0
     },
     {
-      "leader": "Jyotismita Das",
+      "leader": "#N/A",
       "target": 10,
       "price": 799,
       "revenueTarget": 7990,
@@ -39705,15 +39130,15 @@
       "topic": "Set Your 2027 Intentions With Ho’oponopono",
       "timeBucket": "After 12PM",
       "phasing": {
-        "before7": 0,
-        "d7": 0,
-        "d6": 1,
-        "d5": 1,
-        "d4": 1,
-        "d3": 1,
-        "d2": 1,
-        "d1": 2,
-        "d0": 3
+        "before7": 10,
+        "d7": null,
+        "d6": null,
+        "d5": null,
+        "d4": null,
+        "d3": null,
+        "d2": null,
+        "d1": null,
+        "d0": null
       },
       "totalRegistrations": 1,
       "phasingDays": 3,
