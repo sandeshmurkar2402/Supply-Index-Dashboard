@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T18:45:31Z",
+  "lastUpdated": "2026-12-17T00:48:52Z",
   "sheetName": "Supply_Index_Dashboard",
   "days": [
     {
@@ -984,8 +984,8 @@
       "slotsFilledToday": 17,
       "pctSlotsFilledToday": 0.92,
       "pageViews": {
-        "total1on1": 1637,
-        "slotsAvailable": 1166,
+        "total1on1": 1636,
+        "slotsAvailable": 1165,
         "pctSlotsAvailable": 71.0
       }
     },
@@ -5480,7 +5480,7 @@
       "slotsFilledToday": 27,
       "pctSlotsFilledToday": 0.99,
       "pageViews": {
-        "total1on1": 1778,
+        "total1on1": 1777,
         "slotsAvailable": 1701,
         "pctSlotsAvailable": 96.0
       }
@@ -10065,8 +10065,8 @@
       },
       "categoryBreakdown": [],
       "topLeaderSlots": [],
-      "slotsFilledToday": 41,
-      "pctSlotsFilledToday": 1.41,
+      "slotsFilledToday": 40,
+      "pctSlotsFilledToday": 1.37,
       "pageViews": {
         "total1on1": 1342,
         "slotsAvailable": 1277,
@@ -10285,8 +10285,8 @@
       "slotsFilledToday": 35,
       "pctSlotsFilledToday": 1.06,
       "pageViews": {
-        "total1on1": 1254,
-        "slotsAvailable": 1193,
+        "total1on1": 1253,
+        "slotsAvailable": 1192,
         "pctSlotsAvailable": 95.0
       }
     },
@@ -10494,8 +10494,8 @@
       "slotsFilledToday": 24,
       "pctSlotsFilledToday": 0.93,
       "pageViews": {
-        "total1on1": 1541,
-        "slotsAvailable": 1380,
+        "total1on1": 1540,
+        "slotsAvailable": 1379,
         "pctSlotsAvailable": 90.0
       }
     },
@@ -10884,8 +10884,8 @@
       "slotsFilledToday": 34,
       "pctSlotsFilledToday": 2.07,
       "pageViews": {
-        "total1on1": 1169,
-        "slotsAvailable": 886,
+        "total1on1": 1170,
+        "slotsAvailable": 887,
         "pctSlotsAvailable": 76.0
       }
     },
@@ -11331,11 +11331,11 @@
       },
       "categoryBreakdown": [],
       "topLeaderSlots": [],
-      "slotsFilledToday": 27,
-      "pctSlotsFilledToday": 0.84,
+      "slotsFilledToday": 25,
+      "pctSlotsFilledToday": 0.78,
       "pageViews": {
-        "total1on1": 1145,
-        "slotsAvailable": 912,
+        "total1on1": 1149,
+        "slotsAvailable": 915,
         "pctSlotsAvailable": 80.0
       }
     },
@@ -11346,7 +11346,7 @@
       "groupOnline": {
         "sessions": 5,
         "sessionTarget": 170,
-        "sessionAchieved": 379,
+        "sessionAchieved": 399,
         "phasingTarget": 173,
         "phasingAchieved": 51
       },
@@ -11540,12 +11540,12 @@
       },
       "categoryBreakdown": [],
       "topLeaderSlots": [],
-      "slotsFilledToday": 4,
-      "pctSlotsFilledToday": 0.17,
+      "slotsFilledToday": 29,
+      "pctSlotsFilledToday": 1.22,
       "pageViews": {
-        "total1on1": 90,
-        "slotsAvailable": 78,
-        "pctSlotsAvailable": 87.0
+        "total1on1": 1012,
+        "slotsAvailable": 828,
+        "pctSlotsAvailable": 82.0
       }
     },
     {
@@ -11555,7 +11555,7 @@
       "groupOnline": {
         "sessions": 4,
         "sessionTarget": 80,
-        "sessionAchieved": 80,
+        "sessionAchieved": 100,
         "phasingTarget": 177,
         "phasingAchieved": null
       },
@@ -11740,16 +11740,16 @@
       ],
       "groupMissedTargets": [],
       "oneOnOneSlots": {
-        "leadersWithSlots": null,
-        "leadersAvailableToday": null,
-        "today": 2223,
-        "t1": 1910,
-        "t2": 1673,
-        "t3": 1333,
-        "t4": 920,
-        "t5": 1132,
-        "t6": 1048,
-        "t7": null
+        "leadersWithSlots": 62,
+        "leadersAvailableToday": 53,
+        "today": 2257,
+        "t1": 1932,
+        "t2": 1680,
+        "t3": 1365,
+        "t4": 968,
+        "t5": 1177,
+        "t6": 1093,
+        "t7": 1007
       },
       "categoryBreakdown": [],
       "topLeaderSlots": [],
@@ -11768,7 +11768,7 @@
       "groupOnline": {
         "sessions": 8,
         "sessionTarget": 176,
-        "sessionAchieved": 37,
+        "sessionAchieved": 41,
         "phasingTarget": 181,
         "phasingAchieved": null
       },
@@ -11975,13 +11975,13 @@
       "oneOnOneSlots": {
         "leadersWithSlots": null,
         "leadersAvailableToday": null,
-        "today": 1910,
-        "t1": 1673,
-        "t2": 1333,
-        "t3": 920,
-        "t4": 1132,
-        "t5": 1048,
-        "t6": null,
+        "today": 1932,
+        "t1": 1680,
+        "t2": 1365,
+        "t3": 968,
+        "t4": 1177,
+        "t5": 1093,
+        "t6": 1007,
         "t7": null
       },
       "categoryBreakdown": [],
@@ -12001,14 +12001,14 @@
       "groupOnline": {
         "sessions": 6,
         "sessionTarget": 155,
-        "sessionAchieved": 74,
+        "sessionAchieved": 78,
         "phasingTarget": 152,
         "phasingAchieved": null
       },
       "offline": {
         "sessions": 1,
         "sessionTarget": 200,
-        "sessionAchieved": 71,
+        "sessionAchieved": 74,
         "phasingTarget": 0,
         "phasingAchieved": null
       },
@@ -12188,12 +12188,12 @@
       "oneOnOneSlots": {
         "leadersWithSlots": null,
         "leadersAvailableToday": null,
-        "today": 1673,
-        "t1": 1333,
-        "t2": 920,
-        "t3": 1132,
-        "t4": 1048,
-        "t5": null,
+        "today": 1680,
+        "t1": 1365,
+        "t2": 968,
+        "t3": 1177,
+        "t4": 1093,
+        "t5": 1007,
         "t6": null,
         "t7": null
       },
@@ -12214,7 +12214,7 @@
       "groupOnline": {
         "sessions": 5,
         "sessionTarget": 156,
-        "sessionAchieved": 4,
+        "sessionAchieved": 5,
         "phasingTarget": 136,
         "phasingAchieved": null
       },
@@ -12381,11 +12381,11 @@
       "oneOnOneSlots": {
         "leadersWithSlots": null,
         "leadersAvailableToday": null,
-        "today": 1333,
-        "t1": 920,
-        "t2": 1132,
-        "t3": 1048,
-        "t4": null,
+        "today": 1365,
+        "t1": 968,
+        "t2": 1177,
+        "t3": 1093,
+        "t4": 1007,
         "t5": null,
         "t6": null,
         "t7": null
@@ -12578,10 +12578,10 @@
       "oneOnOneSlots": {
         "leadersWithSlots": null,
         "leadersAvailableToday": null,
-        "today": 920,
-        "t1": 1132,
-        "t2": 1048,
-        "t3": null,
+        "today": 968,
+        "t1": 1177,
+        "t2": 1093,
+        "t3": 1007,
         "t4": null,
         "t5": null,
         "t6": null,
@@ -12763,9 +12763,9 @@
       "oneOnOneSlots": {
         "leadersWithSlots": null,
         "leadersAvailableToday": null,
-        "today": 1132,
-        "t1": 1048,
-        "t2": null,
+        "today": 1177,
+        "t1": 1093,
+        "t2": 1007,
         "t3": null,
         "t4": null,
         "t5": null,
@@ -12789,7 +12789,7 @@
       "groupOnline": {
         "sessions": 6,
         "sessionTarget": 645,
-        "sessionAchieved": 59,
+        "sessionAchieved": 62,
         "phasingTarget": 143,
         "phasingAchieved": null
       },
@@ -12936,8 +12936,8 @@
       "oneOnOneSlots": {
         "leadersWithSlots": null,
         "leadersAvailableToday": null,
-        "today": 1048,
-        "t1": null,
+        "today": 1093,
+        "t1": 1007,
         "t2": null,
         "t3": null,
         "t4": null,
@@ -13081,7 +13081,7 @@
       "oneOnOneSlots": {
         "leadersWithSlots": null,
         "leadersAvailableToday": null,
-        "today": null,
+        "today": 1007,
         "t1": null,
         "t2": null,
         "t3": null,
@@ -13797,7 +13797,7 @@
       "groupOnline": {
         "sessions": 0,
         "sessionTarget": 0,
-        "sessionAchieved": 0,
+        "sessionAchieved": 1,
         "phasingTarget": 32,
         "phasingAchieved": null
       },
@@ -15024,7 +15024,7 @@
       "groupOnline": {
         "sessions": 4,
         "sessionTarget": 13,
-        "sessionAchieved": 0,
+        "sessionAchieved": 1,
         "phasingTarget": 34,
         "phasingAchieved": null
       },
@@ -17536,14 +17536,14 @@
       "groupOnline": {
         "sessions": 0,
         "sessionTarget": 0,
-        "sessionAchieved": 31,
+        "sessionAchieved": 32,
         "phasingTarget": 0,
         "phasingAchieved": null
       },
       "offline": {
         "sessions": 0,
         "sessionTarget": 0,
-        "sessionAchieved": 31,
+        "sessionAchieved": 32,
         "phasingTarget": 0,
         "phasingAchieved": null
       },
@@ -26598,11 +26598,11 @@
         "d1": 25,
         "d0": 25
       },
-      "totalRegistrations": 367,
+      "totalRegistrations": 387,
       "phasingDays": 10,
-      "pctVsTarget": 245.0,
-      "revenueAchieved": 349212,
-      "pctRevenueVsTarget": 291.0
+      "pctVsTarget": 258.0,
+      "revenueAchieved": 367971,
+      "pctRevenueVsTarget": 307.0
     },
     {
       "leader": "Namrata Mane",
@@ -26691,11 +26691,11 @@
         "d1": 2,
         "d0": 3
       },
-      "totalRegistrations": 3,
+      "totalRegistrations": 4,
       "phasingDays": 3,
-      "pctVsTarget": 30.0,
-      "revenueAchieved": 2829,
-      "pctRevenueVsTarget": 35.0
+      "pctVsTarget": 40.0,
+      "revenueAchieved": 3630,
+      "pctRevenueVsTarget": 45.0
     },
     {
       "leader": "Amrita Shah",
@@ -26722,11 +26722,11 @@
         "d1": 20,
         "d0": 15
       },
-      "totalRegistrations": 68,
+      "totalRegistrations": 84,
       "phasingDays": 4,
-      "pctVsTarget": 136.0,
-      "revenueAchieved": 64476,
-      "pctRevenueVsTarget": 161.0
+      "pctVsTarget": 168.0,
+      "revenueAchieved": 79565,
+      "pctRevenueVsTarget": 199.0
     },
     {
       "leader": "Seemaa Dhingra",
@@ -26784,11 +26784,11 @@
         "d1": 3,
         "d0": 3
       },
-      "totalRegistrations": 0,
+      "totalRegistrations": 2,
       "phasingDays": 5,
-      "pctVsTarget": 0.0,
-      "revenueAchieved": 0,
-      "pctRevenueVsTarget": 0.0
+      "pctVsTarget": 20.0,
+      "revenueAchieved": 1855,
+      "pctRevenueVsTarget": 22.0
     },
     {
       "leader": "Meheck Mukherjee",
@@ -26877,11 +26877,11 @@
         "d1": 4,
         "d0": 3
       },
-      "totalRegistrations": 3,
+      "totalRegistrations": 4,
       "phasingDays": 4,
-      "pctVsTarget": 30.0,
-      "revenueAchieved": 2829,
-      "pctRevenueVsTarget": 35.0
+      "pctVsTarget": 40.0,
+      "revenueAchieved": 3772,
+      "pctRevenueVsTarget": 47.0
     },
     {
       "leader": "Dr. Nehaa Jain",
@@ -26970,11 +26970,11 @@
         "d1": 17,
         "d0": 17
       },
-      "totalRegistrations": 28,
+      "totalRegistrations": 29,
       "phasingDays": 10,
-      "pctVsTarget": 28.0,
-      "revenueAchieved": 33712,
-      "pctRevenueVsTarget": 33.0
+      "pctVsTarget": 29.0,
+      "revenueAchieved": 34916,
+      "pctRevenueVsTarget": 34.0
     },
     {
       "leader": "Neha Ranglani",
@@ -27218,11 +27218,11 @@
         "d1": 31,
         "d0": 25
       },
-      "totalRegistrations": 3,
+      "totalRegistrations": 4,
       "phasingDays": 6,
-      "pctVsTarget": 2.0,
-      "revenueAchieved": 3009,
-      "pctRevenueVsTarget": 3.0
+      "pctVsTarget": 3.0,
+      "revenueAchieved": 4012,
+      "pctRevenueVsTarget": 4.0
     },
     {
       "leader": "Preety",
@@ -27342,11 +27342,11 @@
         "d1": 21,
         "d0": 15
       },
-      "totalRegistrations": 2,
+      "totalRegistrations": 3,
       "phasingDays": 11,
       "pctVsTarget": 2.0,
-      "revenueAchieved": 2408,
-      "pctRevenueVsTarget": 2.0
+      "revenueAchieved": 3612,
+      "pctRevenueVsTarget": 3.0
     },
     {
       "leader": "Krupa Shah",
@@ -27869,11 +27869,11 @@
         "d1": 83,
         "d0": 83
       },
-      "totalRegistrations": 50,
+      "totalRegistrations": 53,
       "phasingDays": 10,
-      "pctVsTarget": 10.0,
-      "revenueAchieved": 69108,
-      "pctRevenueVsTarget": 12.0
+      "pctVsTarget": 11.0,
+      "revenueAchieved": 73170,
+      "pctRevenueVsTarget": 13.0
     },
     {
       "leader": "Sheelaa M Bajaj",
