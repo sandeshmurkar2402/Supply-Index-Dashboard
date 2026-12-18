@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T17:31:25Z",
+  "lastUpdated": "2026-12-18T21:44:06Z",
   "sheetName": "Supply_Index_Dashboard",
   "days": [
     {
@@ -11732,20 +11732,20 @@
       "groupOnline": {
         "sessions": 7,
         "sessionTarget": 166,
-        "sessionAchieved": 87,
+        "sessionAchieved": 90,
         "phasingTarget": 126,
-        "phasingAchieved": null
+        "phasingAchieved": 30
       },
       "offline": {
         "sessions": 0,
         "sessionTarget": 0,
         "sessionAchieved": 0,
         "phasingTarget": 0,
-        "phasingAchieved": null
+        "phasingAchieved": 32
       },
       "oneOnOne": {
         "phasingTarget": null,
-        "phasingAchieved": null
+        "phasingAchieved": 8
       },
       "groupLeaderPhasingTargets": [
         {
@@ -11930,12 +11930,12 @@
       },
       "categoryBreakdown": [],
       "topLeaderSlots": [],
-      "slotsFilledToday": null,
-      "pctSlotsFilledToday": null,
+      "slotsFilledToday": 4,
+      "pctSlotsFilledToday": 0.2,
       "pageViews": {
-        "total1on1": null,
-        "slotsAvailable": null,
-        "pctSlotsAvailable": null
+        "total1on1": 143,
+        "slotsAvailable": 118,
+        "pctSlotsAvailable": 83.0
       }
     },
     {
@@ -11945,14 +11945,14 @@
       "groupOnline": {
         "sessions": 5,
         "sessionTarget": 31,
-        "sessionAchieved": 98,
+        "sessionAchieved": 104,
         "phasingTarget": 104,
         "phasingAchieved": null
       },
       "offline": {
         "sessions": 1,
         "sessionTarget": 200,
-        "sessionAchieved": 97,
+        "sessionAchieved": 102,
         "phasingTarget": 0,
         "phasingAchieved": null
       },
@@ -12138,7 +12138,7 @@
       "groupOnline": {
         "sessions": 4,
         "sessionTarget": 31,
-        "sessionAchieved": 4,
+        "sessionAchieved": 5,
         "phasingTarget": 123,
         "phasingAchieved": null
       },
@@ -12512,7 +12512,7 @@
       "groupOnline": {
         "sessions": 5,
         "sessionTarget": 147,
-        "sessionAchieved": 12,
+        "sessionAchieved": 13,
         "phasingTarget": 194,
         "phasingAchieved": null
       },
@@ -12697,7 +12697,7 @@
       "groupOnline": {
         "sessions": 6,
         "sessionTarget": 645,
-        "sessionAchieved": 131,
+        "sessionAchieved": 147,
         "phasingTarget": 155,
         "phasingAchieved": null
       },
@@ -13228,7 +13228,7 @@
       "groupOnline": {
         "sessions": 6,
         "sessionTarget": 191,
-        "sessionAchieved": 30,
+        "sessionAchieved": 32,
         "phasingTarget": 109,
         "phasingAchieved": null
       },
@@ -15786,7 +15786,7 @@
       "groupOnline": {
         "sessions": 6,
         "sessionTarget": 24,
-        "sessionAchieved": 0,
+        "sessionAchieved": 1,
         "phasingTarget": 46,
         "phasingAchieved": null
       },
@@ -28719,11 +28719,11 @@
         "d1": 2,
         "d0": 3
       },
-      "totalRegistrations": 5,
+      "totalRegistrations": 6,
       "phasingDays": 3,
-      "pctVsTarget": 50.0,
-      "revenueAchieved": 5366,
-      "pctRevenueVsTarget": 63.0
+      "pctVsTarget": 60.0,
+      "revenueAchieved": 6369,
+      "pctRevenueVsTarget": 75.0
     },
     {
       "leader": "Avrril Quadros",
@@ -28750,11 +28750,11 @@
         "d1": 17,
         "d0": 17
       },
-      "totalRegistrations": 61,
+      "totalRegistrations": 62,
       "phasingDays": 10,
-      "pctVsTarget": 61.0,
-      "revenueAchieved": 73444,
-      "pctRevenueVsTarget": 72.0
+      "pctVsTarget": 62.0,
+      "revenueAchieved": 74648,
+      "pctRevenueVsTarget": 73.0
     },
     {
       "leader": "Neha Ranglani",
@@ -28781,11 +28781,11 @@
         "d1": 5,
         "d0": 8
       },
-      "totalRegistrations": 6,
+      "totalRegistrations": 7,
       "phasingDays": 3,
-      "pctVsTarget": 24.0,
-      "revenueAchieved": 5024,
-      "pctRevenueVsTarget": 24.0
+      "pctVsTarget": 28.0,
+      "revenueAchieved": 6027,
+      "pctRevenueVsTarget": 28.0
     },
     {
       "leader": "Ruchika Uppal",
@@ -29091,11 +29091,11 @@
         "d1": 3,
         "d0": 3
       },
-      "totalRegistrations": 3,
+      "totalRegistrations": 4,
       "phasingDays": 5,
-      "pctVsTarget": 30.0,
-      "revenueAchieved": 2829,
-      "pctRevenueVsTarget": 35.0
+      "pctVsTarget": 40.0,
+      "revenueAchieved": 3772,
+      "pctRevenueVsTarget": 47.0
     },
     {
       "leader": "Meenakshi Mishra",
@@ -29370,11 +29370,11 @@
         "d1": 38,
         "d0": 38
       },
-      "totalRegistrations": 10,
+      "totalRegistrations": 11,
       "phasingDays": 5,
-      "pctVsTarget": 8.0,
-      "revenueAchieved": 10030,
-      "pctRevenueVsTarget": 9.0
+      "pctVsTarget": 9.0,
+      "revenueAchieved": 11033,
+      "pctRevenueVsTarget": 10.0
     },
     {
       "leader": "Shilpa Goel",
@@ -29556,11 +29556,11 @@
         "d1": 83,
         "d0": 83
       },
-      "totalRegistrations": 102,
+      "totalRegistrations": 110,
       "phasingDays": 10,
-      "pctVsTarget": 20.0,
-      "revenueAchieved": 139535,
-      "pctRevenueVsTarget": 24.0
+      "pctVsTarget": 22.0,
+      "revenueAchieved": 150306,
+      "pctRevenueVsTarget": 26.0
     },
     {
       "leader": "Sheelaa M Bajaj",
@@ -29587,11 +29587,11 @@
         "d1": 17,
         "d0": 17
       },
-      "totalRegistrations": 27,
+      "totalRegistrations": 35,
       "phasingDays": 10,
-      "pctVsTarget": 27.0,
-      "revenueAchieved": 27458,
-      "pctRevenueVsTarget": 32.0
+      "pctVsTarget": 35.0,
+      "revenueAchieved": 35487,
+      "pctRevenueVsTarget": 42.0
     },
     {
       "leader": "Krishna Pad Das",
@@ -29959,11 +29959,11 @@
         "d1": 25,
         "d0": 25
       },
-      "totalRegistrations": 28,
+      "totalRegistrations": 30,
       "phasingDays": 10,
-      "pctVsTarget": 19.0,
-      "revenueAchieved": 56965,
-      "pctRevenueVsTarget": 22.0
+      "pctVsTarget": 20.0,
+      "revenueAchieved": 60962,
+      "pctRevenueVsTarget": 24.0
     },
     {
       "leader": "Rhea Mathew",
