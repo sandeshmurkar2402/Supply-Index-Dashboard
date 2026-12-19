@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T07:37:11Z",
+  "lastUpdated": "2026-12-19T13:56:24Z",
   "sheetName": "Supply_Index_Dashboard",
   "days": [
     {
@@ -15316,14 +15316,14 @@
       "groupOnline": {
         "sessions": 5,
         "sessionTarget": 31,
-        "sessionAchieved": 111,
+        "sessionAchieved": 128,
         "phasingTarget": 104,
         "phasingAchieved": null
       },
       "offline": {
         "sessions": 1,
         "sessionTarget": 200,
-        "sessionAchieved": 105,
+        "sessionAchieved": 116,
         "phasingTarget": 0,
         "phasingAchieved": null
       },
@@ -15739,7 +15739,7 @@
       "groupOnline": {
         "sessions": 6,
         "sessionTarget": 42,
-        "sessionAchieved": 10,
+        "sessionAchieved": 11,
         "phasingTarget": 201,
         "phasingAchieved": null
       },
@@ -15932,7 +15932,7 @@
       "groupOnline": {
         "sessions": 5,
         "sessionTarget": 147,
-        "sessionAchieved": 13,
+        "sessionAchieved": 18,
         "phasingTarget": 194,
         "phasingAchieved": null
       },
@@ -16117,7 +16117,7 @@
       "groupOnline": {
         "sessions": 6,
         "sessionTarget": 645,
-        "sessionAchieved": 165,
+        "sessionAchieved": 195,
         "phasingTarget": 155,
         "phasingAchieved": null
       },
@@ -16648,7 +16648,7 @@
       "groupOnline": {
         "sessions": 6,
         "sessionTarget": 191,
-        "sessionAchieved": 33,
+        "sessionAchieved": 36,
         "phasingTarget": 109,
         "phasingAchieved": null
       },
@@ -16833,7 +16833,7 @@
       "groupOnline": {
         "sessions": 4,
         "sessionTarget": 120,
-        "sessionAchieved": 13,
+        "sessionAchieved": 14,
         "phasingTarget": 104,
         "phasingAchieved": null
       },
@@ -17167,7 +17167,7 @@
       "groupOnline": {
         "sessions": 5,
         "sessionTarget": 106,
-        "sessionAchieved": 6,
+        "sessionAchieved": 7,
         "phasingTarget": 125,
         "phasingAchieved": null
       },
@@ -18225,10 +18225,6 @@
           "value": 1
         },
         {
-          "name": "Sonika Vickraman",
-          "value": 1
-        },
-        {
           "name": "Nishi Shah",
           "value": 1
         },
@@ -18402,10 +18398,6 @@
           "value": 1
         },
         {
-          "name": "Sonika Vickraman",
-          "value": 1
-        },
-        {
           "name": "Nishi Shah",
           "value": 1
         },
@@ -18487,7 +18479,7 @@
         "sessions": 5,
         "sessionTarget": 94,
         "sessionAchieved": 1,
-        "phasingTarget": 130,
+        "phasingTarget": 129,
         "phasingAchieved": null
       },
       "offline": {
@@ -18575,10 +18567,6 @@
           "value": 1
         },
         {
-          "name": "Sonika Vickraman",
-          "value": 1
-        },
-        {
           "name": "Nishi Shah",
           "value": 1
         },
@@ -18660,7 +18648,7 @@
         "sessions": 7,
         "sessionTarget": 623,
         "sessionAchieved": 1,
-        "phasingTarget": 131,
+        "phasingTarget": 130,
         "phasingAchieved": null
       },
       "offline": {
@@ -18749,10 +18737,6 @@
         },
         {
           "name": "Peyush Bhatia",
-          "value": 1
-        },
-        {
-          "name": "Sonika Vickraman",
           "value": 1
         },
         {
@@ -18921,10 +18905,6 @@
           "value": 1
         },
         {
-          "name": "Sonika Vickraman",
-          "value": 1
-        },
-        {
           "name": "Nishi Shah",
           "value": 1
         },
@@ -19019,8 +18999,8 @@
       "dayName": "Saturday",
       "month": "Jan-27",
       "groupOnline": {
-        "sessions": 5,
-        "sessionTarget": 13,
+        "sessions": 4,
+        "sessionTarget": 12,
         "sessionAchieved": 1,
         "phasingTarget": 36,
         "phasingAchieved": null
@@ -19118,10 +19098,6 @@
           "value": 1
         },
         {
-          "name": "Sonika Vickraman",
-          "value": 1
-        },
-        {
           "name": "Nishi Shah",
           "value": 1
         },
@@ -19155,10 +19131,6 @@
         }
       ],
       "groupLeaderTargets": [
-        {
-          "name": "Sonika Vickraman",
-          "value": 1
-        },
         {
           "name": "Nishi Shah",
           "value": 1
@@ -32263,11 +32235,11 @@
         "d1": 2,
         "d0": 3
       },
-      "totalRegistrations": 1,
+      "totalRegistrations": 5,
       "phasingDays": 3,
-      "pctVsTarget": 11.0,
-      "revenueAchieved": 943,
-      "pctRevenueVsTarget": 13.0
+      "pctVsTarget": 56.0,
+      "revenueAchieved": 4715,
+      "pctRevenueVsTarget": 66.0
     },
     {
       "leader": "Megh and Govind",
@@ -32604,11 +32576,11 @@
         "d1": 2,
         "d0": 3
       },
-      "totalRegistrations": 2,
+      "totalRegistrations": 3,
       "phasingDays": 3,
-      "pctVsTarget": 20.0,
-      "revenueAchieved": 1886,
-      "pctRevenueVsTarget": 24.0
+      "pctVsTarget": 30.0,
+      "revenueAchieved": 2829,
+      "pctRevenueVsTarget": 35.0
     },
     {
       "leader": "Poonam Dhandania",
@@ -32790,11 +32762,11 @@
         "d1": 38,
         "d0": 38
       },
-      "totalRegistrations": 11,
+      "totalRegistrations": 16,
       "phasingDays": 5,
-      "pctVsTarget": 9.0,
-      "revenueAchieved": 11033,
-      "pctRevenueVsTarget": 10.0
+      "pctVsTarget": 13.0,
+      "revenueAchieved": 16048,
+      "pctRevenueVsTarget": 15.0
     },
     {
       "leader": "Shilpa Goel",
@@ -32976,11 +32948,11 @@
         "d1": 83,
         "d0": 83
       },
-      "totalRegistrations": 118,
+      "totalRegistrations": 124,
       "phasingDays": 10,
-      "pctVsTarget": 24.0,
-      "revenueAchieved": 161566,
-      "pctRevenueVsTarget": 28.0
+      "pctVsTarget": 25.0,
+      "revenueAchieved": 169636,
+      "pctRevenueVsTarget": 30.0
     },
     {
       "leader": "Sheelaa M Bajaj",
@@ -33007,11 +32979,11 @@
         "d1": 17,
         "d0": 17
       },
-      "totalRegistrations": 44,
+      "totalRegistrations": 68,
       "phasingDays": 10,
-      "pctVsTarget": 44.0,
-      "revenueAchieved": 44513,
-      "pctRevenueVsTarget": 52.0
+      "pctVsTarget": 68.0,
+      "revenueAchieved": 68583,
+      "pctRevenueVsTarget": 81.0
     },
     {
       "leader": "Krishna Pad Das",
@@ -33379,11 +33351,11 @@
         "d1": 25,
         "d0": 25
       },
-      "totalRegistrations": 31,
+      "totalRegistrations": 34,
       "phasingDays": 10,
-      "pctVsTarget": 21.0,
-      "revenueAchieved": 62972,
-      "pctRevenueVsTarget": 25.0
+      "pctVsTarget": 23.0,
+      "revenueAchieved": 69001,
+      "pctRevenueVsTarget": 27.0
     },
     {
       "leader": "Rhea Mathew",
@@ -33565,11 +33537,11 @@
         "d1": 8,
         "d0": 6
       },
-      "totalRegistrations": 12,
+      "totalRegistrations": 13,
       "phasingDays": 11,
-      "pctVsTarget": 24.0,
-      "revenueAchieved": 18060,
-      "pctRevenueVsTarget": 28.0
+      "pctVsTarget": 26.0,
+      "revenueAchieved": 19565,
+      "pctRevenueVsTarget": 31.0
     },
     {
       "leader": "Shalini Chugh",
@@ -33844,11 +33816,11 @@
         "d1": 4,
         "d0": 3
       },
-      "totalRegistrations": 1,
+      "totalRegistrations": 2,
       "phasingDays": 4,
-      "pctVsTarget": 10.0,
-      "revenueAchieved": 1003,
-      "pctRevenueVsTarget": 12.0
+      "pctVsTarget": 20.0,
+      "revenueAchieved": 2006,
+      "pctRevenueVsTarget": 24.0
     },
     {
       "leader": "Damini Grover",
