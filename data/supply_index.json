@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T05:58:14Z",
+  "lastUpdated": "2026-12-20T11:57:02Z",
   "sheetName": "Supply_Index_Dashboard",
   "days": [
     {
@@ -15558,7 +15558,7 @@
       "groupOnline": {
         "sessions": 4,
         "sessionTarget": 31,
-        "sessionAchieved": 5,
+        "sessionAchieved": 6,
         "phasingTarget": 123,
         "phasingAchieved": null
       },
@@ -16146,7 +16146,7 @@
       "groupOnline": {
         "sessions": 6,
         "sessionTarget": 645,
-        "sessionAchieved": 227,
+        "sessionAchieved": 259,
         "phasingTarget": 155,
         "phasingAchieved": null
       },
@@ -16496,7 +16496,7 @@
       "groupOnline": {
         "sessions": 4,
         "sessionTarget": 31,
-        "sessionAchieved": 1,
+        "sessionAchieved": 2,
         "phasingTarget": 86,
         "phasingAchieved": null
       },
@@ -16677,7 +16677,7 @@
       "groupOnline": {
         "sessions": 6,
         "sessionTarget": 191,
-        "sessionAchieved": 37,
+        "sessionAchieved": 38,
         "phasingTarget": 109,
         "phasingAchieved": null
       },
@@ -16862,7 +16862,7 @@
       "groupOnline": {
         "sessions": 4,
         "sessionTarget": 120,
-        "sessionAchieved": 16,
+        "sessionAchieved": 19,
         "phasingTarget": 104,
         "phasingAchieved": null
       },
@@ -22683,14 +22683,14 @@
       "groupOnline": {
         "sessions": 3,
         "sessionTarget": 1,
-        "sessionAchieved": 35,
+        "sessionAchieved": 36,
         "phasingTarget": 34,
         "phasingAchieved": null
       },
       "offline": {
         "sessions": 3,
         "sessionTarget": 370,
-        "sessionAchieved": 35,
+        "sessionAchieved": 36,
         "phasingTarget": 0,
         "phasingAchieved": null
       },
@@ -32481,11 +32481,11 @@
         "d1": 2,
         "d0": 3
       },
-      "totalRegistrations": 1,
+      "totalRegistrations": 2,
       "phasingDays": 3,
-      "pctVsTarget": 10.0,
-      "revenueAchieved": 943,
-      "pctRevenueVsTarget": 12.0
+      "pctVsTarget": 20.0,
+      "revenueAchieved": 2357,
+      "pctRevenueVsTarget": 29.0
     },
     {
       "leader": "Krupa Shah",
@@ -32977,11 +32977,11 @@
         "d1": 83,
         "d0": 83
       },
-      "totalRegistrations": 131,
+      "totalRegistrations": 143,
       "phasingDays": 10,
-      "pctVsTarget": 26.0,
-      "revenueAchieved": 180551,
-      "pctRevenueVsTarget": 32.0
+      "pctVsTarget": 29.0,
+      "revenueAchieved": 197196,
+      "pctRevenueVsTarget": 35.0
     },
     {
       "leader": "Sheelaa M Bajaj",
@@ -33008,11 +33008,11 @@
         "d1": 17,
         "d0": 17
       },
-      "totalRegistrations": 93,
+      "totalRegistrations": 113,
       "phasingDays": 10,
-      "pctVsTarget": 93.0,
-      "revenueAchieved": 94032,
-      "pctRevenueVsTarget": 111.0
+      "pctVsTarget": 113.0,
+      "revenueAchieved": 114095,
+      "pctRevenueVsTarget": 134.0
     },
     {
       "leader": "Krishna Pad Das",
@@ -33225,11 +33225,11 @@
         "d1": 4,
         "d0": 3
       },
-      "totalRegistrations": 0,
+      "totalRegistrations": 1,
       "phasingDays": 4,
-      "pctVsTarget": 0.0,
-      "revenueAchieved": 0,
-      "pctRevenueVsTarget": 0.0
+      "pctVsTarget": 10.0,
+      "revenueAchieved": 943,
+      "pctRevenueVsTarget": 12.0
     },
     {
       "leader": "Vidhya K",
@@ -33380,11 +33380,11 @@
         "d1": 25,
         "d0": 25
       },
-      "totalRegistrations": 34,
+      "totalRegistrations": 35,
       "phasingDays": 10,
       "pctVsTarget": 23.0,
-      "revenueAchieved": 68981,
-      "pctRevenueVsTarget": 27.0
+      "revenueAchieved": 70991,
+      "pctRevenueVsTarget": 28.0
     },
     {
       "leader": "Rhea Mathew",
@@ -33566,11 +33566,11 @@
         "d1": 8,
         "d0": 6
       },
-      "totalRegistrations": 15,
+      "totalRegistrations": 18,
       "phasingDays": 11,
-      "pctVsTarget": 30.0,
-      "revenueAchieved": 22575,
-      "pctRevenueVsTarget": 35.0
+      "pctVsTarget": 36.0,
+      "revenueAchieved": 27090,
+      "pctRevenueVsTarget": 42.0
     },
     {
       "leader": "Shalini Chugh",
