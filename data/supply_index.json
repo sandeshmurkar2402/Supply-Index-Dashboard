@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T11:57:02Z",
+  "lastUpdated": "2026-12-20T17:09:02Z",
   "sheetName": "Supply_Index_Dashboard",
   "days": [
     {
@@ -15558,7 +15558,7 @@
       "groupOnline": {
         "sessions": 4,
         "sessionTarget": 31,
-        "sessionAchieved": 6,
+        "sessionAchieved": 8,
         "phasingTarget": 123,
         "phasingAchieved": null
       },
@@ -15768,7 +15768,7 @@
       "groupOnline": {
         "sessions": 6,
         "sessionTarget": 42,
-        "sessionAchieved": 16,
+        "sessionAchieved": 20,
         "phasingTarget": 201,
         "phasingAchieved": null
       },
@@ -16146,7 +16146,7 @@
       "groupOnline": {
         "sessions": 6,
         "sessionTarget": 645,
-        "sessionAchieved": 259,
+        "sessionAchieved": 273,
         "phasingTarget": 155,
         "phasingAchieved": null
       },
@@ -16677,7 +16677,7 @@
       "groupOnline": {
         "sessions": 6,
         "sessionTarget": 191,
-        "sessionAchieved": 38,
+        "sessionAchieved": 39,
         "phasingTarget": 109,
         "phasingAchieved": null
       },
@@ -17647,7 +17647,7 @@
       "groupOnline": {
         "sessions": 0,
         "sessionTarget": 0,
-        "sessionAchieved": 0,
+        "sessionAchieved": 1,
         "phasingTarget": 75,
         "phasingAchieved": null
       },
@@ -19207,7 +19207,7 @@
       "groupOnline": {
         "sessions": 6,
         "sessionTarget": 24,
-        "sessionAchieved": 1,
+        "sessionAchieved": 2,
         "phasingTarget": 46,
         "phasingAchieved": null
       },
@@ -19384,7 +19384,7 @@
       "groupOnline": {
         "sessions": 4,
         "sessionTarget": 29,
-        "sessionAchieved": 0,
+        "sessionAchieved": 1,
         "phasingTarget": 127,
         "phasingAchieved": null
       },
@@ -32512,11 +32512,11 @@
         "d1": 3,
         "d0": 3
       },
-      "totalRegistrations": 4,
+      "totalRegistrations": 6,
       "phasingDays": 5,
-      "pctVsTarget": 40.0,
-      "revenueAchieved": 3772,
-      "pctRevenueVsTarget": 47.0
+      "pctVsTarget": 60.0,
+      "revenueAchieved": 5658,
+      "pctRevenueVsTarget": 71.0
     },
     {
       "leader": "Meenakshi Mishra",
@@ -32636,11 +32636,11 @@
         "d1": 2,
         "d0": 3
       },
-      "totalRegistrations": 0,
+      "totalRegistrations": 1,
       "phasingDays": 3,
-      "pctVsTarget": 0.0,
-      "revenueAchieved": 0,
-      "pctRevenueVsTarget": 0.0
+      "pctVsTarget": 10.0,
+      "revenueAchieved": 1414,
+      "pctRevenueVsTarget": 18.0
     },
     {
       "leader": "Sonika Vickraman",
@@ -32667,11 +32667,11 @@
         "d1": 4,
         "d0": 3
       },
-      "totalRegistrations": 1,
+      "totalRegistrations": 2,
       "phasingDays": 4,
-      "pctVsTarget": 10.0,
-      "revenueAchieved": 943,
-      "pctRevenueVsTarget": 12.0
+      "pctVsTarget": 20.0,
+      "revenueAchieved": 1886,
+      "pctRevenueVsTarget": 24.0
     },
     {
       "leader": "Dimple Desai",
@@ -32977,11 +32977,11 @@
         "d1": 83,
         "d0": 83
       },
-      "totalRegistrations": 143,
+      "totalRegistrations": 151,
       "phasingDays": 10,
-      "pctVsTarget": 29.0,
-      "revenueAchieved": 197196,
-      "pctRevenueVsTarget": 35.0
+      "pctVsTarget": 30.0,
+      "revenueAchieved": 207972,
+      "pctRevenueVsTarget": 36.0
     },
     {
       "leader": "Sheelaa M Bajaj",
@@ -33008,11 +33008,11 @@
         "d1": 17,
         "d0": 17
       },
-      "totalRegistrations": 113,
+      "totalRegistrations": 119,
       "phasingDays": 10,
-      "pctVsTarget": 113.0,
-      "revenueAchieved": 114095,
-      "pctRevenueVsTarget": 134.0
+      "pctVsTarget": 119.0,
+      "revenueAchieved": 119995,
+      "pctRevenueVsTarget": 141.0
     },
     {
       "leader": "Krishna Pad Das",
@@ -33380,11 +33380,11 @@
         "d1": 25,
         "d0": 25
       },
-      "totalRegistrations": 35,
+      "totalRegistrations": 36,
       "phasingDays": 10,
-      "pctVsTarget": 23.0,
-      "revenueAchieved": 70991,
-      "pctRevenueVsTarget": 28.0
+      "pctVsTarget": 24.0,
+      "revenueAchieved": 73000,
+      "pctRevenueVsTarget": 29.0
     },
     {
       "leader": "Rhea Mathew",
