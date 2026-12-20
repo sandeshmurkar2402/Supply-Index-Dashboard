@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T00:41:47Z",
+  "lastUpdated": "2026-12-20T05:58:14Z",
   "sheetName": "Supply_Index_Dashboard",
   "days": [
     {
@@ -15318,7 +15318,7 @@
         "sessionTarget": 31,
         "sessionAchieved": 129,
         "phasingTarget": 104,
-        "phasingAchieved": 21
+        "phasingAchieved": 126
       },
       "offline": {
         "sessions": 1,
@@ -15329,7 +15329,7 @@
       },
       "oneOnOne": {
         "phasingTarget": null,
-        "phasingAchieved": 5
+        "phasingAchieved": 44
       },
       "groupLeaderPhasingTargets": [
         {
@@ -15768,7 +15768,7 @@
       "groupOnline": {
         "sessions": 6,
         "sessionTarget": 42,
-        "sessionAchieved": 14,
+        "sessionAchieved": 16,
         "phasingTarget": 201,
         "phasingAchieved": null
       },
@@ -16146,7 +16146,7 @@
       "groupOnline": {
         "sessions": 6,
         "sessionTarget": 645,
-        "sessionAchieved": 219,
+        "sessionAchieved": 227,
         "phasingTarget": 155,
         "phasingAchieved": null
       },
@@ -16862,7 +16862,7 @@
       "groupOnline": {
         "sessions": 4,
         "sessionTarget": 120,
-        "sessionAchieved": 15,
+        "sessionAchieved": 16,
         "phasingTarget": 104,
         "phasingAchieved": null
       },
@@ -32605,11 +32605,11 @@
         "d1": 2,
         "d0": 3
       },
-      "totalRegistrations": 5,
+      "totalRegistrations": 6,
       "phasingDays": 3,
-      "pctVsTarget": 50.0,
-      "revenueAchieved": 4715,
-      "pctRevenueVsTarget": 59.0
+      "pctVsTarget": 60.0,
+      "revenueAchieved": 5658,
+      "pctRevenueVsTarget": 71.0
     },
     {
       "leader": "Poonam Dhandania",
@@ -32667,11 +32667,11 @@
         "d1": 4,
         "d0": 3
       },
-      "totalRegistrations": 0,
+      "totalRegistrations": 1,
       "phasingDays": 4,
-      "pctVsTarget": 0.0,
-      "revenueAchieved": 0,
-      "pctRevenueVsTarget": 0.0
+      "pctVsTarget": 10.0,
+      "revenueAchieved": 943,
+      "pctRevenueVsTarget": 12.0
     },
     {
       "leader": "Dimple Desai",
@@ -32977,11 +32977,11 @@
         "d1": 83,
         "d0": 83
       },
-      "totalRegistrations": 128,
+      "totalRegistrations": 131,
       "phasingDays": 10,
       "pctVsTarget": 26.0,
-      "revenueAchieved": 176516,
-      "pctRevenueVsTarget": 31.0
+      "revenueAchieved": 180551,
+      "pctRevenueVsTarget": 32.0
     },
     {
       "leader": "Sheelaa M Bajaj",
@@ -33008,11 +33008,11 @@
         "d1": 17,
         "d0": 17
       },
-      "totalRegistrations": 88,
+      "totalRegistrations": 93,
       "phasingDays": 10,
-      "pctVsTarget": 88.0,
-      "revenueAchieved": 89019,
-      "pctRevenueVsTarget": 105.0
+      "pctVsTarget": 93.0,
+      "revenueAchieved": 94032,
+      "pctRevenueVsTarget": 111.0
     },
     {
       "leader": "Krishna Pad Das",
@@ -33566,11 +33566,11 @@
         "d1": 8,
         "d0": 6
       },
-      "totalRegistrations": 14,
+      "totalRegistrations": 15,
       "phasingDays": 11,
-      "pctVsTarget": 28.0,
-      "revenueAchieved": 21070,
-      "pctRevenueVsTarget": 33.0
+      "pctVsTarget": 30.0,
+      "revenueAchieved": 22575,
+      "pctRevenueVsTarget": 35.0
     },
     {
       "leader": "Shalini Chugh",
