@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T17:09:02Z",
+  "lastUpdated": "2026-12-20T21:17:53Z",
   "sheetName": "Supply_Index_Dashboard",
   "days": [
     {
@@ -15560,18 +15560,18 @@
         "sessionTarget": 31,
         "sessionAchieved": 8,
         "phasingTarget": 123,
-        "phasingAchieved": null
+        "phasingAchieved": 17
       },
       "offline": {
         "sessions": 0,
         "sessionTarget": 0,
         "sessionAchieved": 0,
         "phasingTarget": 0,
-        "phasingAchieved": null
+        "phasingAchieved": 1
       },
       "oneOnOne": {
         "phasingTarget": null,
-        "phasingAchieved": null
+        "phasingAchieved": 2
       },
       "groupLeaderPhasingTargets": [
         {
@@ -15753,12 +15753,12 @@
           "slots": 3
         }
       ],
-      "slotsFilledToday": null,
-      "pctSlotsFilledToday": null,
+      "slotsFilledToday": 19,
+      "pctSlotsFilledToday": 1.22,
       "pageViews": {
-        "total1on1": null,
-        "slotsAvailable": null,
-        "pctSlotsAvailable": null
+        "total1on1": 61,
+        "slotsAvailable": 55,
+        "pctSlotsAvailable": 90.0
       }
     },
     {
