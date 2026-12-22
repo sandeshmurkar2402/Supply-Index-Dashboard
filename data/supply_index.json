@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T15:40:50Z",
+  "lastUpdated": "2026-12-22T21:17:39Z",
   "sheetName": "Supply_Index_Dashboard",
   "days": [
     {
@@ -17067,18 +17067,18 @@
         "sessionTarget": 146,
         "sessionAchieved": 45,
         "phasingTarget": 199,
-        "phasingAchieved": null
+        "phasingAchieved": 30
       },
       "offline": {
         "sessions": 0,
         "sessionTarget": 0,
         "sessionAchieved": 0,
         "phasingTarget": 0,
-        "phasingAchieved": null
+        "phasingAchieved": 4
       },
       "oneOnOne": {
         "phasingTarget": null,
-        "phasingAchieved": null
+        "phasingAchieved": 4
       },
       "groupLeaderPhasingTargets": [
         {
@@ -17228,7 +17228,20 @@
           "value": 1
         }
       ],
-      "groupMissedTargets": [],
+      "groupMissedTargets": [
+        {
+          "name": "Bhairavi Mehta",
+          "missed": 10
+        },
+        {
+          "name": "Vaishnavi Jairam",
+          "missed": 103
+        },
+        {
+          "name": "Peyush Bhatia",
+          "missed": 1
+        }
+      ],
       "oneOnOneSlots": {
         "leadersWithSlots": 72,
         "leadersAvailableToday": 63,
@@ -17288,12 +17301,12 @@
           "slots": 38
         }
       ],
-      "slotsFilledToday": null,
-      "pctSlotsFilledToday": null,
+      "slotsFilledToday": 0,
+      "pctSlotsFilledToday": 0.0,
       "pageViews": {
-        "total1on1": null,
-        "slotsAvailable": null,
-        "pctSlotsAvailable": null
+        "total1on1": 66,
+        "slotsAvailable": 54,
+        "pctSlotsAvailable": 82.0
       }
     },
     {
