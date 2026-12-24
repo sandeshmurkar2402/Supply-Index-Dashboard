@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T17:10:08Z",
+  "lastUpdated": "2026-12-24T22:37:05Z",
   "sheetName": "Supply_Index_Dashboard",
   "days": [
     {
@@ -17567,20 +17567,20 @@
       "groupOnline": {
         "sessions": 4,
         "sessionTarget": 31,
-        "sessionAchieved": 22,
+        "sessionAchieved": 24,
         "phasingTarget": 83,
-        "phasingAchieved": null
+        "phasingAchieved": 25
       },
       "offline": {
         "sessions": 0,
         "sessionTarget": 0,
         "sessionAchieved": 0,
         "phasingTarget": 0,
-        "phasingAchieved": null
+        "phasingAchieved": 5
       },
       "oneOnOne": {
         "phasingTarget": null,
-        "phasingAchieved": null
+        "phasingAchieved": 0
       },
       "groupLeaderPhasingTargets": [
         {
@@ -17726,7 +17726,16 @@
           "value": 10
         }
       ],
-      "groupMissedTargets": [],
+      "groupMissedTargets": [
+        {
+          "name": "Jyoti Soni",
+          "missed": 10
+        },
+        {
+          "name": "Poonam Dhandania",
+          "missed": 6
+        }
+      ],
       "oneOnOneSlots": {
         "leadersWithSlots": 71,
         "leadersAvailableToday": 55,
@@ -17783,11 +17792,11 @@
         }
       ],
       "slotsFilledToday": null,
-      "pctSlotsFilledToday": null,
+      "pctSlotsFilledToday": 0.0,
       "pageViews": {
-        "total1on1": null,
-        "slotsAvailable": null,
-        "pctSlotsAvailable": null
+        "total1on1": 41,
+        "slotsAvailable": 37,
+        "pctSlotsAvailable": 90.0
       }
     },
     {
@@ -17982,7 +17991,7 @@
       "groupOnline": {
         "sessions": 6,
         "sessionTarget": 191,
-        "sessionAchieved": 86,
+        "sessionAchieved": 90,
         "phasingTarget": 114,
         "phasingAchieved": null
       },
@@ -18183,7 +18192,7 @@
       "groupOnline": {
         "sessions": 4,
         "sessionTarget": 120,
-        "sessionAchieved": 61,
+        "sessionAchieved": 67,
         "phasingTarget": 109,
         "phasingAchieved": null
       },
@@ -18368,7 +18377,7 @@
       "groupOnline": {
         "sessions": 7,
         "sessionTarget": 76,
-        "sessionAchieved": 27,
+        "sessionAchieved": 30,
         "phasingTarget": 105,
         "phasingAchieved": null
       },
@@ -19800,7 +19809,7 @@
       "groupOnline": {
         "sessions": 5,
         "sessionTarget": 272,
-        "sessionAchieved": 4,
+        "sessionAchieved": 8,
         "phasingTarget": 194,
         "phasingAchieved": null
       },
@@ -20214,7 +20223,7 @@
       "groupOnline": {
         "sessions": 7,
         "sessionTarget": 623,
-        "sessionAchieved": 16,
+        "sessionAchieved": 22,
         "phasingTarget": 140,
         "phasingAchieved": null
       },
@@ -25117,14 +25126,14 @@
       "groupOnline": {
         "sessions": 3,
         "sessionTarget": 12,
-        "sessionAchieved": 57,
+        "sessionAchieved": 59,
         "phasingTarget": 58,
         "phasingAchieved": null
       },
       "offline": {
         "sessions": 3,
         "sessionTarget": 420,
-        "sessionAchieved": 57,
+        "sessionAchieved": 59,
         "phasingTarget": 0,
         "phasingAchieved": null
       },
@@ -35551,11 +35560,11 @@
         "d1": 3,
         "d0": 3
       },
-      "totalRegistrations": 12,
+      "totalRegistrations": 14,
       "phasingDays": 5,
-      "pctVsTarget": 120.0,
-      "revenueAchieved": 12036,
-      "pctRevenueVsTarget": 142.0
+      "pctVsTarget": 140.0,
+      "revenueAchieved": 14042,
+      "pctRevenueVsTarget": 165.0
     },
     {
       "leader": "Setu Gokani",
@@ -35799,11 +35808,11 @@
         "d1": 25,
         "d0": 25
       },
-      "totalRegistrations": 76,
+      "totalRegistrations": 80,
       "phasingDays": 10,
-      "pctVsTarget": 51.0,
-      "revenueAchieved": 153714,
-      "pctRevenueVsTarget": 60.0
+      "pctVsTarget": 53.0,
+      "revenueAchieved": 161723,
+      "pctRevenueVsTarget": 63.0
     },
     {
       "leader": "Rhea Mathew",
@@ -35923,11 +35932,11 @@
         "d1": 20,
         "d0": 15
       },
-      "totalRegistrations": 11,
+      "totalRegistrations": 14,
       "phasingDays": 4,
-      "pctVsTarget": 22.0,
-      "revenueAchieved": 10373,
-      "pctRevenueVsTarget": 26.0
+      "pctVsTarget": 28.0,
+      "revenueAchieved": 13202,
+      "pctRevenueVsTarget": 33.0
     },
     {
       "leader": "Ambika Ganesh",
@@ -35985,11 +35994,11 @@
         "d1": 8,
         "d0": 6
       },
-      "totalRegistrations": 48,
+      "totalRegistrations": 51,
       "phasingDays": 11,
-      "pctVsTarget": 96.0,
-      "revenueAchieved": 72240,
-      "pctRevenueVsTarget": 113.0
+      "pctVsTarget": 102.0,
+      "revenueAchieved": 77345,
+      "pctRevenueVsTarget": 121.0
     },
     {
       "leader": "Arpana Khanna",
@@ -36047,11 +36056,11 @@
         "d1": 5,
         "d0": 8
       },
-      "totalRegistrations": 23,
+      "totalRegistrations": 25,
       "phasingDays": 3,
-      "pctVsTarget": 92.0,
-      "revenueAchieved": 23133,
-      "pctRevenueVsTarget": 116.0
+      "pctVsTarget": 100.0,
+      "revenueAchieved": 25047,
+      "pctRevenueVsTarget": 125.0
     },
     {
       "leader": "Avani & QvItta",
@@ -36078,11 +36087,11 @@
         "d1": 2,
         "d0": 3
       },
-      "totalRegistrations": 0,
+      "totalRegistrations": 1,
       "phasingDays": 3,
-      "pctVsTarget": 0.0,
-      "revenueAchieved": 0,
-      "pctRevenueVsTarget": 0.0
+      "pctVsTarget": 10.0,
+      "revenueAchieved": 943,
+      "pctRevenueVsTarget": 12.0
     },
     {
       "leader": "Abhaya Balaji",
@@ -37225,11 +37234,11 @@
         "d1": 42,
         "d0": 42
       },
-      "totalRegistrations": 4,
+      "totalRegistrations": 8,
       "phasingDays": 10,
-      "pctVsTarget": 2.0,
-      "revenueAchieved": 3772,
-      "pctRevenueVsTarget": 2.0
+      "pctVsTarget": 3.0,
+      "revenueAchieved": 7544,
+      "pctRevenueVsTarget": 4.0
     },
     {
       "leader": "Neha Kumra",
@@ -37597,11 +37606,11 @@
         "d1": 17,
         "d0": 17
       },
-      "totalRegistrations": 1,
+      "totalRegistrations": 2,
       "phasingDays": 10,
-      "pctVsTarget": 1.0,
-      "revenueAchieved": 1204,
-      "pctRevenueVsTarget": 1.0
+      "pctVsTarget": 2.0,
+      "revenueAchieved": 2408,
+      "pctRevenueVsTarget": 2.0
     },
     {
       "leader": "Kavyal Sedanni",
@@ -37628,11 +37637,11 @@
         "d1": 83,
         "d0": 83
       },
-      "totalRegistrations": 15,
+      "totalRegistrations": 20,
       "phasingDays": 10,
-      "pctVsTarget": 3.0,
-      "revenueAchieved": 20848,
-      "pctRevenueVsTarget": 4.0
+      "pctVsTarget": 4.0,
+      "revenueAchieved": 27512,
+      "pctRevenueVsTarget": 5.0
     },
     {
       "leader": "Pallavi Kambo",
