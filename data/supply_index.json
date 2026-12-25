@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T10:05:31Z",
+  "lastUpdated": "2026-12-25T17:32:10Z",
   "sheetName": "Supply_Index_Dashboard",
   "days": [
     {
@@ -17806,7 +17806,7 @@
       "groupOnline": {
         "sessions": 4,
         "sessionTarget": 31,
-        "sessionAchieved": 7,
+        "sessionAchieved": 8,
         "phasingTarget": 84,
         "phasingAchieved": null
       },
@@ -18028,7 +18028,7 @@
       "groupOnline": {
         "sessions": 6,
         "sessionTarget": 191,
-        "sessionAchieved": 96,
+        "sessionAchieved": 99,
         "phasingTarget": 114,
         "phasingAchieved": null
       },
@@ -18414,7 +18414,7 @@
       "groupOnline": {
         "sessions": 7,
         "sessionTarget": 76,
-        "sessionAchieved": 35,
+        "sessionAchieved": 36,
         "phasingTarget": 105,
         "phasingAchieved": null
       },
@@ -20260,7 +20260,7 @@
       "groupOnline": {
         "sessions": 7,
         "sessionTarget": 623,
-        "sessionAchieved": 34,
+        "sessionAchieved": 39,
         "phasingTarget": 140,
         "phasingAchieved": null
       },
@@ -35628,11 +35628,11 @@
         "d1": 0,
         "d0": 0
       },
-      "totalRegistrations": 1,
+      "totalRegistrations": 2,
       "phasingDays": null,
-      "pctVsTarget": 100.0,
-      "revenueAchieved": 943,
-      "pctRevenueVsTarget": 118.0
+      "pctVsTarget": 200.0,
+      "revenueAchieved": 1886,
+      "pctRevenueVsTarget": 236.0
     },
     {
       "leader": "Rup Jhunjhunwala",
@@ -35845,11 +35845,11 @@
         "d1": 25,
         "d0": 25
       },
-      "totalRegistrations": 84,
+      "totalRegistrations": 87,
       "phasingDays": 10,
-      "pctVsTarget": 56.0,
-      "revenueAchieved": 169745,
-      "pctRevenueVsTarget": 67.0
+      "pctVsTarget": 58.0,
+      "revenueAchieved": 175770,
+      "pctRevenueVsTarget": 69.0
     },
     {
       "leader": "Rhea Mathew",
@@ -36093,11 +36093,11 @@
         "d1": 5,
         "d0": 8
       },
-      "totalRegistrations": 30,
+      "totalRegistrations": 31,
       "phasingDays": 3,
-      "pctVsTarget": 120.0,
-      "revenueAchieved": 29777,
-      "pctRevenueVsTarget": 149.0
+      "pctVsTarget": 124.0,
+      "revenueAchieved": 30693,
+      "pctRevenueVsTarget": 154.0
     },
     {
       "leader": "Avani & QvItta",
@@ -37643,11 +37643,11 @@
         "d1": 17,
         "d0": 17
       },
-      "totalRegistrations": 4,
+      "totalRegistrations": 5,
       "phasingDays": 10,
-      "pctVsTarget": 4.0,
-      "revenueAchieved": 4816,
-      "pctRevenueVsTarget": 5.0
+      "pctVsTarget": 5.0,
+      "revenueAchieved": 6020,
+      "pctRevenueVsTarget": 6.0
     },
     {
       "leader": "Kavyal Sedanni",
@@ -37674,11 +37674,11 @@
         "d1": 83,
         "d0": 83
       },
-      "totalRegistrations": 30,
+      "totalRegistrations": 34,
       "phasingDays": 10,
-      "pctVsTarget": 6.0,
-      "revenueAchieved": 40911,
-      "pctRevenueVsTarget": 7.0
+      "pctVsTarget": 7.0,
+      "revenueAchieved": 46846,
+      "pctRevenueVsTarget": 8.0
     },
     {
       "leader": "Pallavi Kambo",
