@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T22:37:05Z",
+  "lastUpdated": "2026-12-25T02:55:57Z",
   "sheetName": "Supply_Index_Dashboard",
   "days": [
     {
@@ -17288,8 +17288,8 @@
       "slotsFilledToday": 39,
       "pctSlotsFilledToday": 2.06,
       "pageViews": {
-        "total1on1": 798,
-        "slotsAvailable": 726,
+        "total1on1": 799,
+        "slotsAvailable": 727,
         "pctSlotsAvailable": 91.0
       }
     },
@@ -17555,8 +17555,8 @@
       "slotsFilledToday": 27,
       "pctSlotsFilledToday": 1.51,
       "pageViews": {
-        "total1on1": 669,
-        "slotsAvailable": 594,
+        "total1on1": 670,
+        "slotsAvailable": 595,
         "pctSlotsAvailable": 89.0
       }
     },
@@ -17791,12 +17791,12 @@
           "slots": 25
         }
       ],
-      "slotsFilledToday": null,
-      "pctSlotsFilledToday": 0.0,
+      "slotsFilledToday": 20,
+      "pctSlotsFilledToday": 1.19,
       "pageViews": {
-        "total1on1": 41,
-        "slotsAvailable": 37,
-        "pctSlotsAvailable": 90.0
+        "total1on1": 817,
+        "slotsAvailable": 766,
+        "pctSlotsAvailable": 94.0
       }
     },
     {
@@ -17963,19 +17963,56 @@
       ],
       "groupMissedTargets": [],
       "oneOnOneSlots": {
-        "leadersWithSlots": null,
-        "leadersAvailableToday": null,
-        "today": 1365,
-        "t1": 1336,
-        "t2": 1182,
-        "t3": 1462,
-        "t4": 1539,
-        "t5": 1462,
-        "t6": 1258,
-        "t7": null
+        "leadersWithSlots": 69,
+        "leadersAvailableToday": 48,
+        "today": 1513,
+        "t1": 1381,
+        "t2": 1228,
+        "t3": 1524,
+        "t4": 1604,
+        "t5": 1530,
+        "t6": 1288,
+        "t7": 98
       },
       "categoryBreakdown": [],
-      "topLeaderSlots": [],
+      "topLeaderSlots": [
+        {
+          "name": "Abhaya Balaji",
+          "slots": 230
+        },
+        {
+          "name": "Moneka Ingley",
+          "slots": 22
+        },
+        {
+          "name": "Parul Khanna",
+          "slots": 31
+        },
+        {
+          "name": "Poonam Dhandania",
+          "slots": 10
+        },
+        {
+          "name": "Priyanka Agarwal",
+          "slots": 103
+        },
+        {
+          "name": "Rooppreet Caur",
+          "slots": 15
+        },
+        {
+          "name": "Roshni Malek",
+          "slots": 52
+        },
+        {
+          "name": "Shaili Netarwala",
+          "slots": 4
+        },
+        {
+          "name": "Shwetha Gururaj",
+          "slots": 14
+        }
+      ],
       "slotsFilledToday": null,
       "pctSlotsFilledToday": null,
       "pageViews": {
@@ -18166,13 +18203,13 @@
       "oneOnOneSlots": {
         "leadersWithSlots": null,
         "leadersAvailableToday": null,
-        "today": 1336,
-        "t1": 1182,
-        "t2": 1462,
-        "t3": 1539,
-        "t4": 1462,
-        "t5": 1258,
-        "t6": null,
+        "today": 1381,
+        "t1": 1228,
+        "t2": 1524,
+        "t3": 1604,
+        "t4": 1530,
+        "t5": 1288,
+        "t6": 98,
         "t7": null
       },
       "categoryBreakdown": [],
@@ -18351,12 +18388,12 @@
       "oneOnOneSlots": {
         "leadersWithSlots": null,
         "leadersAvailableToday": null,
-        "today": 1182,
-        "t1": 1462,
-        "t2": 1539,
-        "t3": 1462,
-        "t4": 1258,
-        "t5": null,
+        "today": 1228,
+        "t1": 1524,
+        "t2": 1604,
+        "t3": 1530,
+        "t4": 1288,
+        "t5": 98,
         "t6": null,
         "t7": null
       },
@@ -18544,11 +18581,11 @@
       "oneOnOneSlots": {
         "leadersWithSlots": null,
         "leadersAvailableToday": null,
-        "today": 1462,
-        "t1": 1539,
-        "t2": 1462,
-        "t3": 1258,
-        "t4": null,
+        "today": 1524,
+        "t1": 1604,
+        "t2": 1530,
+        "t3": 1288,
+        "t4": 98,
         "t5": null,
         "t6": null,
         "t7": null
@@ -18717,10 +18754,10 @@
       "oneOnOneSlots": {
         "leadersWithSlots": null,
         "leadersAvailableToday": null,
-        "today": 1539,
-        "t1": 1462,
-        "t2": 1258,
-        "t3": null,
+        "today": 1604,
+        "t1": 1530,
+        "t2": 1288,
+        "t3": 98,
         "t4": null,
         "t5": null,
         "t6": null,
@@ -18894,9 +18931,9 @@
       "oneOnOneSlots": {
         "leadersWithSlots": null,
         "leadersAvailableToday": null,
-        "today": 1462,
-        "t1": 1258,
-        "t2": null,
+        "today": 1530,
+        "t1": 1288,
+        "t2": 98,
         "t3": null,
         "t4": null,
         "t5": null,
@@ -19055,8 +19092,8 @@
       "oneOnOneSlots": {
         "leadersWithSlots": null,
         "leadersAvailableToday": null,
-        "today": 1258,
-        "t1": null,
+        "today": 1288,
+        "t1": 98,
         "t2": null,
         "t3": null,
         "t4": null,
@@ -19220,7 +19257,7 @@
       "oneOnOneSlots": {
         "leadersWithSlots": null,
         "leadersAvailableToday": null,
-        "today": null,
+        "today": 98,
         "t1": null,
         "t2": null,
         "t3": null,
@@ -37640,7 +37677,7 @@
       "totalRegistrations": 20,
       "phasingDays": 10,
       "pctVsTarget": 4.0,
-      "revenueAchieved": 27512,
+      "revenueAchieved": 27485,
       "pctRevenueVsTarget": 5.0
     },
     {
@@ -39415,8 +39452,8 @@
       "target": 10,
       "price": 799,
       "revenueTarget": 7990,
-      "courseInstanceId": "",
-      "courseId": "",
+      "courseInstanceId": "11032",
+      "courseId": "1419",
       "date": "2027-01-17",
       "time": "19:00",
       "campaign": "Hindi",
@@ -39435,10 +39472,10 @@
         "d1": 3,
         "d0": 3
       },
-      "totalRegistrations": null,
+      "totalRegistrations": 0,
       "phasingDays": 5,
       "pctVsTarget": 0.0,
-      "revenueAchieved": null,
+      "revenueAchieved": 0,
       "pctRevenueVsTarget": 0.0
     },
     {
@@ -40004,8 +40041,8 @@
       "target": 1,
       "price": 799,
       "revenueTarget": 799,
-      "courseInstanceId": "",
-      "courseId": "",
+      "courseInstanceId": "11034",
+      "courseId": "1744",
       "date": "2027-01-20",
       "time": "20:00",
       "campaign": "Do Not Market",
@@ -40024,10 +40061,10 @@
         "d1": 0,
         "d0": 0
       },
-      "totalRegistrations": null,
+      "totalRegistrations": 0,
       "phasingDays": null,
       "pctVsTarget": 0.0,
-      "revenueAchieved": null,
+      "revenueAchieved": 0,
       "pctRevenueVsTarget": 0.0
     },
     {
@@ -41957,8 +41994,8 @@
       "target": 300,
       "price": 2499,
       "revenueTarget": 749700,
-      "courseInstanceId": "7344",
-      "courseId": "1838",
+      "courseInstanceId": "7364",
+      "courseId": "1844",
       "date": "2027-01-30",
       "time": "17:00",
       "campaign": "OFFLINE",
@@ -41977,11 +42014,11 @@
         "d1": 0,
         "d0": 0
       },
-      "totalRegistrations": 9,
+      "totalRegistrations": 44,
       "phasingDays": 6,
-      "pctVsTarget": 3.0,
-      "revenueAchieved": 34321,
-      "pctRevenueVsTarget": 5.0
+      "pctVsTarget": 15.0,
+      "revenueAchieved": 224147,
+      "pctRevenueVsTarget": 30.0
     },
     {
       "leader": "Supriya Varadhan",
