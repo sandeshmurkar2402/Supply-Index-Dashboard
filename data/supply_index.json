@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T16:06:42Z",
+  "lastUpdated": "2026-12-26T20:41:35Z",
   "sheetName": "Supply_Index_Dashboard",
   "days": [
     {
@@ -18043,18 +18043,18 @@
         "sessionTarget": 191,
         "sessionAchieved": 126,
         "phasingTarget": 114,
-        "phasingAchieved": null
+        "phasingAchieved": 21
       },
       "offline": {
         "sessions": 0,
         "sessionTarget": 0,
         "sessionAchieved": 0,
         "phasingTarget": 0,
-        "phasingAchieved": null
+        "phasingAchieved": 6
       },
       "oneOnOne": {
         "phasingTarget": null,
-        "phasingAchieved": null
+        "phasingAchieved": 4
       },
       "groupLeaderPhasingTargets": [
         {
@@ -18212,7 +18212,32 @@
           "value": 10
         }
       ],
-      "groupMissedTargets": [],
+      "groupMissedTargets": [
+        {
+          "name": "Nazneen Mistry",
+          "missed": 10
+        },
+        {
+          "name": "Harpreet B Sharma",
+          "missed": 6
+        },
+        {
+          "name": "Vanita Keswani",
+          "missed": 1
+        },
+        {
+          "name": "Dr. Sweta Adatia",
+          "missed": 38
+        },
+        {
+          "name": "Rhea Mathew",
+          "missed": 9
+        },
+        {
+          "name": "Rashi Gaur",
+          "missed": 1
+        }
+      ],
       "oneOnOneSlots": {
         "leadersWithSlots": 71,
         "leadersAvailableToday": 51,
@@ -18272,12 +18297,12 @@
           "slots": 35
         }
       ],
-      "slotsFilledToday": null,
-      "pctSlotsFilledToday": null,
+      "slotsFilledToday": 2,
+      "pctSlotsFilledToday": 0.12,
       "pageViews": {
-        "total1on1": null,
-        "slotsAvailable": null,
-        "pctSlotsAvailable": null
+        "total1on1": 76,
+        "slotsAvailable": 69,
+        "pctSlotsAvailable": 91.0
       }
     },
     {
