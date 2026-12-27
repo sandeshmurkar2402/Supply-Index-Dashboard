@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T14:21:24Z",
+  "lastUpdated": "2026-12-27T19:30:30Z",
   "sheetName": "Supply_Index_Dashboard",
   "days": [
     {
@@ -18242,18 +18242,18 @@
         "sessionTarget": 120,
         "sessionAchieved": 116,
         "phasingTarget": 109,
-        "phasingAchieved": null
+        "phasingAchieved": 26
       },
       "offline": {
         "sessions": 0,
         "sessionTarget": 0,
         "sessionAchieved": 0,
         "phasingTarget": 0,
-        "phasingAchieved": null
+        "phasingAchieved": 6
       },
       "oneOnOne": {
         "phasingTarget": null,
-        "phasingAchieved": null
+        "phasingAchieved": 7
       },
       "groupLeaderPhasingTargets": [
         {
@@ -18395,7 +18395,20 @@
           "value": 50
         }
       ],
-      "groupMissedTargets": [],
+      "groupMissedTargets": [
+        {
+          "name": "Dr. Kinnari I. Gupta",
+          "missed": 9
+        },
+        {
+          "name": "Swapnil Gawde",
+          "missed": 29
+        },
+        {
+          "name": "Ambika Ganesh",
+          "missed": 8
+        }
+      ],
       "oneOnOneSlots": {
         "leadersWithSlots": 70,
         "leadersAvailableToday": 46,
@@ -18455,12 +18468,12 @@
           "slots": 38
         }
       ],
-      "slotsFilledToday": null,
-      "pctSlotsFilledToday": null,
+      "slotsFilledToday": 2,
+      "pctSlotsFilledToday": 0.14,
       "pageViews": {
-        "total1on1": null,
-        "slotsAvailable": null,
-        "pctSlotsAvailable": null
+        "total1on1": 70,
+        "slotsAvailable": 67,
+        "pctSlotsAvailable": 96.0
       }
     },
     {
