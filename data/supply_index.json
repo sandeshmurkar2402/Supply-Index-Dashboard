@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T23:35:45Z",
+  "lastUpdated": "2026-12-28T05:34:07Z",
   "sheetName": "Supply_Index_Dashboard",
   "days": [
     {
@@ -18242,7 +18242,7 @@
         "sessionTarget": 120,
         "sessionAchieved": 116,
         "phasingTarget": 109,
-        "phasingAchieved": 26
+        "phasingAchieved": 108
       },
       "offline": {
         "sessions": 0,
@@ -18253,7 +18253,7 @@
       },
       "oneOnOne": {
         "phasingTarget": null,
-        "phasingAchieved": 7
+        "phasingAchieved": 59
       },
       "groupLeaderPhasingTargets": [
         {
@@ -18483,7 +18483,7 @@
       "groupOnline": {
         "sessions": 7,
         "sessionTarget": 76,
-        "sessionAchieved": 75,
+        "sessionAchieved": 76,
         "phasingTarget": 105,
         "phasingAchieved": null
       },
@@ -18721,7 +18721,7 @@
       "groupOnline": {
         "sessions": 5,
         "sessionTarget": 106,
-        "sessionAchieved": 21,
+        "sessionAchieved": 22,
         "phasingTarget": 126,
         "phasingAchieved": null
       },
@@ -19960,7 +19960,7 @@
       "groupOnline": {
         "sessions": 5,
         "sessionTarget": 272,
-        "sessionAchieved": 21,
+        "sessionAchieved": 22,
         "phasingTarget": 194,
         "phasingAchieved": null
       },
@@ -20374,7 +20374,7 @@
       "groupOnline": {
         "sessions": 7,
         "sessionTarget": 623,
-        "sessionAchieved": 99,
+        "sessionAchieved": 105,
         "phasingTarget": 140,
         "phasingAchieved": null
       },
@@ -36145,11 +36145,11 @@
         "d1": 5,
         "d0": 8
       },
-      "totalRegistrations": 55,
+      "totalRegistrations": 56,
       "phasingDays": 3,
-      "pctVsTarget": 220.0,
-      "revenueAchieved": 54309,
-      "pctRevenueVsTarget": 272.0
+      "pctVsTarget": 224.0,
+      "revenueAchieved": 55262,
+      "pctRevenueVsTarget": 277.0
     },
     {
       "leader": "Avani & QvItta",
@@ -36393,11 +36393,11 @@
         "d1": 4,
         "d0": 3
       },
-      "totalRegistrations": 2,
+      "totalRegistrations": 3,
       "phasingDays": 4,
-      "pctVsTarget": 20.0,
-      "revenueAchieved": 2006,
-      "pctRevenueVsTarget": 24.0
+      "pctVsTarget": 30.0,
+      "revenueAchieved": 3511,
+      "pctRevenueVsTarget": 41.0
     },
     {
       "leader": "Damini Grover",
@@ -36489,7 +36489,7 @@
       "totalRegistrations": 21,
       "phasingDays": 10,
       "pctVsTarget": 17.0,
-      "revenueAchieved": 25789,
+      "revenueAchieved": 25769,
       "pctRevenueVsTarget": 20.0
     },
     {
@@ -37323,10 +37323,10 @@
         "d1": 42,
         "d0": 42
       },
-      "totalRegistrations": 21,
+      "totalRegistrations": 22,
       "phasingDays": 10,
-      "pctVsTarget": 8.0,
-      "revenueAchieved": 19803,
+      "pctVsTarget": 9.0,
+      "revenueAchieved": 20746,
       "pctRevenueVsTarget": 10.0
     },
     {
@@ -37695,11 +37695,11 @@
         "d1": 17,
         "d0": 17
       },
-      "totalRegistrations": 11,
+      "totalRegistrations": 13,
       "phasingDays": 10,
-      "pctVsTarget": 11.0,
-      "revenueAchieved": 13244,
-      "pctRevenueVsTarget": 13.0
+      "pctVsTarget": 13.0,
+      "revenueAchieved": 15652,
+      "pctRevenueVsTarget": 15.0
     },
     {
       "leader": "Kavyal Sedanni",
@@ -37726,11 +37726,11 @@
         "d1": 83,
         "d0": 83
       },
-      "totalRegistrations": 88,
+      "totalRegistrations": 92,
       "phasingDays": 10,
       "pctVsTarget": 18.0,
-      "revenueAchieved": 120891,
-      "pctRevenueVsTarget": 21.0
+      "revenueAchieved": 126278,
+      "pctRevenueVsTarget": 22.0
     },
     {
       "leader": "Pallavi Kambo",
